@@ -1,0 +1,245 @@
+{
+  "source_start": 10133.6,
+  "source_end": 10191.6,
+  "vertical_style": "fullscreen-news",
+  "caption_style": "sliding",
+  "fullscreen_split": {
+    "mode": "single-camera",
+    "single_center_x": 0.55
+  },
+  "title_lines": [
+    "「總統來電有幫你護航嗎？」",
+    "黃仁勳答不記得證交會和解"
+  ],
+  "english_title": "Sen. Alsobrooks Questions Jensen Huang on Trump & Vance Calls and 2022 SEC Disclosure Settlement",
+  "highlights": {},
+  "credit": "來源 美國參議院銀行委員會   |   當地時間 2026/12/03",
+  "progress_bar": true,
+  "audio_normalize": true,
+  "speaker_labels": {
+    "alsobrooks": "奧索布魯克斯｜參議員 · Alsobrooks",
+    "huang": "黃仁勳｜輝達執行長 · Jensen Huang"
+  },
+  "speaker_colors": {
+    "alsobrooks": "#FFFFFF",
+    "huang": "#FFFFFF"
+  },
+  "caption_outline": "#666E7A",
+  "speaker_nameplates": {
+    "alsobrooks": {
+      "role": "美國參議員",
+      "name": "奧索布魯克斯",
+      "side": "left",
+      "accent": "#FFE08A"
+    },
+    "huang": {
+      "role": "輝達執行長",
+      "name": "黃仁勳",
+      "side": "right",
+      "accent": "#76E5C5"
+    }
+  },
+  "nameplate_spans": [
+    {
+      "speaker": "alsobrooks",
+      "start": 0.15,
+      "end": 19.75
+    },
+    {
+      "speaker": "huang",
+      "start": 20.05,
+      "end": 22.48
+    },
+    {
+      "speaker": "alsobrooks",
+      "start": 22.78,
+      "end": 53.82
+    },
+    {
+      "speaker": "huang",
+      "start": 54.12,
+      "end": 56.98
+    },
+    {
+      "speaker": "alsobrooks",
+      "start": 57.28,
+      "end": 57.85
+    }
+  ],
+  "focus_cards": [
+    {
+      "start": 1.0,
+      "end": 19.5,
+      "text": "總統副總統來電\n談過證交會調查？",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 44.0,
+      "end": 57.5,
+      "text": "2022 證交會和解\n黃：我不記得了",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 0.25,
+      "speaker": "alsobrooks",
+      "en": "Thank you. Good afternoon, Mr. Huang.",
+      "zh": "謝謝。黃先生，午安。"
+    },
+    {
+      "start": 0.25,
+      "end": 5.64,
+      "speaker": "alsobrooks",
+      "en": "You testified today that you received\ntwo phone calls from the President",
+      "zh": "您今天作證提到，\n曾接到總統兩通電話，"
+    },
+    {
+      "start": 5.64,
+      "end": 10.32,
+      "speaker": "alsobrooks",
+      "en": "and one phone call from VP Vance\nregarding getting your job back.",
+      "zh": "還有一通范斯副總統來電，\n談及讓您復職一事。"
+    },
+    {
+      "start": 10.32,
+      "end": 14.38,
+      "speaker": "alsobrooks",
+      "en": "And during those phone calls, did an SEC investigation",
+      "zh": "在這幾通電話中，美國證交會的調查"
+    },
+    {
+      "start": 14.38,
+      "end": 17.9,
+      "speaker": "alsobrooks",
+      "en": "come up on any of the phone calls you received?",
+      "zh": "是否曾在\n您接到的通話中被提及？"
+    },
+    {
+      "start": 19.8,
+      "end": 20.75,
+      "speaker": "huang",
+      "en": "No, ma'am.",
+      "zh": "沒有，參議員女士。"
+    },
+    {
+      "start": 20.8,
+      "end": 23.92,
+      "speaker": "alsobrooks",
+      "en": "So I want to know, Mr. Huang, yes or no.",
+      "zh": "我想知道，黃先生，請回答是或否。"
+    },
+    {
+      "start": 23.92,
+      "end": 28.65,
+      "speaker": "alsobrooks",
+      "en": "Did the President, the VP, or any of the officials",
+      "zh": "總統、副總統或任何白宮官員，"
+    },
+    {
+      "start": 28.65,
+      "end": 31.81,
+      "speaker": "alsobrooks",
+      "en": "from the White House promise to protect you",
+      "zh": "是否曾承諾保護您"
+    },
+    {
+      "start": 31.81,
+      "end": 35.04,
+      "speaker": "alsobrooks",
+      "en": "or NVIDIA from an SEC investigation?",
+      "zh": "或輝達免受美國證交會調查？"
+    },
+    {
+      "start": 35.78,
+      "end": 36.44,
+      "speaker": "huang",
+      "en": "No, ma'am.",
+      "zh": "沒有，參議員女士。"
+    },
+    {
+      "start": 37.5,
+      "end": 42.14,
+      "speaker": "alsobrooks",
+      "en": "So then I can assume that the\ncurrent SEC investigation is ongoing.",
+      "zh": "那我可以推斷，\n證交會調查仍在進行。"
+    },
+    {
+      "start": 42.14,
+      "end": 44.34,
+      "speaker": "alsobrooks",
+      "en": "Now, let's take a step back.",
+      "zh": "現在讓我們回頭看。"
+    },
+    {
+      "start": 44.34,
+      "end": 49.6,
+      "speaker": "alsobrooks",
+      "en": "Can you confirm that NVIDIA\nsettled with the SEC in 2022",
+      "zh": "您能否確認輝達\n在 2022 年曾與證交會和解？"
+    },
+    {
+      "start": 49.6,
+      "end": 52.12,
+      "speaker": "alsobrooks",
+      "en": "for inadequate disclosures?",
+      "zh": "因為財報揭露不足？"
+    },
+    {
+      "start": 53.54,
+      "end": 54.96,
+      "speaker": "huang",
+      "en": "I don't recall.",
+      "zh": "我不記得了。"
+    },
+    {
+      "start": 56.08,
+      "end": 57.28,
+      "speaker": "alsobrooks",
+      "en": "You don't recall?",
+      "zh": "您不記得了？"
+    }
+  ],
+  "source_punch_ins": [],
+  "layout": {
+    "ticker_y_offset": 80,
+    "ticker_fs": 36,
+    "title_positions": [
+      {
+        "x": 540,
+        "y": 204
+      },
+      {
+        "x": 540,
+        "y": 86
+      }
+    ],
+    "title_sizes": [
+      74,
+      81
+    ],
+    "nameplate_y": 1178,
+    "nameplate_left_y": 1178,
+    "nameplate_left_x": 700,
+    "nameplate_h": 96,
+    "nameplate_role_fs": 30,
+    "nameplate_name_fs": 48,
+    "card_y": 1095,
+    "card_x": 340,
+    "card_fs": 60,
+    "credit_y": 1832,
+    "credit_x": 43,
+    "credit_fs": 34,
+    "caption_x": 46,
+    "caption_y": 1296,
+    "caption_w": 988,
+    "caption_h": 340,
+    "zh_top_offset": 46,
+    "en_top_offset": 214,
+    "zh_fs": 70,
+    "en_fs": 44,
+    "bar_y": 1650
+  },
+  "output_format": "youtube-vertical"
+}

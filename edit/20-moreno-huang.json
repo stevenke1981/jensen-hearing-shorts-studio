@@ -1,0 +1,380 @@
+{
+  "source_start": 10252.9,
+  "source_end": 10353.97,
+  "vertical_style": "bold-news",
+  "source_crop": {
+    "zoom": 1.3,
+    "center_x": 0.552,
+    "center_y": 0.0
+  },
+  "eyebrow": "美國參議院聽證　2026.12.03",
+  "title_lines": [
+    "莫雷諾追問資料中心",
+    "能否承諾不拿稅賦優惠？"
+  ],
+  "highlights": {},
+  "credit": "影片來源　C-SPAN",
+  "focus_cards": [
+    {
+      "start": 30.9,
+      "end": 39.3,
+      "text": "拿納稅人的錢\n就列入停售名單？",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 46.2,
+      "end": 53.6,
+      "text": "照描述會答應\n細節還不清楚"
+    },
+    {
+      "start": 61.84,
+      "end": 66.88,
+      "text": "輝達賣給電腦廠\n電腦廠供應資料中心",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    },
+    {
+      "start": 92.72,
+      "end": 101.07,
+      "text": "黃仁勳表示\n願意考慮並合作"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 2.03,
+      "speaker": "moreno",
+      "en": "Moreno: But let me just,\nin my last few seconds,",
+      "zh": "莫雷諾: 我想趁最後這幾秒，"
+    },
+    {
+      "start": 2.03,
+      "end": 5.11,
+      "speaker": "moreno",
+      "en": "Moreno: ask you a question\nthat is a tiny bit off topic.",
+      "zh": "莫雷諾: 問您一個有點離題的問題。"
+    },
+    {
+      "start": 5.6,
+      "end": 9.92,
+      "speaker": "moreno",
+      "en": "Moreno: You’re clearly a leader\nin this artificial intelligence race.",
+      "zh": "莫雷諾: 您顯然是這場\n人工智慧競賽的領導者。"
+    },
+    {
+      "start": 10.54,
+      "end": 13.54,
+      "speaker": "moreno",
+      "en": "Moreno: Can you commit,\nyou’re under oath,",
+      "zh": "莫雷諾: 您是在宣誓後作證，\n能不能承諾，"
+    },
+    {
+      "start": 13.54,
+      "end": 15.92,
+      "speaker": "moreno",
+      "en": "Moreno: that no customer of NVIDIA",
+      "zh": "莫雷諾: 輝達的任何客戶，"
+    },
+    {
+      "start": 15.92,
+      "end": 19.66,
+      "speaker": "moreno",
+      "en": "Moreno: will ever take a tax incentive\nfor the American people",
+      "zh": "莫雷諾: 都絕不會拿美國納稅人\n負擔的稅賦優惠，"
+    },
+    {
+      "start": 19.66,
+      "end": 22.29,
+      "speaker": "moreno",
+      "en": "Moreno: when building a data center\nin the United States of America,",
+      "zh": "莫雷諾: 在美國興建\n資料中心的時候？"
+    },
+    {
+      "start": 22.29,
+      "end": 25.43,
+      "speaker": "moreno",
+      "en": "Moreno: and that you will ensure that you,\nwhen you finance these deals",
+      "zh": "莫雷諾: 您也能確保，在替這些\n案子提供融資，"
+    },
+    {
+      "start": 25.43,
+      "end": 28.68,
+      "speaker": "moreno",
+      "en": "Moreno: or help finance these deals\nor help put these deals together,",
+      "zh": "莫雷諾: 協助融資或促成交易時，"
+    },
+    {
+      "start": 28.81,
+      "end": 30.35,
+      "speaker": "moreno",
+      "en": "Moreno: the first question you ask is,",
+      "zh": "莫雷諾: 第一個問題就是問，"
+    },
+    {
+      "start": 30.35,
+      "end": 32.89,
+      "speaker": "moreno",
+      "en": "Moreno: “Are you taking a cent\nof taxpayer dollar?”",
+      "zh": "莫雷諾: 「你們有沒有動用\n納稅人一分錢？」"
+    },
+    {
+      "start": 32.94,
+      "end": 35.36,
+      "speaker": "moreno",
+      "en": "Moreno: And if you are, you put them\non a no-sale list",
+      "zh": "莫雷諾: 對方若拿了，您就把他們\n列入停售名單，"
+    },
+    {
+      "start": 35.36,
+      "end": 38,
+      "speaker": "moreno",
+      "en": "Moreno: because you will not\nparticipate in a scam",
+      "zh": "莫雷諾: 因為您不會參與\n這樣的騙局，"
+    },
+    {
+      "start": 38,
+      "end": 42.65,
+      "speaker": "moreno",
+      "en": "Moreno: in which these big tech companies\nare bleeding communities dry of tax money.",
+      "zh": "莫雷諾: 讓大型科技公司\n榨乾社區的稅金。"
+    },
+    {
+      "start": 43.34,
+      "end": 44.5,
+      "speaker": "moreno",
+      "en": "Moreno: That’s a yes or no.",
+      "zh": "莫雷諾: 請回答願不願意。"
+    },
+    {
+      "start": 44.85,
+      "end": 46.88,
+      "speaker": "huang",
+      "en": "Huang: The way you described it,",
+      "zh": "黃仁勳: 照您的描述，"
+    },
+    {
+      "start": 46.88,
+      "end": 49.54,
+      "speaker": "huang",
+      "en": "Huang: I would clearly say yes.",
+      "zh": "黃仁勳: 我會明確回答「願意」。"
+    },
+    {
+      "start": 49.54,
+      "end": 53.62,
+      "speaker": "huang",
+      "en": "Huang: However, I don’t understand\nall the nuances of it.",
+      "zh": "黃仁勳: 不過，其中的細節\n我還沒有完全了解。"
+    },
+    {
+      "start": 53.62,
+      "end": 55.04,
+      "speaker": "moreno",
+      "en": "Moreno: Simple. You come into a community,",
+      "zh": "莫雷諾: 很簡單。到社區設點，"
+    },
+    {
+      "start": 55.04,
+      "end": 57.08,
+      "speaker": "moreno",
+      "en": "Moreno: you don’t take any tax dollars.\nNo tax dollars.",
+      "zh": "莫雷諾: 任何稅金都別拿。\n一點都不要拿。"
+    },
+    {
+      "start": 57.12,
+      "end": 59.4,
+      "speaker": "moreno",
+      "en": "Moreno: You ride on your own.",
+      "zh": "莫雷諾: 自己籌措資金。"
+    },
+    {
+      "start": 59.4,
+      "end": 60.98,
+      "speaker": "huang",
+      "en": "Huang: We don’t build data centers,\nas you know.",
+      "zh": "黃仁勳: 您知道，我們不建\n資料中心。"
+    },
+    {
+      "start": 60.98,
+      "end": 61.67,
+      "speaker": "moreno",
+      "en": "Moreno: I know, but you have a customer.",
+      "zh": "莫雷諾: 我知道，但您有客戶。"
+    },
+    {
+      "start": 61.67,
+      "end": 65.35,
+      "speaker": "huang",
+      "en": "Huang: We sell chips to computer companies\nwho sell computers to data centers.",
+      "zh": "黃仁勳: 我們賣晶片給電腦公司，\n由他們賣電腦給資料中心。"
+    },
+    {
+      "start": 65.45,
+      "end": 66.78,
+      "speaker": "moreno",
+      "en": "Moreno: No tax incentives, correct?",
+      "zh": "莫雷諾: 不拿稅賦優惠，對嗎？"
+    },
+    {
+      "start": 66.78,
+      "end": 68.83,
+      "speaker": "huang",
+      "en": "Huang: I’m not in a place\nto tell somebody—",
+      "zh": "黃仁勳: 我沒辦法去要求對方……"
+    },
+    {
+      "start": 68.83,
+      "end": 69.33,
+      "speaker": "moreno",
+      "en": "Moreno: Yes, you are.",
+      "zh": "莫雷諾: 您可以。"
+    },
+    {
+      "start": 69.33,
+      "end": 70.44,
+      "speaker": "huang",
+      "en": "Huang: …two layers down…",
+      "zh": "黃仁勳: ……隔了兩層的下游……"
+    },
+    {
+      "start": 70.44,
+      "end": 71.23,
+      "speaker": "moreno",
+      "en": "Moreno: Oh, yeah, you are.",
+      "zh": "莫雷諾: 對，您可以。"
+    },
+    {
+      "start": 71.23,
+      "end": 71.58,
+      "speaker": "huang",
+      "en": "Huang: Really?",
+      "zh": "黃仁勳: 真的嗎？"
+    },
+    {
+      "start": 71.58,
+      "end": 73.9,
+      "speaker": "moreno",
+      "en": "Moreno: You are. Oh, yeah, absolutely.\nYou can just not sell it to them.",
+      "zh": "莫雷諾: 對，當然可以。\n您可以不賣給他們。"
+    },
+    {
+      "start": 73.92,
+      "end": 75.82,
+      "speaker": "huang",
+      "en": "Huang: You know what I could do is I could…",
+      "zh": "黃仁勳: 您知道嗎，我能做的是……"
+    },
+    {
+      "start": 75.82,
+      "end": 76.51,
+      "speaker": "huang",
+      "en": "Huang: Well, the computer companies—",
+      "zh": "黃仁勳: 那些電腦公司……"
+    },
+    {
+      "start": 76.51,
+      "end": 79.39,
+      "speaker": "moreno",
+      "en": "Moreno: And you cannot finance it.\nYou cannot structure the deal.",
+      "zh": "莫雷諾: 您可以不提供融資，\n也不籌劃這筆交易。"
+    },
+    {
+      "start": 79.44,
+      "end": 80.74,
+      "speaker": "moreno",
+      "en": "Moreno: You can’t underwrite the debt.",
+      "zh": "莫雷諾: 也別承銷債務。"
+    },
+    {
+      "start": 80.79,
+      "end": 83.19,
+      "speaker": "moreno",
+      "en": "Moreno: You can’t offer some sort\nof back guarantee.",
+      "zh": "莫雷諾: 也別提供任何形式的擔保。"
+    },
+    {
+      "start": 83.24,
+      "end": 84.46,
+      "speaker": "moreno",
+      "en": "Moreno: You can’t guarantee a lease.",
+      "zh": "莫雷諾: 也別替租約作保。"
+    },
+    {
+      "start": 84.52,
+      "end": 86.22,
+      "speaker": "moreno",
+      "en": "Moreno: There’s lots of things you can’t do.",
+      "zh": "莫雷諾: 有很多事您可以不做。"
+    },
+    {
+      "start": 86.77,
+      "end": 88.65,
+      "speaker": "moreno",
+      "en": "Moreno: And just say no tax money.",
+      "zh": "莫雷諾: 直接表明不用稅金。"
+    },
+    {
+      "start": 88.65,
+      "end": 90.8,
+      "speaker": "moreno",
+      "en": "Moreno: I don’t want to take the time\nfrom my colleague.",
+      "zh": "莫雷諾: 我不想占用\n同僚的時間。"
+    },
+    {
+      "start": 91.64,
+      "end": 92.84,
+      "speaker": "huang",
+      "en": "Huang: I’m delighted to consider it.",
+      "zh": "黃仁勳: 我很樂意考慮。"
+    },
+    {
+      "start": 92.84,
+      "end": 94.1,
+      "speaker": "huang",
+      "en": "Huang: I’m delighted to partner with you",
+      "zh": "黃仁勳: 我也很樂意與您合作，"
+    },
+    {
+      "start": 94.1,
+      "end": 96.94,
+      "speaker": "huang",
+      "en": "Huang: to make sure that data centers\nand communities are welcome",
+      "zh": "黃仁勳: 確保資料中心能受到\n當地社區歡迎，"
+    },
+    {
+      "start": 96.94,
+      "end": 98.18,
+      "speaker": "huang",
+      "en": "Huang: and helpful to communities.",
+      "zh": "黃仁勳: 也能對社區有所助益。"
+    },
+    {
+      "start": 98.46,
+      "end": 100.83,
+      "speaker": "huang",
+      "en": "Huang: I would be very delighted\nto partner with you, sir.",
+      "zh": "黃仁勳: 參議員，我會很樂意\n與您合作。"
+    }
+  ],
+  "speaker_colors": {
+    "moreno": "#FFE08A",
+    "huang": "#89F1DC"
+  },
+  "source_punch_ins": [
+    {
+      "start": 48.65,
+      "end": 79.36,
+      "zoom": 1.52,
+      "center_x": 0.605,
+      "center_y": 0.355,
+      "push_in_seconds": 0.55
+    },
+    {
+      "start": 94.3,
+      "end": 101.07,
+      "zoom": 1.52,
+      "center_x": 0.605,
+      "center_y": 0.355,
+      "push_in_seconds": 0.55
+    }
+  ]
+}

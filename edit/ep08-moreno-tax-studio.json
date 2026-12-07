@@ -1,0 +1,371 @@
+{
+  "source_start": 11253.73,
+  "source_end": 11316.18,
+  "vertical_style": "fullscreen-news",
+  "caption_style": "sliding",
+  "fullscreen_split": {
+    "mode": "single-camera",
+    "single_center_x": 0.55
+  },
+  "title_lines": [
+    "「敢承諾資料中心不拿納稅人稅金？」",
+    "黃仁勳與議員激烈交鋒表態願合作"
+  ],
+  "english_title": "Sen. Bernie Moreno Presses Jensen Huang on Data Center Tax Breaks — Heated Exchange Ends in Pledge to Work Together",
+  "highlights": {},
+  "credit": "來源 美國參議院銀行委員會   |   當地時間 2026/12/03",
+  "progress_bar": true,
+  "audio_normalize": true,
+  "speaker_labels": {
+    "moreno": "莫雷諾｜參議員 · Moreno",
+    "huang": "黃仁勳｜輝達執行長 · Jensen Huang"
+  },
+  "speaker_colors": {
+    "moreno": "#FFFFFF",
+    "huang": "#FFFFFF"
+  },
+  "caption_outline": "#666E7A",
+  "speaker_nameplates": {
+    "moreno": {
+      "role": "美國參議員",
+      "name": "莫雷諾",
+      "side": "left",
+      "accent": "#FFE08A"
+    },
+    "huang": {
+      "role": "輝達執行長",
+      "name": "黃仁勳",
+      "side": "right",
+      "accent": "#76E5C5"
+    }
+  },
+  "nameplate_spans": [
+    {
+      "speaker": "moreno",
+      "start": 0.15,
+      "end": 7.32
+    },
+    {
+      "speaker": "huang",
+      "start": 7.62,
+      "end": 15.85
+    },
+    {
+      "speaker": "moreno",
+      "start": 16.15,
+      "end": 21.88
+    },
+    {
+      "speaker": "huang",
+      "start": 22.18,
+      "end": 23.55
+    },
+    {
+      "speaker": "moreno",
+      "start": 23.85,
+      "end": 25.12
+    },
+    {
+      "speaker": "huang",
+      "start": 25.42,
+      "end": 28.98
+    },
+    {
+      "speaker": "moreno",
+      "start": 29.28,
+      "end": 30.85
+    },
+    {
+      "speaker": "huang",
+      "start": 31.15,
+      "end": 33.95
+    },
+    {
+      "speaker": "moreno",
+      "start": 34.25,
+      "end": 37.85
+    },
+    {
+      "speaker": "huang",
+      "start": 38.15,
+      "end": 39.08
+    },
+    {
+      "speaker": "moreno",
+      "start": 39.38,
+      "end": 55.62
+    },
+    {
+      "speaker": "huang",
+      "start": 55.92,
+      "end": 62.3
+    }
+  ],
+  "focus_cards": [
+    {
+      "start": 0.4,
+      "end": 12.0,
+      "text": "絕不拿納稅人稅賦優惠？\n莫雷諾逼問願不願意",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 52.0,
+      "end": 62.0,
+      "text": "黃仁勳正面表態\n願合作讓社區歡迎",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 4.65,
+      "speaker": "moreno",
+      "en": "in which these big tech companies\nare bleeding communities dry of tax money.",
+      "zh": "讓大型科技公司\n榨乾社區的稅金。"
+    },
+    {
+      "start": 5.34,
+      "end": 6.5,
+      "speaker": "moreno",
+      "en": "That’s a yes or no.",
+      "zh": "請回答願不願意。"
+    },
+    {
+      "start": 6.85,
+      "end": 8.88,
+      "speaker": "huang",
+      "en": "The way you described it,",
+      "zh": "照您的描述，"
+    },
+    {
+      "start": 8.88,
+      "end": 11.54,
+      "speaker": "huang",
+      "en": "I would clearly say yes.",
+      "zh": "我會明確回答「願意」。"
+    },
+    {
+      "start": 11.54,
+      "end": 15.62,
+      "speaker": "huang",
+      "en": "However, I don’t understand\nall the nuances of it.",
+      "zh": "不過，其中的細節\n我還沒有完全了解。"
+    },
+    {
+      "start": 15.62,
+      "end": 17.04,
+      "speaker": "moreno",
+      "en": "Simple. You come into a community,",
+      "zh": "很簡單。到社區設點，"
+    },
+    {
+      "start": 17.04,
+      "end": 19.08,
+      "speaker": "moreno",
+      "en": "you don’t take any tax dollars.\nNo tax dollars.",
+      "zh": "任何稅金都別拿。\n一點都不要拿。"
+    },
+    {
+      "start": 19.12,
+      "end": 21.4,
+      "speaker": "moreno",
+      "en": "You ride on your own.",
+      "zh": "自己籌措資金。"
+    },
+    {
+      "start": 21.4,
+      "end": 22.98,
+      "speaker": "huang",
+      "en": "We don’t build data centers,\nas you know.",
+      "zh": "您知道，我們不建\n資料中心。"
+    },
+    {
+      "start": 22.98,
+      "end": 23.67,
+      "speaker": "moreno",
+      "en": "I know, but you have a customer.",
+      "zh": "我知道，但您有客戶。"
+    },
+    {
+      "start": 23.67,
+      "end": 27.35,
+      "speaker": "huang",
+      "en": "We sell chips to computer companies\nwho sell computers to data centers.",
+      "zh": "我們賣晶片給電腦公司，\n由他們賣電腦給資料中心。"
+    },
+    {
+      "start": 27.45,
+      "end": 28.78,
+      "speaker": "moreno",
+      "en": "No tax incentives, correct?",
+      "zh": "不拿稅賦優惠，對嗎？"
+    },
+    {
+      "start": 28.78,
+      "end": 30.83,
+      "speaker": "huang",
+      "en": "I’m not in a place\nto tell somebody—",
+      "zh": "我沒辦法去要求對方……"
+    },
+    {
+      "start": 30.83,
+      "end": 31.33,
+      "speaker": "moreno",
+      "en": "Yes, you are.",
+      "zh": "您可以。"
+    },
+    {
+      "start": 31.33,
+      "end": 32.44,
+      "speaker": "huang",
+      "en": "…two layers down…",
+      "zh": "……隔了兩層的下游……"
+    },
+    {
+      "start": 32.44,
+      "end": 33.23,
+      "speaker": "moreno",
+      "en": "Oh, yeah, you are.",
+      "zh": "對，您可以。"
+    },
+    {
+      "start": 33.23,
+      "end": 33.58,
+      "speaker": "huang",
+      "en": "Really?",
+      "zh": "真的嗎？"
+    },
+    {
+      "start": 33.58,
+      "end": 35.9,
+      "speaker": "moreno",
+      "en": "You are. Oh, yeah, absolutely.\nYou can just not sell it to them.",
+      "zh": "對，當然可以。\n您可以不賣給他們。"
+    },
+    {
+      "start": 35.92,
+      "end": 37.82,
+      "speaker": "huang",
+      "en": "You know what I could do is I could…",
+      "zh": "您知道嗎，我能做的是……"
+    },
+    {
+      "start": 37.82,
+      "end": 38.51,
+      "speaker": "huang",
+      "en": "Well, the computer companies—",
+      "zh": "那些電腦公司……"
+    },
+    {
+      "start": 38.51,
+      "end": 41.39,
+      "speaker": "moreno",
+      "en": "And you cannot finance it.\nYou cannot structure the deal.",
+      "zh": "您可以不提供融資，\n也不籌劃這筆交易。"
+    },
+    {
+      "start": 41.44,
+      "end": 42.74,
+      "speaker": "moreno",
+      "en": "You can’t underwrite the debt.",
+      "zh": "也別承銷債務。"
+    },
+    {
+      "start": 42.79,
+      "end": 45.19,
+      "speaker": "moreno",
+      "en": "You can’t offer some sort\nof back guarantee.",
+      "zh": "也別提供任何形式的擔保。"
+    },
+    {
+      "start": 45.24,
+      "end": 46.46,
+      "speaker": "moreno",
+      "en": "You can’t guarantee a lease.",
+      "zh": "也別替租約作保。"
+    },
+    {
+      "start": 46.52,
+      "end": 48.22,
+      "speaker": "moreno",
+      "en": "There’s lots of things you can’t do.",
+      "zh": "有很多事您可以不做。"
+    },
+    {
+      "start": 48.77,
+      "end": 50.65,
+      "speaker": "moreno",
+      "en": "And just say no tax money.",
+      "zh": "直接表明不用稅金。"
+    },
+    {
+      "start": 50.65,
+      "end": 52.8,
+      "speaker": "moreno",
+      "en": "I don’t want to take the time\nfrom my colleague.",
+      "zh": "我不想占用\n同僚的時間。"
+    },
+    {
+      "start": 53.64,
+      "end": 54.84,
+      "speaker": "huang",
+      "en": "I’m delighted to consider it.",
+      "zh": "我很樂意考慮。"
+    },
+    {
+      "start": 54.84,
+      "end": 56.1,
+      "speaker": "huang",
+      "en": "I’m delighted to partner with you",
+      "zh": "我也很樂意與您合作，"
+    },
+    {
+      "start": 56.1,
+      "end": 58.94,
+      "speaker": "huang",
+      "en": "to make sure that data centers\nand communities are welcome",
+      "zh": "確保資料中心能受到\n當地社區歡迎，"
+    },
+    {
+      "start": 58.94,
+      "end": 60.18,
+      "speaker": "huang",
+      "en": "and helpful to communities.",
+      "zh": "也能對社區有所助益。"
+    },
+    {
+      "start": 60.46,
+      "end": 62.4,
+      "speaker": "huang",
+      "en": "I would be very delighted\nto partner with you, sir.",
+      "zh": "參議員，我會很樂意\n與您合作。"
+    }
+  ],
+  "source_punch_ins": [],
+  "layout": {
+    "ticker_y_offset": 80,
+    "title_positions": [
+      {
+        "x": 523,
+        "y": 215
+      },
+      {
+        "x": 529,
+        "y": 96
+      }
+    ],
+    "nameplate_left_y": 1195,
+    "nameplate_left_x": 754,
+    "card_y": 1113,
+    "card_x": 291,
+    "credit_y": 1837,
+    "credit_x": 43,
+    "caption_y": 1316,
+    "caption_x": 79,
+    "title_sizes": [
+      null,
+      72
+    ]
+  },
+  "output_format": "youtube-vertical"
+}

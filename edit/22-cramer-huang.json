@@ -1,0 +1,300 @@
+{
+  "source_start": 9818.52,
+  "source_end": 9914.1,
+  "vertical_style": "bold-news",
+  "source_crop": {
+    "zoom": 1.285,
+    "center_x": 0.53,
+    "center_y": 0.0
+  },
+  "eyebrow": "美國參議院聽證　2026.12.03",
+  "title_lines": [
+    "克雷默追問晶片外銷",
+    "美國價格會被推高嗎？"
+  ],
+  "highlights": {},
+  "credit": "影片來源　C-SPAN",
+  "focus_cards": [
+    {
+      "start": 27.3,
+      "end": 42.85,
+      "text": "海外賣更多晶片\n美國價格會升高？",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 46.0,
+      "end": 53.7,
+      "text": "黃仁勳稱\n優先供應美國企業"
+    },
+    {
+      "start": 57.75,
+      "end": 70.15,
+      "text": "他主張擴大銷量\n能降低分攤成本",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    },
+    {
+      "start": 78.95,
+      "end": 89.5,
+      "text": "黃仁勳稱出口\n有助美國就業與製造"
+    },
+    {
+      "start": 91.0,
+      "end": 95.38,
+      "text": "克雷默反駁\n對中出口讓中國更能競爭"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.22,
+      "end": 2.29,
+      "speaker": "cramer",
+      "zh": "克雷默: 我想再談一點。",
+      "en": "Cramer: I do want to elaborate a little bit."
+    },
+    {
+      "start": 2.29,
+      "end": 5.97,
+      "speaker": "cramer",
+      "zh": "克雷默: 范霍倫參議員有個推測，\n或者說是提出一個可能性，",
+      "en": "Cramer: Senator Van Hollen had this theory,\nor this suggestion,"
+    },
+    {
+      "start": 5.97,
+      "end": 10.43,
+      "speaker": "cramer",
+      "zh": "克雷默: 就是黃樂和 Megaspeed",
+      "en": "Cramer: that the reason that Alice Huang\nand Megaspeed"
+    },
+    {
+      "start": 10.43,
+      "end": 12.92,
+      "speaker": "cramer",
+      "zh": "克雷默: 能優先拿到貨，",
+      "en": "Cramer: was able to get stuff first,\nand that"
+    },
+    {
+      "start": 12.92,
+      "end": 15.08,
+      "speaker": "cramer",
+      "zh": "克雷默: 她也能向潛在客戶承諾，",
+      "en": "Cramer: she could promise to potential customers,"
+    },
+    {
+      "start": 15.08,
+      "end": 16.06,
+      "speaker": "cramer",
+      "zh": "克雷默: 先不論是不是真的，",
+      "en": "Cramer: whether it's true or not,"
+    },
+    {
+      "start": 16.06,
+      "end": 17.87,
+      "speaker": "cramer",
+      "zh": "克雷默: 她能向潛在客戶保證",
+      "en": "Cramer: she could promise to potential customers"
+    },
+    {
+      "start": 17.87,
+      "end": 21.28,
+      "speaker": "cramer",
+      "zh": "克雷默: 自己能供貨，靠的是\n你們的私人關係。",
+      "en": "Cramer: that she could deliver because\nof your personal relationship."
+    },
+    {
+      "start": 21.28,
+      "end": 23.51,
+      "speaker": "cramer",
+      "zh": "克雷默: 那是他的推測。\n我有另一個想法。",
+      "en": "Cramer: That's his theory. I have another one."
+    },
+    {
+      "start": 23.51,
+      "end": 26.53,
+      "speaker": "cramer",
+      "zh": "克雷默: 兩種可能也可以並存。\n我有另一個推測。",
+      "en": "Cramer: That doesn't mean it's not additional,\nbut I have another one."
+    },
+    {
+      "start": 26.53,
+      "end": 29.83,
+      "speaker": "cramer",
+      "zh": "克雷默: 如果賣給非美國客戶的\n產品夠多，",
+      "en": "Cramer: And that is, if you sell enough\nstuff to non-U.S. customers,"
+    },
+    {
+      "start": 29.83,
+      "end": 33.33,
+      "speaker": "cramer",
+      "zh": "克雷默: 就能在美國製造短缺。",
+      "en": "Cramer: you create your own scarcity\nin the United States of America."
+    },
+    {
+      "start": 33.33,
+      "end": 37.57,
+      "speaker": "cramer",
+      "zh": "克雷默: 這樣就能在美國\n賣得更貴。",
+      "en": "Cramer: And that allows you to charge a\nhigher price in the United States of America."
+    },
+    {
+      "start": 37.63,
+      "end": 43.13,
+      "speaker": "cramer",
+      "zh": "克雷默: 為了製造短缺而把貨賣到\n別處，有沒有這個可能？",
+      "en": "Cramer: Is that a plausible reason to\ncreate scarcity and sell somewhere else?"
+    },
+    {
+      "start": 43.28,
+      "end": 45.66,
+      "speaker": "huang",
+      "zh": "黃仁勳: 這說法不合理，參議員。\n實情恰好相反。",
+      "en": "Huang: It's not plausible, sir.\nIt's actually the backwards."
+    },
+    {
+      "start": 45.66,
+      "end": 46.92,
+      "speaker": "huang",
+      "zh": "黃仁勳: 最重要的是，",
+      "en": "Huang: The most important thing,"
+    },
+    {
+      "start": 46.92,
+      "end": 49.4,
+      "speaker": "huang",
+      "zh": "黃仁勳: 我們優先供貨給美國企業。",
+      "en": "Huang: we sell to the United States,\nAmerican companies first."
+    },
+    {
+      "start": 49.54,
+      "end": 53.66,
+      "speaker": "huang",
+      "zh": "黃仁勳: 到後來，美國的供給\n會超過需求。",
+      "en": "Huang: Eventually, the supply exceeds\nthe demand in the United States."
+    },
+    {
+      "start": 53.66,
+      "end": 57.18,
+      "speaker": "huang",
+      "zh": "黃仁勳: 如果我們也能\n把貨賣到美國以外，",
+      "en": "Huang: If we could sell supply\noutside of the United States,"
+    },
+    {
+      "start": 57.18,
+      "end": 62.4,
+      "speaker": "huang",
+      "zh": "黃仁勳: 在美國販售的技術產品，\n成本就會降低，",
+      "en": "Huang: all of the cost of the technology we\nsell inside of the United States is reduced"
+    },
+    {
+      "start": 62.4,
+      "end": 66.44,
+      "speaker": "huang",
+      "zh": "黃仁勳: 因為銷量越大，\n分攤後的成本越低。",
+      "en": "Huang: because the higher the volume,\nthe lower the amortized cost."
+    },
+    {
+      "start": 66.52,
+      "end": 69.34,
+      "speaker": "huang",
+      "zh": "黃仁勳: 這和您描述的情況恰好相反。",
+      "en": "Huang: It's precisely the opposite\nof what you described."
+    },
+    {
+      "start": 69.48,
+      "end": 71.02,
+      "speaker": "huang",
+      "zh": "黃仁勳: 如果我們有能力，",
+      "en": "Huang: If we have the ability,"
+    },
+    {
+      "start": 71.02,
+      "end": 73.83,
+      "speaker": "huang",
+      "zh": "黃仁勳: 如果美國科技產業有能力",
+      "en": "Huang: American technology industry\nhave the ability"
+    },
+    {
+      "start": 73.83,
+      "end": 76.96,
+      "speaker": "huang",
+      "zh": "黃仁勳: 打進全球市場、\n參與競爭並取得勝利，",
+      "en": "Huang: to penetrate and participate\nand win around the world,"
+    },
+    {
+      "start": 76.96,
+      "end": 79.58,
+      "speaker": "huang",
+      "zh": "黃仁勳: 就能降低美國企業的成本。",
+      "en": "Huang: we reduce the cost\nfor American companies."
+    },
+    {
+      "start": 79.66,
+      "end": 82.48,
+      "speaker": "huang",
+      "zh": "黃仁勳: 也能提升美國企業的技術。",
+      "en": "Huang: We also enhance the technology\nfor American companies."
+    },
+    {
+      "start": 82.48,
+      "end": 84.01,
+      "speaker": "huang",
+      "zh": "黃仁勳: 我們也在美國\n創造更多工作。",
+      "en": "Huang: We create more jobs in America."
+    },
+    {
+      "start": 84.01,
+      "end": 86.78,
+      "speaker": "huang",
+      "zh": "黃仁勳: 讓美國製造業再次發展。",
+      "en": "Huang: We reindustrialize manufacturing\nin the United States."
+    },
+    {
+      "start": 86.78,
+      "end": 88.49,
+      "speaker": "huang",
+      "zh": "黃仁勳: 這也強化美國的國家安全。",
+      "en": "Huang: It enhances our national security."
+    },
+    {
+      "start": 88.49,
+      "end": 90.36,
+      "speaker": "huang",
+      "zh": "黃仁勳: 所以實情恰好相反。",
+      "en": "Huang: So, it's actually precisely opposite."
+    },
+    {
+      "start": 90.36,
+      "end": 91.97,
+      "speaker": "cramer",
+      "zh": "克雷默: 我認為，把你們的技術\n賣給中國，",
+      "en": "Cramer: I think selling your technology to China"
+    },
+    {
+      "start": 91.97,
+      "end": 94.58,
+      "speaker": "cramer",
+      "zh": "克雷默: 會讓中國有能力\n跟美國競爭，而不是反過來。",
+      "en": "Cramer: allows them to compete with us,\nnot the other way around."
+    },
+    {
+      "start": 94.6,
+      "end": 95.56,
+      "speaker": "cramer",
+      "zh": "克雷默: 謝謝主席。",
+      "en": "Cramer: Thank you, Mr. Chairman."
+    }
+  ],
+  "speaker_colors": {
+    "cramer": "#FFE08A",
+    "huang": "#89F1DC"
+  },
+  "source_punch_ins": [
+    {
+      "start": 43.2,
+      "end": 77.59,
+      "zoom": 2.04,
+      "center_x": 0.247,
+      "center_y": 0.308,
+      "push_in_seconds": 0.55
+    }
+  ]
+}

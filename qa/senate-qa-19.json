@@ -1,0 +1,819 @@
+{
+  "status": "PASS",
+  "source": {
+    "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+    "date": "2026-12-03",
+    "hearing": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+    "feed": "C-SPAN",
+    "feed_url": "https://www.youtube.com/watch?v=KHXsEA4Pg18",
+    "source_sha256": "1f7c192b104cb7f7c3345102478ad28399a2d8be89ee59c1fbaed14852d2abb3"
+  },
+  "range_seconds": [
+    6744.24,
+    6826.18
+  ],
+  "scope": "Complete Andy Kim exchange on AI model distillation from his first question to Huang's final reply before the next topic.",
+  "transcription": {
+    "status": "PASS",
+    "source": {
+      "title": "Nvidia CEO Jensen Huang Testifies before U.S. Senate",
+      "feed": "C-SPAN",
+      "source_start_s": 6744.24,
+      "source_end_s": 6826.18,
+      "duration_s": 81.94
+    },
+    "recognition": {
+      "model": "OpenAI Whisper large-v3-turbo q5_0",
+      "runtime": "local whisper.cpp x64 BLAS CPU",
+      "threads": 8,
+      "elapsed_inference_s": 32.074,
+      "external_speech_calls": 0,
+      "raw": {
+        "wav": "kim-6744.24-6826.18.wav",
+        "json": "kim-6744.24-6826.18.json",
+        "srt": "kim-6744.24-6826.18.srt",
+        "log": "kim-6744.24-6826.18.log"
+      },
+      "search_window_offsets_s": [
+        6738,
+        6782,
+        6840
+      ],
+      "accepted_audio_samples": 1311040,
+      "audio_sample_rate_hz": 16000,
+      "segments": 21
+    },
+    "boundaries": {
+      "first_cue_s": 0.16,
+      "lead_in_low_signal_source_s": [
+        6743.664,
+        6744.438
+      ],
+      "tail_low_signal_source_s": [
+        6825.912,
+        6826.931
+      ],
+      "evidence": [
+        "kim-silence-relative-6738.log",
+        "kim-exact-opening.srt",
+        "kim-exact-ending.srt"
+      ],
+      "method": "The precise cut retains the full initial question and Huang’s finished answer. Overlapping windows locate the following Megaspeed question outside the cut."
+    },
+    "cues": {
+      "path": "cues.json",
+      "sha256": "1ccc105881a4248f6b00775fd4406b46bf1c00a889f71aecceeaa3cc55a2e017",
+      "speaker_counts": {
+        "kim": 15,
+        "huang": 10
+      },
+      "count": 25,
+      "speaker_transitions_s": {
+        "Huang_Anthropic_end": 41.65,
+        "Kim_Well_start": 42.18,
+        "Huang_stop_end": 65.54,
+        "Kim_DeepSeek_question_start": 65.84
+      },
+      "fit_font_size_min": {
+        "zh": 63,
+        "en": 40
+      },
+      "fit_font_size_max": {
+        "zh": 65,
+        "en": 40
+      },
+      "proof_ass": "cues-layout-check.ass"
+    },
+    "claude_number_attribution": {
+      "hearing_speaker": "Andy Kim",
+      "hearing_claim_exchanges_over": 160000000,
+      "hearing_claim_accounts": 24000,
+      "independent_number_window_source_s": [
+        6767.64,
+        6779.98
+      ],
+      "window_file": "kim-number-window.wav",
+      "token_probabilities": {
+        "160": 0.912476,
+        "24": 0.792416,
+        "000": 0.994753
+      },
+      "separate_primary_report": {
+        "publisher": "Anthropic",
+        "date": "2026-02-23",
+        "exchanges_over": 16000000,
+        "accounts_approx": 24000,
+        "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks"
+      },
+      "treatment": "Both public hearing transcripts and independent recognition windows support the speaker’s 160 million wording. Keep it attributed to Kim and record the separate Anthropic report figure as a discrepancy."
+    },
+    "editorial": {
+      "proper_name_confirmation": "The precise Anthropic response window and the Kim transition window corroborate “for Anthropic.” The named public transcripts corroborate DeepSeek, written as its standard brand name.",
+      "uncertain_fragment": {
+        "source_region_s": [
+          6763.21,
+          6765.71
+        ],
+        "finding": "A tiny window crossing to Kim produced “where there’s” starting 6765.03 s, where original speech from Kim’s new question begins after a low-signal interval. The isolated answer 6757.33–6764.75 s and isolated tail 6762.57–6764.72 s both end with “distillation.”",
+        "evidence": [
+          "kim-first-answer-only.srt",
+          "kim-distillation-before-transition.srt",
+          "kim-distillation-tight.json",
+          "kim-distillation-energy.tsv"
+        ],
+        "treatment": "Caption the verified full sentence; preserve the uninterrupted original audio."
+      },
+      "timing_evidence": "Model word times, overlapped short windows and waveform levels; manual audition was not performed."
+    },
+    "transcript_references": [
+      "https://longscribe.com/transcripts/jensen-huang-senate-banking-hearing-export-controls-december-3-2026",
+      "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/"
+    ]
+  },
+  "transcription_work_directory": ".work/senate-19/audio",
+  "transcription_model_sha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+  "speaker_colors": {
+    "kim": "#FFE08A",
+    "huang": "#89F1DC"
+  },
+  "source_crop": {
+    "zoom": 1.29,
+    "center_x": 0.545,
+    "center_y": 0.0
+  },
+  "source_punch_ins": [
+    {
+      "start": 37.66,
+      "end": 41.75,
+      "zoom": 2.04,
+      "center_x": 0.752,
+      "center_y": 0.286,
+      "push_in_seconds": 0.55
+    },
+    {
+      "start": 59.88,
+      "end": 65.54,
+      "zoom": 2.04,
+      "center_x": 0.752,
+      "center_y": 0.286,
+      "push_in_seconds": 0.55
+    },
+    {
+      "start": 76.36,
+      "end": 81.94,
+      "zoom": 2.04,
+      "center_x": 0.752,
+      "center_y": 0.286,
+      "push_in_seconds": 0.55
+    }
+  ],
+  "focus_cards": [
+    {
+      "start": 4.34,
+      "end": 10.06,
+      "text": "中國是否大規模\n蒸餾美國模型？",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 25.64,
+      "end": 34.86,
+      "text": "金安迪追問\nClaude 帳號問題"
+    },
+    {
+      "start": 37.62,
+      "end": 41.75,
+      "text": "黃仁勳說不熟悉\n建議詢問 Anthropic"
+    },
+    {
+      "start": 69.53,
+      "end": 75.36,
+      "text": "DeepSeek 是否用了\n輝達晶片？",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    }
+  ],
+  "technical_checks": {
+    "status": "PASS",
+    "source_file_sha256_matches_metadata": "PASS",
+    "source_pcm_zero_shift_correlation": 0.9999409,
+    "pcm_samples_compared_16khz_mono": 1311040,
+    "audio_is_original_continuous_source": "PASS",
+    "full_decode": "PASS",
+    "faststart": "PASS",
+    "picture": "1080×1920 H.264 yuv420p 30fps",
+    "audio": "48 kHz stereo AAC",
+    "output_frames": 2458,
+    "source_duration_seconds": 81.94,
+    "video_duration_seconds": 81.933333,
+    "audio_duration_seconds": 81.94,
+    "audio_video_length_difference_seconds": -0.006667,
+    "bilingual_cues": 25,
+    "srt_matches_ass_text_grid_and_speaker_style": "PASS",
+    "speaker_color_pixel_evidence": {
+      "Opening question": {
+        "seconds": 9.0,
+        "speaker": "kim",
+        "zh": {
+          "kim": 2184,
+          "huang": 0
+        },
+        "en": {
+          "kim": 650,
+          "huang": 0
+        }
+      },
+      "Claude follow-up": {
+        "seconds": 28.1,
+        "speaker": "kim",
+        "zh": {
+          "kim": 1606,
+          "huang": 0
+        },
+        "en": {
+          "kim": 674,
+          "huang": 0
+        }
+      },
+      "Huang refers to Anthropic": {
+        "seconds": 40.6,
+        "speaker": "huang",
+        "zh": {
+          "kim": 0,
+          "huang": 1696
+        },
+        "en": {
+          "kim": 0,
+          "huang": 800
+        }
+      },
+      "Huang on the possibility of stopping it": {
+        "seconds": 64.0,
+        "speaker": "huang",
+        "zh": {
+          "kim": 0,
+          "huang": 1134
+        },
+        "en": {
+          "kim": 0,
+          "huang": 695
+        }
+      },
+      "Kim asks about DeepSeek": {
+        "seconds": 71.7,
+        "speaker": "kim",
+        "zh": {
+          "kim": 1812,
+          "huang": 0
+        },
+        "en": {
+          "kim": 1056,
+          "huang": 0
+        }
+      },
+      "Huang closes in close-up": {
+        "seconds": 80.1,
+        "speaker": "huang",
+        "zh": {
+          "kim": 0,
+          "huang": 1516
+        },
+        "en": {
+          "kim": 0,
+          "huang": 921
+        }
+      }
+    },
+    "animated_focus_cards": 4,
+    "all_cards_have_ass_animation": "PASS",
+    "pure_text_credit": "PASS",
+    "no_orange_header_panel": "PASS",
+    "strong_orange_fraction_maximum_in_header": 0.0,
+    "preview_frame_times_seconds": [
+      9.0,
+      28.1,
+      37.93,
+      40.6,
+      71.7,
+      80.1
+    ],
+    "mp4_sha256": "fcab9411fcd7b81c8e0d704d6685c4eb633b393cf1434f1d542d4c727bfa180c",
+    "mp4_bytes": 15381125
+  },
+  "motion_checks": {
+    "status": "PASS",
+    "checked_mp4_sha256": "fcab9411fcd7b81c8e0d704d6685c4eb633b393cf1434f1d542d4c727bfa180c",
+    "samples": [
+      {
+        "push": 1,
+        "stage": "before",
+        "at_seconds": 37.567,
+        "correlation": {
+          "expected": 0.9756,
+          "base": 0.9756,
+          "close": -0.0576
+        }
+      },
+      {
+        "push": 1,
+        "stage": "during",
+        "at_seconds": 37.933,
+        "correlation": {
+          "expected": 0.9698,
+          "base": 0.1597,
+          "close": 0.0948
+        }
+      },
+      {
+        "push": 1,
+        "stage": "settled",
+        "at_seconds": 38.567,
+        "correlation": {
+          "expected": 0.9923,
+          "base": -0.0721,
+          "close": 0.9923
+        }
+      },
+      {
+        "push": 1,
+        "stage": "returned",
+        "at_seconds": 41.8,
+        "correlation": {
+          "expected": 0.9884,
+          "base": 0.9884,
+          "close": -0.1065
+        }
+      },
+      {
+        "push": 2,
+        "stage": "before",
+        "at_seconds": 59.8,
+        "correlation": {
+          "expected": 0.9855,
+          "base": 0.9855,
+          "close": -0.0771
+        }
+      },
+      {
+        "push": 2,
+        "stage": "during",
+        "at_seconds": 60.167,
+        "correlation": {
+          "expected": 0.9465,
+          "base": 0.1361,
+          "close": 0.1711
+        }
+      },
+      {
+        "push": 2,
+        "stage": "settled",
+        "at_seconds": 60.767,
+        "correlation": {
+          "expected": 0.9907,
+          "base": -0.0861,
+          "close": 0.9907
+        }
+      },
+      {
+        "push": 2,
+        "stage": "returned",
+        "at_seconds": 65.6,
+        "correlation": {
+          "expected": 0.9883,
+          "base": 0.9883,
+          "close": -0.0605
+        }
+      },
+      {
+        "push": 3,
+        "stage": "before",
+        "at_seconds": 76.267,
+        "correlation": {
+          "expected": 0.9882,
+          "base": 0.9882,
+          "close": 0.0397
+        }
+      },
+      {
+        "push": 3,
+        "stage": "during",
+        "at_seconds": 76.633,
+        "correlation": {
+          "expected": 0.9692,
+          "base": 0.2032,
+          "close": 0.1966
+        }
+      },
+      {
+        "push": 3,
+        "stage": "settled",
+        "at_seconds": 77.267,
+        "correlation": {
+          "expected": 0.9859,
+          "base": 0.0436,
+          "close": 0.9859
+        }
+      },
+      {
+        "push": 3,
+        "stage": "final_frame",
+        "at_seconds": 81.9,
+        "correlation": {
+          "expected": 0.9922,
+          "base": -0.0092,
+          "close": 0.9922
+        }
+      }
+    ]
+  },
+  "crop_refinement": {
+    "status": "PASS",
+    "checked_mp4_sha256": "fcab9411fcd7b81c8e0d704d6685c4eb633b393cf1434f1d542d4c727bfa180c",
+    "initial_mp4_sha256": "5622fe0c8c7d84d96f302fa545fa4da74825373ffaf016fd52b1c71c8a94a874",
+    "crop_before": {
+      "zoom": 1.22,
+      "center_x": 0.52,
+      "center_y": 0.0
+    },
+    "crop_after": {
+      "zoom": 1.29,
+      "center_x": 0.545,
+      "center_y": 0.0
+    },
+    "test_region_360x640": [
+      8,
+      353,
+      66,
+      363
+    ],
+    "samples": [
+      {
+        "seconds": 25.7,
+        "initial_saturated_blue_pixels": 0,
+        "revised_saturated_blue_pixels": 0
+      },
+      {
+        "seconds": 28.1,
+        "initial_saturated_blue_pixels": 368,
+        "revised_saturated_blue_pixels": 0
+      },
+      {
+        "seconds": 30.7,
+        "initial_saturated_blue_pixels": 373,
+        "revised_saturated_blue_pixels": 0
+      },
+      {
+        "seconds": 33.7,
+        "initial_saturated_blue_pixels": 368,
+        "revised_saturated_blue_pixels": 0
+      }
+    ]
+  },
+  "mobile_review": {
+    "status": "PASS",
+    "checked_mp4_sha256": "fcab9411fcd7b81c8e0d704d6685c4eb633b393cf1434f1d542d4c727bfa180c",
+    "method": "獨立視覺複核，從定稿實際解碼並觀看 51 張 360 × 640 畫格。",
+    "source_range_seconds": [
+      6744.24,
+      6826.18
+    ],
+    "duration_seconds": 81.94,
+    "video_frame_count": 2458,
+    "frames_per_second": 30,
+    "source_crop": {
+      "zoom": 1.29,
+      "center_x": 0.545,
+      "center_y": 0.0
+    },
+    "sample_frame_count": 51,
+    "sample_groups": {
+      "opening": {
+        "evidence": ".work/senate-19/review/final-fcab9411/opening.jpg",
+        "frame_indices": [
+          0,
+          27,
+          114,
+          123,
+          267,
+          468
+        ],
+        "times_seconds": [
+          0.0,
+          0.9,
+          3.8,
+          4.1,
+          8.9,
+          15.6
+        ]
+      },
+      "long-est": {
+        "evidence": ".work/senate-19/review/final-fcab9411/long-est.jpg",
+        "frame_indices": [
+          816,
+          921,
+          2151,
+          157,
+          1011,
+          803,
+          2102,
+          2457
+        ],
+        "times_seconds": [
+          27.2,
+          30.7,
+          71.7,
+          5.233,
+          33.7,
+          26.767,
+          70.067,
+          81.9
+        ]
+      },
+      "card-1": {
+        "evidence": ".work/senate-19/review/final-fcab9411/card-1.jpg",
+        "frame_indices": [
+          129,
+          132,
+          216,
+          300,
+          302
+        ],
+        "times_seconds": [
+          4.3,
+          4.4,
+          7.2,
+          10.0,
+          10.067
+        ]
+      },
+      "card-2": {
+        "evidence": ".work/senate-19/review/final-fcab9411/card-2.jpg",
+        "frame_indices": [
+          768,
+          771,
+          908,
+          1044,
+          1046
+        ],
+        "times_seconds": [
+          25.6,
+          25.7,
+          30.267,
+          34.8,
+          34.867
+        ]
+      },
+      "card-3": {
+        "evidence": ".work/senate-19/review/final-fcab9411/card-3.jpg",
+        "frame_indices": [
+          1127,
+          1131,
+          1191,
+          1251,
+          1253
+        ],
+        "times_seconds": [
+          37.567,
+          37.7,
+          39.7,
+          41.7,
+          41.767
+        ]
+      },
+      "card-4": {
+        "evidence": ".work/senate-19/review/final-fcab9411/card-4.jpg",
+        "frame_indices": [
+          2084,
+          2088,
+          2174,
+          2259,
+          2261
+        ],
+        "times_seconds": [
+          69.467,
+          69.6,
+          72.467,
+          75.3,
+          75.367
+        ]
+      },
+      "push-1": {
+        "evidence": ".work/senate-19/review/final-fcab9411/push-1.jpg",
+        "frame_indices": [
+          1128,
+          1134,
+          1139,
+          1148,
+          1252,
+          1253
+        ],
+        "times_seconds": [
+          37.6,
+          37.8,
+          37.967,
+          38.267,
+          41.733,
+          41.767
+        ]
+      },
+      "push-2": {
+        "evidence": ".work/senate-19/review/final-fcab9411/push-2.jpg",
+        "frame_indices": [
+          1795,
+          1801,
+          1806,
+          1814,
+          1966,
+          1967
+        ],
+        "times_seconds": [
+          59.833,
+          60.033,
+          60.2,
+          60.467,
+          65.533,
+          65.567
+        ]
+      },
+      "push-3": {
+        "evidence": ".work/senate-19/review/final-fcab9411/push-3.jpg",
+        "frame_indices": [
+          2289,
+          2295,
+          2300,
+          2309,
+          2403,
+          2457
+        ],
+        "times_seconds": [
+          76.3,
+          76.5,
+          76.667,
+          76.967,
+          80.1,
+          81.9
+        ]
+      },
+      "broadcast-strip": {
+        "evidence": ".work/senate-19/review/final-fcab9411/broadcast-strip.jpg",
+        "frame_indices": [
+          771,
+          816,
+          843,
+          908,
+          921,
+          1011
+        ],
+        "times_seconds": [
+          25.7,
+          27.2,
+          28.1,
+          30.267,
+          30.7,
+          33.7
+        ]
+      }
+    },
+    "source_punch_in_windows_seconds": [
+      [
+        37.66,
+        41.75
+      ],
+      [
+        59.88,
+        65.54
+      ],
+      [
+        76.36,
+        81.94
+      ]
+    ],
+    "card_windows_seconds": [
+      [
+        4.34,
+        10.06
+      ],
+      [
+        25.64,
+        34.86
+      ],
+      [
+        37.62,
+        41.75
+      ],
+      [
+        69.53,
+        75.36
+      ]
+    ],
+    "criteria": [
+      {
+        "dimension": "構圖、視覺層級與取景",
+        "weight": 20,
+        "rating": 5,
+        "observation": "開頭是原始轉播的黃仁勳聆聽鏡頭，金安迪的署名清楚。原片切到提問者後，人物取景自然轉為雙人與三次特寫，三段近景都保留髮頂、側臉與下巴。",
+        "evidence": [
+          ".work/senate-19/review/final-fcab9411/opening.jpg",
+          ".work/senate-19/review/final-fcab9411/push-1.jpg",
+          ".work/senate-19/review/final-fcab9411/push-2.jpg",
+          ".work/senate-19/review/final-fcab9411/push-3.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "字體、可讀性與資訊清楚度",
+        "weight": 15,
+        "rating": 4,
+        "observation": "最長的中英字幕各自維持最多兩行。超過 1.6 億次、24,000 個不實帳號均落在金安迪署名的字幕中。底部來源字在手機尺寸偏小，仍可辨。",
+        "evidence": [
+          ".work/senate-19/review/final-fcab9411/long-est.jpg",
+          ".work/senate-19/review/final-fcab9411/broadcast-strip.jpg",
+          ".work/senate-19/review/final-fcab9411/card-4.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "配色、對比與影像",
+        "weight": 20,
+        "rating": 4,
+        "observation": "深底的白黃雙行標題、金安迪淡金與黃仁勳薄荷青雙語皆可辨。兩倍近景的原片細節稍柔，五官與表情仍清楚。",
+        "evidence": [
+          ".work/senate-19/review/final-fcab9411/opening.jpg",
+          ".work/senate-19/review/final-fcab9411/card-2.jpg",
+          ".work/senate-19/review/final-fcab9411/card-3.jpg",
+          ".work/senate-19/review/final-fcab9411/push-3.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "間距、一致性與細節",
+        "weight": 15,
+        "rating": 5,
+        "observation": "全程使用純文字 C-SPAN 來源，題卡、圖示、字幕與兩位人物分區清楚。複核 25.70、28.10、30.70 與 33.70，原播左下的標題殘字已清除。",
+        "evidence": [
+          ".work/senate-19/review/final-fcab9411/opening.jpg",
+          ".work/senate-19/review/final-fcab9411/broadcast-strip.jpg",
+          ".work/senate-19/review/final-fcab9411/card-1.jpg",
+          ".work/senate-19/review/final-fcab9411/card-4.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "運鏡與畫面連續性",
+        "weight": 15,
+        "rating": 5,
+        "observation": "四卡均檢查淡入、停留、淡出。三次推鏡有中間取景。41.733 到 41.767 秒、65.533 到 65.567 秒各於相鄰幀回雙人。第三段特寫維持到 81.900 秒最後一幀，末句仍完整可讀。",
+        "evidence": [
+          ".work/senate-19/review/final-fcab9411/push-1.jpg",
+          ".work/senate-19/review/final-fcab9411/push-2.jpg",
+          ".work/senate-19/review/final-fcab9411/push-3.jpg",
+          ".work/senate-19/review/final-fcab9411/card-1.jpg",
+          ".work/senate-19/review/final-fcab9411/card-2.jpg",
+          ".work/senate-19/review/final-fcab9411/card-3.jpg",
+          ".work/senate-19/review/final-fcab9411/card-4.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "版型參考、風格與用途",
+        "weight": 15,
+        "rating": 5,
+        "observation": "深色標題區、中央人物與四張粗描邊卡符合人物焦點新聞版型。DeepSeek 卡保留問句，末句保留黃仁勳對中國企業使用晶片的一般性回答。",
+        "evidence": [
+          ".work/senate-19/review/final-fcab9411/opening.jpg",
+          ".work/senate-19/review/final-fcab9411/card-3.jpg",
+          ".work/senate-19/review/final-fcab9411/card-4.jpg",
+          ".work/senate-19/review/final-fcab9411/push-3.jpg"
+        ],
+        "status": "PASS"
+      }
+    ],
+    "weighted_score": 93.0,
+    "critical_defects": 0,
+    "revision_check": {
+      "initial_preview_sha256": "5622fe0c8c7d84d96f302fa545fa4da74825373ffaf016fd52b1c71c8a94a874",
+      "initial_evidence": ".work/senate-19/review/final-5622fe0c/long-est.jpg",
+      "final_evidence": ".work/senate-19/review/final-fcab9411/broadcast-strip.jpg",
+      "rechecked_at_seconds": [
+        25.7,
+        28.1,
+        30.7,
+        33.7
+      ],
+      "status": "PASS"
+    },
+    "minor_findings": [
+      "畫窗下緣掠過金安迪原景桌牌，雙語姓名仍清楚。",
+      "兩倍近景細節稍柔，手機尺寸的 C-SPAN 來源字較小但仍可辨。"
+    ],
+    "facebook_app_playback": "NOT_RUN",
+    "scope": "獨立畫面及動態抽查。原音與字幕時序另有技術驗收。"
+  },
+  "render_wall_seconds": 37.85,
+  "output": {
+    "file": "delivery/19-kim-huang-original.mp4",
+    "sha256": "fcab9411fcd7b81c8e0d704d6685c4eb633b393cf1434f1d542d4c727bfa180c",
+    "subtitles": "subtitles/19-kim-huang-bilingual.srt",
+    "preview": "qa/19-kim-huang-preview.jpg",
+    "edit": "edit/19-kim-huang.json"
+  },
+  "facebook_app_playback": "NOT_RUN"
+}

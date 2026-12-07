@@ -1,0 +1,545 @@
+1
+00:00:00,200 --> 00:00:01,750
+謝謝。黃先生，午安。
+Thank you. Good afternoon, Mr. Huang.
+
+2
+00:00:01,750 --> 00:00:07,140
+您今天作證提到，
+曾接到總統兩通電話，
+You testified today that you received
+two phone calls from the President
+
+3
+00:00:07,140 --> 00:00:11,820
+還有一通范斯副總統來電，
+談及讓您復職一事。
+and one phone call from VP Vance
+regarding getting your job back.
+
+4
+00:00:11,820 --> 00:00:15,880
+在這幾通電話中，美國證交會的調查
+And during those phone calls, did an SEC investigation
+
+5
+00:00:15,880 --> 00:00:19,400
+是否曾在
+您接到的通話中被提及？
+come up on any of the phone calls you received?
+
+6
+00:00:21,300 --> 00:00:22,250
+沒有，參議員女士。
+No, ma'am.
+
+7
+00:00:22,300 --> 00:00:25,420
+我想知道，黃先生，請回答是或否。
+So I want to know, Mr. Huang, yes or no.
+
+8
+00:00:25,420 --> 00:00:30,150
+總統、副總統或任何白宮官員，
+Did the President, the VP, or any of the officials
+
+9
+00:00:30,150 --> 00:00:33,310
+是否曾承諾保護您
+from the White House promise to protect you
+
+10
+00:00:33,310 --> 00:00:36,540
+或輝達免受美國證交會調查？
+or NVIDIA from an SEC investigation?
+
+11
+00:00:37,280 --> 00:00:37,940
+沒有，參議員女士。
+No, ma'am.
+
+12
+00:00:39,000 --> 00:00:43,640
+那我可以推斷，
+證交會調查仍在進行。
+So then I can assume that the
+current SEC investigation is ongoing.
+
+13
+00:00:43,640 --> 00:00:45,840
+現在讓我們回頭看。
+Now, let's take a step back.
+
+14
+00:00:45,840 --> 00:00:51,100
+您能否確認輝達
+在 2022 年曾與證交會和解？
+Can you confirm that NVIDIA
+settled with the SEC in 2022
+
+15
+00:00:51,100 --> 00:00:53,620
+因為財報揭露不足？
+for inadequate disclosures?
+
+16
+00:00:55,040 --> 00:00:56,460
+我不記得了。
+I don't recall.
+
+17
+00:00:57,580 --> 00:00:58,780
+您不記得了？
+You don't recall?
+
+18
+00:00:59,480 --> 00:01:04,120
+眾所周知，輝達當時並未充分說明
+Well, it's public knowledge that NVIDIA did not provide
+
+19
+00:01:04,120 --> 00:01:09,170
+中國業務拓展與
+內部銷售的成長狀況，
+ample information about the growth of its
+China business development, internal sales,
+
+20
+00:01:09,170 --> 00:01:13,060
+儘管紀錄顯示，
+對中銷售大幅飆升。
+despite records showing surging sales to China.
+
+21
+00:01:13,140 --> 00:01:17,780
+您是說您不熟悉這起證交會調查？
+You're saying you're unfamiliar
+with this SEC investigation?
+
+22
+00:01:17,800 --> 00:01:20,480
+我不是那個意思，
+我知道這件事，只是不記得。
+I'm not suggesting— I'm familiar with it.
+I just don't recall.
+
+23
+00:01:20,480 --> 00:01:25,100
+過去輝達發生很多事，
+我此刻一時想不起來。
+A lot has happened at NVIDIA over the past.
+I don't remember right now.
+
+24
+00:01:25,420 --> 00:01:28,570
+好。那您能否確認，
+證交會目前是否正針對
+Okay. Well,
+can you confirm then that the SEC has an active
+
+25
+00:01:28,570 --> 00:01:31,920
+輝達的會計作業進行調查？
+investigation into NVIDIA's accounting practices?
+
+26
+00:01:33,420 --> 00:01:37,940
+我知道與證交會有過討論，
+但我不清楚具體細節。
+I'm aware there's SEC discussions.
+I don't know the details of it.
+
+27
+00:01:38,300 --> 00:01:41,520
+好，討論也好、
+調查也罷，這點暫且算了。
+Okay. Discussions, investigation,
+we'll give you that one.
+
+28
+00:01:41,520 --> 00:01:45,540
+如今已有報導指出，
+證交會正調查貴公司是否
+Now, it's been publicly reported that
+the SEC is investigating whether you
+
+29
+00:01:45,540 --> 00:01:49,300
+再次對投資人隱匿重要資訊。
+concealed material information to investors again.
+
+30
+00:01:49,500 --> 00:01:54,290
+外界也不斷報導
+大規模 AI 晶片走私事件，
+And there's constant reporting
+about massive AI chip smuggling
+
+31
+00:01:54,290 --> 00:01:59,140
+貴公司的揭露文件
+卻只當作純屬假設。
+that your disclosures treat as really mere hypothetical.
+
+32
+00:01:59,140 --> 00:02:04,180
+我們把事實攤開來。
+據您 2025 年 7 月 SEC 申報，
+So let's set the record straight.
+According to your July 2025 SEC filing,
+
+33
+00:02:04,180 --> 00:02:10,360
+新加坡是最大市場，
+貢獻高達 22% 營收。
+Singapore was one of your largest markets,
+generating 22% of your revenue.
+
+34
+00:02:11,020 --> 00:02:17,700
+但在 2025 年 10 月，
+我覺得非常奇怪的是，
+But in your October 2025 report,
+which I find really, really strange,
+
+35
+00:02:17,700 --> 00:02:21,960
+您不再向投資人揭露
+來自新加坡的營收。
+you stopped disclosing revenue
+from Singapore to investors.
+
+36
+00:02:22,740 --> 00:02:28,120
+我想知道您是否認為
+新加坡銷售佔營收 22%。
+And I want to know whether you
+believe sales to Singapore is 22%.
+
+37
+00:02:28,120 --> 00:02:32,640
+這難道不是應該
+向投資人揭露的重要資訊嗎？
+Is that not material information that
+should be disclosed to investors?
+
+38
+00:02:32,840 --> 00:02:39,620
+參議員，我們調整揭露方式，
+正是為了釐清您的誤解。
+Senator, we changed our disclosure to
+address precisely your misunderstanding.
+
+39
+00:02:40,740 --> 00:02:45,380
+新加坡只是小城市國家。
+Singapore is a small city-state.
+
+40
+00:02:45,380 --> 00:02:50,820
+新加坡不可能佔我們公司
+高達 20% 的業務。
+It is impossible that Singapore is
+20% of our company's business.
+
+41
+00:02:51,440 --> 00:02:55,360
+全世界都非常清楚，
+新加坡不可能代表
+And because it is abundantly clear to
+everybody in the world that Singapore
+
+42
+00:02:55,360 --> 00:02:58,880
+輝達 20% 的業務，
+can't represent 20% of NVIDIA's business,
+
+43
+00:02:59,020 --> 00:03:01,820
+大家想了解輝達的業務
+究竟是如何運作。
+they wanted to understand how
+the NVIDIA business really worked.
+
+44
+00:03:02,020 --> 00:03:05,800
+黃先生，請容我打斷，
+因為我的時間有限，抱歉。
+Well, Mr. Huang,
+let me interrupt because I have limited time. Excuse me.
+
+45
+00:03:06,080 --> 00:03:11,700
+您 2025 年 7 月報告
+白紙黑字寫著新加坡
+Your report as of July of 2025,
+in fact, said that Singapore
+
+46
+00:03:11,700 --> 00:03:16,820
+是最大市場之一，
+貢獻了 22% 的營收。
+was one of your largest markets,
+generating 22% of your revenue.
+
+47
+00:03:16,940 --> 00:03:18,480
+我並不認為我有誤解這點。
+I don't think I misunderstand that.
+
+48
+00:03:18,480 --> 00:03:23,840
+新加坡是一個開單與採購中心，
+Singapore is a billing and procurement entities hub
+
+49
+00:03:23,840 --> 00:03:31,500
+許多跨國企業都會在當地
+設立開單與採購據點，
+where many companies locate their
+billings and procurement entities hub
+
+50
+00:03:31,500 --> 00:03:35,940
+因為當地有極佳
+且優惠的貿易條件。
+because they have such wonderful,
+such beneficial trade.
+
+51
+00:03:36,000 --> 00:03:39,760
+那我這麼說好了。
+我認為投資人已無法清楚評估
+Well, let me say this then. Investors,
+I think, cannot clearly assess
+
+52
+00:03:39,760 --> 00:03:43,760
+來自新加坡的銷售，
+因為這已不再列入您的——
+sales from Singapore anymore
+because it's no longer a part of your—
+
+53
+00:03:43,760 --> 00:03:47,540
+新加坡是個小城市國家，
+對終端客戶來說只是小市場。
+Singapore is a small city-state and
+it's a small region for customers.
+
+54
+00:03:47,740 --> 00:03:49,680
+但 22% 營收非常可觀。
+Well, 22% of revenue is significant.
+
+55
+00:03:50,000 --> 00:03:50,900
+從來就不是 22%。
+It has never been 22%.
+
+56
+00:03:50,900 --> 00:03:53,180
+容我這麼說，
+這正是我覺得耐人尋味之處。
+And let me just say this,
+and this is what I find interesting.
+
+57
+00:03:53,300 --> 00:03:59,280
+就在外界憂心
+新加坡公司走私晶片到中國時，
+At the exact moment people worry about
+Singapore firms smuggling chips to China
+
+58
+00:03:59,280 --> 00:04:04,500
+我們卻正好決定
+不讓投資人知道輝達的
+is the same moment we now decide
+investors shouldn't know whether NVIDIA's
+
+59
+00:04:04,500 --> 00:04:07,460
+晶片是否賣往新加坡，
+理由是您說當地市場太小。
+chips are being sold to Singapore
+because you said it's too small.
+
+60
+00:04:08,380 --> 00:04:11,860
+把這一切串起來。
+新加坡成了關鍵市場。
+And so let's put this all together.
+Singapore becomes a key market.
+
+61
+00:04:11,960 --> 00:04:13,600
+22% 就是關鍵市場。
+22% is a key market.
+
+62
+00:04:14,600 --> 00:04:20,400
+設在當地的中介商，
+像是 Megaspeed，而對方正好是
+Intermediaries based there,
+like Megaspeed, who just happens to be
+
+63
+00:04:20,400 --> 00:04:24,220
+與您有過婚外情的人，
+正協助讓中國非法取得晶片。
+a person you've had an affair with,
+are facilitating illegal chip access to China.
+
+64
+00:04:24,940 --> 00:04:30,020
+就在美國監管機構與
+投資人開始注意之際，
+And just as American regulators and
+investors are starting to take notice,
+
+65
+00:04:30,020 --> 00:04:33,020
+您和公司就修改了會計做法，
+you and your company change your accounting and
+
+66
+00:04:33,020 --> 00:04:37,240
+不再告訴大眾有多少
+銷售與新加坡有關。
+stop telling the public how much of
+your sales were tied to Singapore.
+
+67
+00:04:37,380 --> 00:04:40,520
+因此先生，
+我認為這不外乎三種可能之一。
+So I think, sir, that this is either one of three things.
+
+68
+00:04:40,540 --> 00:04:44,360
+不是謊言、彌天大謊，
+就是某種巧合。
+It's a lie, a damn lie,
+or this is a coincidence of some sort.
+
+69
+00:04:44,360 --> 00:04:49,300
+所以請問您，
+您覺得這一切發生只是巧合嗎？
+So let me ask you,
+do you think it's a coincidence that these things happen?
+
+70
+00:04:50,100 --> 00:04:53,860
+我認為您的說法完全錯誤。
+I believe your characterization is just wrong.
+
+71
+00:04:54,770 --> 00:04:59,260
+我們這麼做是為了向投資人
+提供更準確的財報揭露，
+We did it so that we could provide
+for better disclosure to investors,
+
+72
+00:04:59,260 --> 00:05:01,220
+投資人對此也相當肯定。
+and the investors appreciated that.
+
+73
+00:05:01,760 --> 00:05:05,500
+新加坡只是開單與採購主體，
+Singapore is a billing and procurement entity.
+
+74
+00:05:06,000 --> 00:05:11,100
+並非我們實際運交
+大量產品的最終目的地。
+It is not a region where we ship
+much product for destination.
+
+75
+00:05:11,300 --> 00:05:15,370
+股東希望我們呈現
+晶片究竟賣到哪裡、
+They wanted us to show them where do we sell chips to
+
+76
+00:05:15,370 --> 00:05:19,040
+以及這些客戶公司位於何處。
+and where are those companies located.
+
+77
+00:05:20,100 --> 00:05:23,980
+我們的供應鏈大多在亞洲。
+Much of our supply chain is in Asia.
+
+78
+00:05:24,700 --> 00:05:28,000
+但產品的最終目的地
+大多其實在美國。
+But much of the destination of
+the products are in America.
+
+79
+00:05:28,140 --> 00:05:33,180
+這或許會讓您驚訝，
+那 22% 其實有很大一部分——
+So surprisingly to you, probably that 22%,
+a lot of that actually—
+
+80
+00:05:33,180 --> 00:05:38,580
+那些資料中心與晶片的終點，
+其實都在美國境內。
+the destination of those data centers,
+those chips, are actually in America.
+
+81
+00:05:39,340 --> 00:05:42,380
+我們的股東希望我們
+把這兩者分開揭露。
+Our shareholders wanted us to break that apart.
+
+82
+00:05:43,020 --> 00:05:45,460
+因此我們的揭露其實更加完整。
+And so our disclosure was much more complete.
+
+83
+00:05:45,460 --> 00:05:49,020
+先生，
+您這麼說——我認為這件事已經
+I think, sir, you're giving this— I think that it's
+
+84
+00:05:49,020 --> 00:05:53,560
+顯而易見，您對投資人有所欺瞞。
+painfully obvious that you were
+dishonest to your investors.
+
+85
+00:05:53,560 --> 00:05:59,380
+令人擔憂的是，
+您未揭露這些資訊並不誠實。
+The concern is I don't think you
+were honest in not disclosing this.
+
+86
+00:05:59,540 --> 00:06:02,500
+在這時修改會計方式，
+看來絕非單純巧合。
+Changing this accounting seems more than a coincidence.
+
+87
+00:06:02,760 --> 00:06:07,200
+就您對投資人的揭露，
+這真的顯得很不誠實。
+It really does seem dishonest in terms
+of what you disclosed to your investors.
+
+88
+00:06:07,200 --> 00:06:08,800
+我們沒有對股東不誠實。
+We were not dishonest to our shareholders.

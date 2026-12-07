@@ -1,0 +1,197 @@
+{
+  "source_start": 10409.48,
+  "source_end": 10477.91,
+  "vertical_style": "fullscreen-news",
+  "caption_style": "sliding",
+  "fullscreen_split": {
+    "mode": "single-camera",
+    "single_center_x": 0.55
+  },
+  "title_lines": [
+    "「新加坡 22% 營收是謊言或巧合？」",
+    "黃仁勳反擊：終點大多在美國"
+  ],
+  "english_title": "Sen. Alsobrooks Challenges NVIDIA's 22% Singapore Revenue Disclosure — Jensen Huang Pushes Back",
+  "highlights": {},
+  "credit": "來源 美國參議院銀行委員會   |   當地時間 2026/12/03",
+  "progress_bar": true,
+  "audio_normalize": true,
+  "speaker_labels": {
+    "alsobrooks": "奧索布魯克斯｜參議員 · Alsobrooks",
+    "huang": "黃仁勳｜輝達執行長 · Jensen Huang"
+  },
+  "speaker_colors": {
+    "alsobrooks": "#FFFFFF",
+    "huang": "#FFFFFF"
+  },
+  "caption_outline": "#666E7A",
+  "speaker_nameplates": {
+    "alsobrooks": {
+      "role": "美國參議員",
+      "name": "奧索布魯克斯",
+      "side": "left",
+      "accent": "#FFE08A"
+    },
+    "huang": {
+      "role": "輝達執行長",
+      "name": "黃仁勳",
+      "side": "right",
+      "accent": "#76E5C5"
+    }
+  },
+  "focus_cards": [
+    {
+      "start": 0.4,
+      "end": 11.5,
+      "text": "謊言還是巧合？\n緊咬新加坡 22% 營收",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 43.0,
+      "end": 67.5,
+      "text": "供應鏈在亞洲\n晶片終點大多在美國",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 3.14,
+      "speaker": "alsobrooks",
+      "en": "So I think, sir, that this is either one of three things.",
+      "zh": "因此先生，\n我認為這不外乎三種可能之一。"
+    },
+    {
+      "start": 3.16,
+      "end": 6.98,
+      "speaker": "alsobrooks",
+      "en": "It's a lie, a damn lie,\nor this is a coincidence of some sort.",
+      "zh": "不是謊言、彌天大謊，\n就是某種巧合。"
+    },
+    {
+      "start": 6.98,
+      "end": 11.92,
+      "speaker": "alsobrooks",
+      "en": "So let me ask you,\ndo you think it's a coincidence that these things happen?",
+      "zh": "所以請問您，\n您覺得這一切發生只是巧合嗎？"
+    },
+    {
+      "start": 12.72,
+      "end": 16.48,
+      "speaker": "huang",
+      "en": "I believe your characterization is just wrong.",
+      "zh": "我認為您的說法完全錯誤。"
+    },
+    {
+      "start": 17.39,
+      "end": 21.88,
+      "speaker": "huang",
+      "en": "We did it so that we could provide\nfor better disclosure to investors,",
+      "zh": "我們這麼做是為了向投資人\n提供更準確的財報揭露，"
+    },
+    {
+      "start": 21.88,
+      "end": 23.84,
+      "speaker": "huang",
+      "en": "and the investors appreciated that.",
+      "zh": "投資人對此也相當肯定。"
+    },
+    {
+      "start": 24.38,
+      "end": 28.12,
+      "speaker": "huang",
+      "en": "Singapore is a billing and procurement entity.",
+      "zh": "新加坡只是開單與採購主體，"
+    },
+    {
+      "start": 28.62,
+      "end": 33.72,
+      "speaker": "huang",
+      "en": "It is not a region where we ship\nmuch product for destination.",
+      "zh": "並非我們實際運交\n大量產品的最終目的地。"
+    },
+    {
+      "start": 33.92,
+      "end": 37.99,
+      "speaker": "huang",
+      "en": "They wanted us to show them where do we sell chips to",
+      "zh": "股東希望我們呈現\n晶片究竟賣到哪裡、"
+    },
+    {
+      "start": 37.99,
+      "end": 41.66,
+      "speaker": "huang",
+      "en": "and where are those companies located.",
+      "zh": "以及這些客戶公司位於何處。"
+    },
+    {
+      "start": 42.72,
+      "end": 46.6,
+      "speaker": "huang",
+      "en": "Much of our supply chain is in Asia.",
+      "zh": "我們的供應鏈大多在亞洲。"
+    },
+    {
+      "start": 47.32,
+      "end": 50.62,
+      "speaker": "huang",
+      "en": "But much of the destination of\nthe products are in America.",
+      "zh": "但產品的最終目的地\n大多其實在美國。"
+    },
+    {
+      "start": 50.76,
+      "end": 55.8,
+      "speaker": "huang",
+      "en": "So surprisingly to you, probably that 22%,\na lot of that actually—",
+      "zh": "這或許會讓您驚訝，\n那 22% 其實有很大一部分——"
+    },
+    {
+      "start": 55.8,
+      "end": 61.2,
+      "speaker": "huang",
+      "en": "the destination of those data centers,\nthose chips, are actually in America.",
+      "zh": "那些資料中心與晶片的終點，\n其實都在美國境內。"
+    },
+    {
+      "start": 61.96,
+      "end": 65.0,
+      "speaker": "huang",
+      "en": "Our shareholders wanted us to break that apart.",
+      "zh": "我們的股東希望我們\n把這兩者分開揭露。"
+    },
+    {
+      "start": 65.64,
+      "end": 68.08,
+      "speaker": "huang",
+      "en": "And so our disclosure was much more complete.",
+      "zh": "因此我們的揭露其實更加完整。"
+    }
+  ],
+  "source_punch_ins": [],
+  "layout": {
+    "ticker_y_offset": 80,
+    "title_positions": [
+      {
+        "x": 523,
+        "y": 215
+      },
+      {
+        "x": 529,
+        "y": 96
+      }
+    ],
+    "nameplate_left_y": 1195,
+    "nameplate_left_x": 754,
+    "card_y": 1113,
+    "card_x": 291,
+    "credit_y": 1837,
+    "credit_x": 43,
+    "caption_y": 1316,
+    "caption_x": 79,
+    "title_sizes": [
+      null,
+      72
+    ]
+  },
+  "output_format": "youtube-vertical"
+}

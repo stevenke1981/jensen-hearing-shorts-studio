@@ -1,0 +1,579 @@
+1
+00:00:03,140 --> 00:00:03,720
+老兄！（mate）
+Mate.
+
+2
+00:00:05,060 --> 00:00:05,800
+嘿，最近好嗎？
+Hey, how you doing?
+
+3
+00:00:05,900 --> 00:00:06,900
+我是 TMZ 的，你好嗎？
+TMZ, how are you?
+
+4
+00:00:06,940 --> 00:00:07,650
+我很好。
+I'm doing good.
+
+5
+00:00:07,720 --> 00:00:08,460
+很高興見到你。
+Good to see you.
+
+6
+00:00:08,540 --> 00:00:08,920
+老兄？（mate）
+Mate.
+
+7
+00:00:08,920 --> 00:00:10,060
+你說麥克（Mike）？
+Mike?
+
+8
+00:00:10,100 --> 00:00:10,630
+是「老兄」（mate）。
+Mate.
+
+9
+00:00:10,670 --> 00:00:12,800
+喔，是 mate，老兄、老兄。
+Mate. Mate, mate.
+
+10
+00:00:12,830 --> 00:00:14,700
+我還以為你以為我叫麥克。
+I thought you thought my name was Mike.
+
+11
+00:00:14,730 --> 00:00:16,110
+沒有啦，沒有。
+No, no, no.
+
+12
+00:00:16,220 --> 00:00:17,760
+嘿，黃仁勳這件事……
+Hey, this Jensen thing—
+
+13
+00:00:17,880 --> 00:00:18,660
+（低聲）我們得走了。
+[Off mic] We gotta go.
+
+14
+00:00:18,900 --> 00:00:20,690
+黃仁勳這件事，在我看來，
+This Jensen thing, to me,
+
+15
+00:00:20,740 --> 00:00:24,640
+可能正在演變成我們這個時代的大醜聞。
+feels like it could be the scandal of our times brewing.
+
+16
+00:00:24,660 --> 00:00:27,300
+因為這些年，我們一直被告知，
+Because for years we've been told
+
+17
+00:00:27,310 --> 00:00:29,590
+這些東西不能流到中國。
+we've got to keep this stuff out of China.
+
+18
+00:00:29,600 --> 00:00:31,890
+如果中國什麼都比我們早研發出來，
+If China develops everything before us,
+
+19
+00:00:31,970 --> 00:00:33,030
+我們可能都會沒命。
+we'll all die, maybe.
+
+20
+00:00:33,120 --> 00:00:38,560
+現在在我看來，黃仁勳似乎有把晶片賣給中國。
+And now it seems to me like Jensen was selling chips to China.
+
+21
+00:00:38,900 --> 00:00:41,400
+他也許知情，也可能故意裝作沒看見。
+Maybe he knew about it. Maybe it was willful blindness.
+
+22
+00:00:41,540 --> 00:00:44,500
+但我想不通，他怎麼可能會不知道。
+But I don't know how he could not have known about that.
+
+23
+00:00:44,660 --> 00:00:45,950
+他可是個天才耶。
+He's like a genius guy.
+
+24
+00:00:46,020 --> 00:00:49,070
+如果後來證實，這些事早就有人知情，
+If it comes out that there was all of this knowledge,
+
+25
+00:00:49,090 --> 00:00:52,600
+那對全球最大的公司來說，代表什麼？
+what does that mean for the biggest company in the world?
+
+26
+00:00:52,650 --> 00:00:56,020
+對全球最大的國家來說，又代表什麼？
+And what does that mean for the biggest country in the world?
+
+27
+00:00:56,200 --> 00:00:57,510
+整件事被炒得太誇張了。
+It's all overblown.
+
+28
+00:00:57,680 --> 00:00:58,120
+什麼？
+What?
+
+29
+00:00:58,120 --> 00:01:02,100
+有些這類晶片在 Best Buy 就買得到，可以裝在遊戲電腦上。
+You can buy some of these chips at Best Buy for your gaming system.
+
+30
+00:01:02,180 --> 00:01:04,320
+這些玩意到時會上 eBay 賣——
+This crap's going to be sold on eBay—
+
+31
+00:01:04,510 --> 00:01:05,050
+什麼？
+What?
+
+32
+00:01:05,080 --> 00:01:06,620
+兩年後只剩零頭價。
+—pennies on the dollar in two years.
+
+33
+00:01:06,640 --> 00:01:08,800
+他們現在卻大驚小怪。
+And they're making a big deal about it.
+
+34
+00:01:08,990 --> 00:01:09,780
+你在開玩笑吧。
+You're kidding me.
+
+35
+00:01:09,820 --> 00:01:12,560
+中國自己就能做出這些東西。
+China's going to make this stuff on their own.
+
+36
+00:01:12,760 --> 00:01:15,170
+我覺得這根本是在小題大作。
+I think it's all about nothing.
+
+37
+00:01:15,350 --> 00:01:16,070
+你一定在開玩笑。
+You're kidding me.
+
+38
+00:01:16,220 --> 00:01:17,570
+不，我沒在開玩笑。
+No, I'm not kidding you.
+
+39
+00:01:17,660 --> 00:01:19,050
+數學是禁不了的。
+You can't ban math.
+
+40
+00:01:19,200 --> 00:01:20,340
+這是基本的數學。
+This is basic math.
+
+41
+00:01:20,400 --> 00:01:23,340
+說到 AI，最好的開放模型都來自中國。
+AI. Our best open models come from China.
+
+42
+00:01:23,440 --> 00:01:27,600
+這整件事，老兄，根本就是一堆鬼話。
+This is all a bunch of crap, man.
+
+43
+00:01:27,900 --> 00:01:30,700
+不是吧，老兄。AI 可能害死我們所有人，對不對？
+No, no, bro. AI can kill us all, right? Yes or no?
+
+44
+00:01:30,800 --> 00:01:31,350
+不會。
+No.
+
+45
+00:01:31,680 --> 00:01:34,280
+你不覺得 AI 可能讓人類滅絕，
+You don't think AI is an extinction-level type thing,
+
+46
+00:01:34,300 --> 00:01:36,360
+如果它變得比人類還聰明的話？
+if they get smarter than us?
+
+47
+00:01:36,520 --> 00:01:41,750
+有些 AI 公司執行長想讓你這樣以為，好讓你沒辦法在家用 AI。
+That's what some of the AI CEOs want you to think, so that you can't have it at your house.
+
+48
+00:01:41,840 --> 00:01:43,500
+他們想把 AI 留在自家的伺服器上。
+They want to keep it on their servers.
+
+49
+00:01:43,860 --> 00:01:50,130
+這整件事就是想把權力維持在少數人手裡。
+This is all about trying to maintain power among a limited set of people.
+
+50
+00:01:50,130 --> 00:01:53,520
+這跟什麼出口醜聞無關。
+This is not about some export scandal.
+
+51
+00:01:53,980 --> 00:01:55,290
+你不在意黃仁勳這件事？
+You don't care about the Jensen thing?
+
+52
+00:01:56,060 --> 00:01:57,080
+我覺得這全是……我在意。
+I think it's all… I care.
+
+53
+00:01:57,140 --> 00:01:59,800
+我覺得大家在這上面浪費了太多時間。
+I think people are wasting a lot of time on it.
+
+54
+00:01:59,820 --> 00:02:00,820
+浪費時間？
+Wasting time?
+
+55
+00:02:01,080 --> 00:02:02,060
+他們在浪費時間。
+They're wasting time.
+
+56
+00:02:02,360 --> 00:02:05,580
+不，我幾乎百分之百不同意你。
+No. I disagree with you, like, maybe 100 percent.
+
+57
+00:02:05,580 --> 00:02:06,440
+好。
+Okay.
+
+58
+00:02:06,680 --> 00:02:10,690
+我覺得這件事很重大，AI 的影響也非常大。
+I think it's huge, and I think that AI is massive.
+
+59
+00:02:11,030 --> 00:02:12,420
+我同意你。等等，其實……
+I agree with you. No, actually…
+
+60
+00:02:12,420 --> 00:02:15,360
+你知道我在麻省理工學院的 AI 實驗室待了六年嗎？
+Do you know I spent six years at the MIT AI lab?
+
+61
+00:02:15,440 --> 00:02:15,940
+喔，不知道。
+Oh, no.
+
+62
+00:02:16,760 --> 00:02:19,430
+所以你懂 AI，也不覺得它是威脅。
+So you know AI, and you don't think it's a threat.
+
+63
+00:02:19,430 --> 00:02:21,220
+好吧，這樣大概讓人安心一點。
+Okay. Well, that is reassuring, I guess.
+
+64
+00:02:21,400 --> 00:02:23,240
+這麼說吧，火是威脅嗎？
+It's like this. Is fire a threat?
+
+65
+00:02:23,880 --> 00:02:24,160
+是啊。
+Yeah.
+
+66
+00:02:26,740 --> 00:02:32,560
+因為人們試著把 AI 當作核能一樣看待。
+Because people are trying to treat AI like nuclear energy, okay?
+
+67
+00:02:33,440 --> 00:02:37,560
+他們說，AI 應該只有政府能用，可能害死所有人，
+It's something that only governments should use, and it could kill us all, or…
+
+68
+00:02:37,560 --> 00:02:41,040
+也能造福所有人，總之一定得由政府掌控。
+it could do wonderful things for us all, but government's got to control it.
+
+69
+00:02:41,040 --> 00:02:44,000
+AI 更像火，或者數學。
+AI is more like fire or math.
+
+70
+00:02:44,820 --> 00:02:47,280
+火能燒掉你的房子嗎？能。
+Can fire burn your house down? Yeah.
+
+71
+00:02:47,980 --> 00:02:50,840
+那我們該禁止大家在壁爐裡生火嗎？
+Should we keep people from putting it in their fireplaces?
+
+72
+00:02:50,840 --> 00:02:51,620
+我覺得 AI……
+I think AI…
+
+73
+00:02:51,620 --> 00:02:52,180
+爐子也不行嗎？
+In their stoves?
+
+74
+00:02:52,300 --> 00:02:54,320
+AI 比壁爐危險一點。
+AI is a bit more dangerous than a fireplace.
+
+75
+00:02:54,660 --> 00:02:58,360
+而且如果我們是在幫助中國這個對手……
+And I think that if we were helping China, our adversary…
+
+76
+00:02:58,360 --> 00:03:02,090
+你聽起來像那些說「書很危險」的人。
+You sound like somebody who's like, “Books are dangerous.”
+
+77
+00:03:02,090 --> 00:03:05,180
+幾百年前也有這樣的人，他們說……
+A few centuries ago there were people like that who said…
+
+78
+00:03:05,180 --> 00:03:07,950
+「書很危險，知識也很危險。」
+“Books are dangerous. Knowledge is dangerous.”
+
+79
+00:03:07,950 --> 00:03:09,640
+「喔，《聖經》也很危險。」
+“Oh, the Bible is dangerous.”
+
+80
+00:03:09,640 --> 00:03:14,300
+「我們不能印《聖經》。那樣會毀了社會。」
+“We can't print copies of the Bible. That'll… That'll ruin society.”
+
+81
+00:03:14,300 --> 00:03:16,200
+真的嗎？「只能讓教宗保管。」
+Really? “We gotta keep it with the Pope.”
+
+82
+00:03:16,380 --> 00:03:17,260
+我像那樣嗎？
+Is that what I'm like?
+
+83
+00:03:17,260 --> 00:03:19,300
+「書、書。我們才不能讓大家有書。」
+“The books, the books. No, we can't have books.”
+
+84
+00:03:19,400 --> 00:03:20,860
+我像個戴錫箔帽的陰謀論者嗎？
+Am I tinfoil hat?
+
+85
+00:03:21,080 --> 00:03:27,140
+不，你只是表現出人性中一直存在的那一面，害怕進步。
+No, you’re just like this human element that’s always existed that’s afraid of progress.
+
+86
+00:03:27,940 --> 00:03:28,480
+喔。
+Okay.
+
+87
+00:03:28,540 --> 00:03:34,420
+也容易受那些不替你著想的人影響，
+And, and, and, uh, susceptible to people who don’t have your best interests in mind,
+
+88
+00:03:34,420 --> 00:03:38,860
+他們會說：「嗯，這東西對你太強了。你不該懂這麼多。」
+who say, “Hmm… This stuff’s too strong for you. This is too much knowledge.”
+
+89
+00:03:38,860 --> 00:03:42,460
+可是……先不談 AI，如果那家最大的公司……
+But, but… AI aside, if the biggest company…
+
+90
+00:03:42,460 --> 00:03:46,830
+以為能擋住中國，這想法太可笑了。
+It’s like… it’s such a joke to think you’re gonna keep China from
+
+91
+00:03:46,830 --> 00:03:50,160
+想阻止他們做出跟我們一樣好的 AI？真是笑話。
+developing AI as good as ours. It’s a joke.
+
+92
+00:03:50,280 --> 00:03:52,300
+對，但如果是美國最大的公司……
+Yeah, but if the biggest company in America…
+
+93
+00:03:52,300 --> 00:03:53,920
+他們的腦袋比我們小嗎？
+Are their brains any smaller than ours?
+
+94
+00:03:54,020 --> 00:03:55,900
+科學上我不清楚，應該沒有吧。
+I’m not sure about the science. Probably not.
+
+95
+00:03:55,900 --> 00:03:59,080
+沒有。他們人更多，也在學校上數學課。
+No, and there’s more of them. And they study math in school.
+
+96
+00:03:59,460 --> 00:04:05,340
+如果美國最大的公司暗中賣東西，
+If the biggest company in America is secretly selling things,
+
+97
+00:04:05,340 --> 00:04:09,420
+先不談 AI，賣給我們的對手，還讓對方受益，
+let’s just take AI out of it, to our adversary that helps them in some way,
+
+98
+00:04:09,420 --> 00:04:14,000
+而社會大眾毫不知情，這難道不是壞事嗎？
+and we don’t know about it as a society, is that not a bad thing?
+
+99
+00:04:14,460 --> 00:04:15,720
+你不覺得這樣不好嗎？
+You don’t think that’s a bad thing?
+
+100
+00:04:15,720 --> 00:04:19,920
+你聽起來像是被徹底洗腦了。醒醒吧，醒醒吧。
+You sound totally brainwashed. Break out of it. Break out of it.
+
+101
+00:04:19,920 --> 00:04:23,340
+企業執行長和政府在耍你，
+It’s the CEOs and it’s the government that’s playing you
+
+102
+00:04:23,340 --> 00:04:26,720
+好讓你接觸不到他們掌握的知識。
+so that you won’t get the knowledge that they have.
+
+103
+00:04:27,000 --> 00:04:28,760
+他們想自己獨占。
+They want to keep it for themselves.
+
+104
+00:04:28,760 --> 00:04:32,480
+他們防的不是中國，而是你。
+It’s not about keeping it from China, it’s about keeping it from you.
+
+105
+00:04:33,260 --> 00:04:37,350
+要是他們有權不准黃仁勳賣晶片，
+If they have the right to keep Jensen Huang from selling chips
+
+106
+00:04:37,350 --> 00:04:40,180
+想擋誰就擋誰，那他們接著就會……
+to anybody they want, then they’re gonna keep…
+
+107
+00:04:40,180 --> 00:04:43,790
+到最後，他們會想辦法限制你使用這項技術，
+Eventually, they’re gonna try to keep it from you being able to use it
+
+108
+00:04:43,790 --> 00:04:45,680
+讓你只能在他們的伺服器上使用。
+anywhere but on their servers.
+
+109
+00:04:45,980 --> 00:04:47,500
+你說的權力關係，我同意。
+I agree with that power dynamic.
+
+110
+00:04:47,500 --> 00:04:49,480
+我覺得他們扣住了很多東西，不給我們。我想……
+I think they’re keeping a lot from us. I think…
+
+111
+00:04:49,480 --> 00:04:51,240
+我得先去處理點別的事。
+I gotta do some other stuff.
+
+112
+00:04:51,360 --> 00:04:53,620
+好，你先忙。嘿，謝謝你抽空，老兄。
+Yeah, you go. Hey, I appreciate your time, man.
+
+113
+00:04:53,620 --> 00:04:54,480
+隨時都可以。
+Always.
+
+114
+00:04:54,480 --> 00:04:55,880
+我會想想你說的話。
+I’m gonna think about what you said.
+
+115
+00:04:55,980 --> 00:04:57,380
+用左手握手啊。
+The left-handed handshake.
+
+116
+00:04:57,740 --> 00:04:58,760
+好，回頭見，老兄。
+All right. See you, mate.

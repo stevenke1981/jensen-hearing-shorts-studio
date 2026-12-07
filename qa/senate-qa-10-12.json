@@ -1,0 +1,141 @@
+{
+  "source": "https://www.youtube.com/watch?v=KHXsEA4Pg18",
+  "transcription": "OpenAI Whisper large-v3-turbo Q5_0, local whisper.cpp",
+  "video": "1080x1920 H.264 30fps",
+  "audio": "Original C-SPAN, AAC",
+  "facebook_app_playback": "NOT_RUN",
+  "outputs": [
+    {
+      "file": "delivery/10-kennedy-huang-original.mp4",
+      "source_start": 4898.78,
+      "source_end": 4937.04,
+      "seconds": 38.233333,
+      "bilingual_cues": 12,
+      "focus_cards": [
+        {
+          "start": 4.9,
+          "end": 8.15,
+          "text": "情報機構會用中間人？"
+        },
+        {
+          "start": 36.12,
+          "end": 38.26,
+          "text": "不知是否有人查核"
+        }
+      ],
+      "full_decode": "PASS",
+      "source_audio_correlation_zero_shift": 0.9999509,
+      "render_wall_seconds": 16.56,
+      "review_times": [
+        0.5,
+        6.525,
+        37.19,
+        37.26000000000022
+      ],
+      "sha256": "88c230b5bd00ec01e34347bcc64166abb3852215219044a8283761655fe15beb",
+      "srt_matches_burned_cues": true,
+      "independent_mobile_review": {
+        "size": "360x640",
+        "rubric": [
+          5,
+          4,
+          5,
+          5,
+          4,
+          5
+        ],
+        "score": 94,
+        "critical_defects": 0,
+        "evidence": "qa/10-kennedy-huang-preview.jpg"
+      }
+    },
+    {
+      "file": "delivery/11-warren-huang-original.mp4",
+      "source_start": 1713.12,
+      "source_end": 1770.05,
+      "seconds": 56.933333,
+      "bilingual_cues": 14,
+      "focus_cards": [
+        {
+          "start": 29.47,
+          "end": 34.88,
+          "text": "當時晶片是否轉運到中國？"
+        },
+        {
+          "start": 52.9,
+          "end": 56.62,
+          "text": "當時不認為該客戶曾轉運"
+        }
+      ],
+      "full_decode": "PASS",
+      "source_audio_correlation_zero_shift": 0.999951,
+      "render_wall_seconds": 25.2,
+      "review_times": [
+        0.5,
+        32.175,
+        54.76,
+        55.930000000000064
+      ],
+      "sha256": "05c18a37fc838272562c771821f71a6990a10938c23aeaf0d6a2ce102cbde54b",
+      "srt_matches_burned_cues": true,
+      "independent_mobile_review": {
+        "size": "360x640",
+        "rubric": [
+          5,
+          4,
+          5,
+          5,
+          4,
+          5
+        ],
+        "score": 94,
+        "critical_defects": 0,
+        "evidence": "qa/11-warren-huang-preview.jpg"
+      }
+    },
+    {
+      "file": "delivery/12-banks-huang-original.mp4",
+      "source_start": 8906.9,
+      "source_end": 8978.48,
+      "seconds": 71.566667,
+      "bilingual_cues": 19,
+      "focus_cards": [
+        {
+          "start": 12.4,
+          "end": 17.95,
+          "text": "提案：美國客戶優先"
+        },
+        {
+          "start": 67.78,
+          "end": 71.36,
+          "text": "黃仁勳：最先進技術美國優先"
+        }
+      ],
+      "full_decode": "PASS",
+      "source_audio_correlation_zero_shift": 0.999935,
+      "render_wall_seconds": 33.61,
+      "review_times": [
+        0.5,
+        15.175,
+        69.57,
+        70.57999999999993
+      ],
+      "sha256": "a216443752bb91690cb028d0f756c03844c0e6d0306e85f5de52374ffb62a3dc",
+      "srt_matches_burned_cues": true,
+      "independent_mobile_review": {
+        "size": "360x640",
+        "rubric": [
+          5,
+          4,
+          5,
+          5,
+          4,
+          5
+        ],
+        "score": 94,
+        "critical_defects": 0,
+        "evidence": "qa/12-banks-huang-preview.jpg"
+      }
+    }
+  ]
+}

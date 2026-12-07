@@ -1,0 +1,72 @@
+1
+00:00:00,100 --> 00:00:01,120
+華倫｜謝謝主席。
+Warren: Thank you, Mr. Chairman.
+
+2
+00:00:01,540 --> 00:00:03,760
+黃先生，去年您對大眾表示，
+Mr. Huang, last year you told the public
+
+3
+00:00:03,760 --> 00:00:07,600
+輝達晶片沒有被走私到中國。
+that NVIDIA chips are not being smuggled to China.
+
+4
+00:00:07,600 --> 00:00:13,020
+您在 2025 年 11 月接受彭博訪問，
+當時您說，
+In a Bloomberg interview in November 2025, you said that you, quote,
+
+5
+00:00:13,440 --> 00:00:17,090
+「逐一追查了每一項疑慮」。
+“chased down every single concern,” close quote,
+
+6
+00:00:17,090 --> 00:00:21,240
+您也在 2025 年 5 月對記者說，
+and you told reporters in May 2025 that, quote,
+
+7
+00:00:21,660 --> 00:00:25,820
+「沒有任何晶片遭轉運的證據。」
+“there’s no evidence of any chip diversion.”
+
+8
+00:00:26,360 --> 00:00:29,470
+您已宣誓作證，請您告訴我，
+You’re under oath now, so tell me,
+
+9
+00:00:29,470 --> 00:00:34,880
+您發表這些說法時，
+輝達晶片是否確實被轉運到中國？
+were NVIDIA’s chips in fact being diverted to China when you made those statements?
+
+10
+00:00:38,780 --> 00:00:44,460
+黃仁勳｜當時我所知道的報告與調查，
+Huang: At the time, the reports, the investigations that I knew of,
+
+11
+00:00:44,460 --> 00:00:46,900
+大多與 Megaspeed 有關。
+largely were related to Megaspeed.
+
+12
+00:00:47,520 --> 00:00:50,180
+如我先前所言，我現在仍這麼認為。
+And as I’ve said before, and I still believe now,
+
+13
+00:00:50,180 --> 00:00:52,500
+根據我們當時做的調查，
+the investigations we did at the time,
+
+14
+00:00:52,900 --> 00:00:56,620
+我們不認為 Megaspeed
+曾把晶片轉運到中國。
+we did not believe Megaspeed diverted chips to China.

@@ -1,0 +1,42 @@
+{
+  "model": "gpt-image-2.6-flare",
+  "method": "OpenAI Images API via the imagegen skill CLI",
+  "options": {
+    "size": "1024x1024",
+    "quality": "medium",
+    "background": "transparent",
+    "output_format": "png"
+  },
+  "outputs": [
+    {
+      "file": "question.png",
+      "prompt": "Two overlapping speech bubbles, one warm gold and one muted ivory. Their tails point in opposite directions and the interior is empty. Make one centered small-size editorial broadcast pictogram with a genuine transparent PNG canvas outside the subject. Clean bold silhouette, understated dimensional enamel detail, warm amber gold (#FFD477), ivory (#FFF1CD) and muted navy (#192537), consistent three-quarter front perspective with gentle top-left lighting. The symbol fills about 83% of the square with clear transparent margins and should remain identifiable at 24 pixels. Bold edges and low detail; no words, no letters, no numbers, no added logo, no enclosing background tile, no backdrop, no checkerboard, no diffuse shadow outside the object.",
+      "sha256": "4bdce5820c88a49c3c647b349e4759651e8eecdae6ddb34a723f8f8a2fc7d2d9",
+      "fully_transparent_fraction": 0.51308,
+      "alpha_range": [
+        0,
+        254
+      ]
+    },
+    {
+      "file": "document-review.png",
+      "prompt": "A dark slate folder with one ivory sheet and a warm-gold magnifying glass laid over its lower corner, communicating review. The sheet is blank except for two short plain engraved strokes. Make one centered small-size editorial broadcast pictogram with a genuine transparent PNG canvas outside the subject. Clean bold silhouette, understated dimensional enamel detail, warm amber gold (#FFD477), ivory (#FFF1CD) and muted navy (#192537), consistent three-quarter front perspective with gentle top-left lighting. The symbol fills about 83% of the square with clear transparent margins and should remain identifiable at 24 pixels. Bold edges and low detail; no words, no letters, no numbers, no added logo, no enclosing background tile, no backdrop, no checkerboard, no diffuse shadow outside the object.",
+      "sha256": "de14486a968609fe0f7945a17dbe191f78b660e1e560882b832ff1906c3606d0",
+      "fully_transparent_fraction": 0.52362,
+      "alpha_range": [
+        0,
+        254
+      ]
+    },
+    {
+      "file": "chip-check.png",
+      "prompt": "A simplified microchip with eight clean pins and a small warm-gold magnifying glass at one corner, communicating chip inspection. The center of the chip is a plain ivory inset. Make one centered small-size editorial broadcast pictogram with a genuine transparent PNG canvas outside the subject. Clean bold silhouette, understated dimensional enamel detail, warm amber gold (#FFD477), ivory (#FFF1CD) and muted navy (#192537), consistent three-quarter front perspective with gentle top-left lighting. The symbol fills about 83% of the square with clear transparent margins and should remain identifiable at 24 pixels. Bold edges and low detail; no words, no letters, no numbers, no added logo, no enclosing background tile, no backdrop, no checkerboard, no diffuse shadow outside the object.",
+      "sha256": "357295bce7d99bcea5fdb7e95e6b17047cfc4dc93bf241f4555bb449f4b206f0",
+      "fully_transparent_fraction": 0.499,
+      "alpha_range": [
+        0,
+        254
+      ]
+    }
+  ]
+}

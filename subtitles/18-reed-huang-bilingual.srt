@@ -1,0 +1,194 @@
+1
+00:00:00,220 --> 00:00:03,370
+里德: 您在 2025 年 5 月的
+財報電話會議上，
+Reed: Now, during your May 2025
+earnings call,
+
+2
+00:00:03,370 --> 00:00:08,410
+里德: 曾批評出口管制
+限制輝達向中國銷售，
+Reed: you criticized export rules
+restricting NVIDIA sales to China
+
+3
+00:00:08,410 --> 00:00:11,500
+里德: 因為這讓輝達認列了
+數十億美元的存貨減記，
+Reed: for costing NVIDIA
+a multibillion-dollar write-off on
+
+4
+00:00:11,500 --> 00:00:14,470
+里德: 那些存貨無法出售，
+也不能改作他用。
+Reed: inventory that cannot
+be sold or repurposed.
+
+5
+00:00:15,160 --> 00:00:18,540
+里德: 上個月，美國財政部
+與國家安全會議
+Reed: Last month, the Treasury Department
+and the National Security Council
+
+6
+00:00:18,540 --> 00:00:20,420
+里德: 擬訂了新的臨時規定。
+Reed: crafted new interim rules.
+
+7
+00:00:20,730 --> 00:00:24,980
+里德: 這些新規是否會
+大幅影響輝達的獲利？
+Reed: Will these new rules substantially
+impact NVIDIA’s profitability?
+
+8
+00:00:28,370 --> 00:00:30,340
+黃仁勳: 參議員，
+我剛才沒聽清楚。
+Huang: I barely heard that, sir.
+
+9
+00:00:30,360 --> 00:00:31,640
+黃仁勳: 可以請您再說一次嗎？
+Huang: May I ask you to…?
+
+10
+00:00:31,690 --> 00:00:32,700
+里德: 好，沒問題。
+Reed: Okay, fine.
+
+11
+00:00:33,220 --> 00:00:36,700
+里德: 出口管制有了新規定。
+Reed: There are new rules
+with respect to export controls.
+
+12
+00:00:36,840 --> 00:00:41,200
+里德: 您曾強烈批評
+拜登政府的管制規定。
+Reed: You criticized highly the rules
+in the Biden administration.
+
+13
+00:00:41,380 --> 00:00:44,340
+里德: 川普政府的規定
+也會造成同樣後果，
+Reed: Will the rules in the
+Trump administration have the same effect,
+
+14
+00:00:44,460 --> 00:00:48,530
+里德: 例如數十億美元的減記，
+以及無法出售的存貨？
+Reed: multibillion-dollar write-off
+and inventory that can’t be sold?
+
+15
+00:00:49,880 --> 00:00:51,740
+黃仁勳: 我們當時減記存貨，
+Huang: The inventory write-off
+that we had
+
+16
+00:00:51,740 --> 00:00:56,580
+黃仁勳: 是因為出口管制
+突然禁止出口 H20。
+Huang: was because the export control
+banned H20 abruptly.
+
+17
+00:00:56,580 --> 00:00:58,550
+黃仁勳: 一旦禁令生效……
+我們的供應鏈
+Huang: When it bans… and our supply chain
+
+18
+00:00:58,550 --> 00:01:01,750
+黃仁勳: 有九個月了，參議員，
+是說週期長達九個月。
+Huang: is nine months old, sir—
+nine months long.
+
+19
+00:01:01,760 --> 00:01:02,660
+里德: 不好意思。
+Reed: Excuse me.
+
+20
+00:01:02,930 --> 00:01:06,900
+里德: 這項新規來得有點突然。
+Reed: This is a somewhat abrupt new rule.
+
+21
+00:01:07,180 --> 00:01:11,460
+里德: 這些爭議才浮上檯面，
+新規似乎隨即公布。
+Reed: It seemed to descend immediately
+after all this controversy emerged.
+
+22
+00:01:11,670 --> 00:01:13,120
+黃仁勳: 參議員，我正要解釋。
+Huang: I was about to explain, sir.
+
+23
+00:01:13,300 --> 00:01:17,130
+黃仁勳: H20 是專為
+中國市場打造的。
+Huang: H20 was built only for China.
+
+24
+00:01:17,330 --> 00:01:21,020
+黃仁勳: 在供應鏈週期
+長達九個月的情況下，
+Huang: And so when the supply chain
+is nine months old
+
+25
+00:01:21,020 --> 00:01:23,990
+黃仁勳: 如果突然得知有新規，
+Huang: and we learn of a new rule
+that happens abruptly,
+
+26
+00:01:24,260 --> 00:01:27,430
+黃仁勳: 所有仍在生產的產品，
+我們稱作 WIP，
+Huang: then all of the work,
+what’s called WIP,
+
+27
+00:01:27,430 --> 00:01:31,390
+黃仁勳: 也就是在製品，
+全都得報廢。
+Huang: the work in process,
+has to be scrapped.
+
+28
+00:01:31,770 --> 00:01:33,380
+里德: 這次就不會再發生嗎？
+Reed: And that’s not going to happen now?
+
+29
+00:01:33,560 --> 00:01:34,890
+黃仁勳: 這次不一樣，
+Huang: This time it’s different
+
+30
+00:01:34,890 --> 00:01:39,370
+黃仁勳: 因為我們現在沒有販售
+只供中國的晶片。
+Huang: because we’re not selling chips
+that are only for China.
+
+31
+00:01:39,760 --> 00:01:43,640
+黃仁勳: 我們目前大多數的晶片，
+都能調配給不同客戶。
+Huang: Most of the chips that we have today
+are fungible across different customers.

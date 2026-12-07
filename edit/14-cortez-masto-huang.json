@@ -1,0 +1,249 @@
+{
+  "source_start": 5093.6,
+  "source_end": 5181.07,
+  "eyebrow": "美國參議院聽證｜2026.12.03",
+  "title_lines": [
+    "寇茲瑪斯托質詢",
+    "安全許可與通報義務",
+    "黃仁勳說明律師建議"
+  ],
+  "highlights": {
+    "安全許可": "yellow",
+    "通報義務": "red",
+    "律師建議": "yellow"
+  },
+  "credit": "影片來源　C-SPAN",
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 1.16,
+      "speaker": "masto",
+      "en": "Cortez Masto: Let me ask you this.",
+      "zh": "寇茲瑪斯托: 我再請教您。"
+    },
+    {
+      "start": 1.16,
+      "end": 4.12,
+      "speaker": "masto",
+      "en": "Cortez Masto: Isn’t it true that during\nyour time as NVIDIA’s CEO,",
+      "zh": "寇茲瑪斯托: 在您擔任\n輝達執行長期間，"
+    },
+    {
+      "start": 4.12,
+      "end": 7.72,
+      "speaker": "masto",
+      "en": "Cortez Masto: that you received a\nsecurity clearance from the U.S. government?",
+      "zh": "寇茲瑪斯托: 您確實曾獲美國政府\n核發安全許可，對嗎？"
+    },
+    {
+      "start": 10.04,
+      "end": 12.62,
+      "speaker": "huang",
+      "en": "Huang: Yes, I have received\nsecurity clearance in the past.",
+      "zh": "黃仁勳: 是，我過去\n曾獲得安全許可。"
+    },
+    {
+      "start": 12.62,
+      "end": 14.62,
+      "speaker": "masto",
+      "en": "Cortez Masto: And when you’ve received\nthat security clearance,",
+      "zh": "寇茲瑪斯托: 您在獲得\n安全許可後，"
+    },
+    {
+      "start": 14.62,
+      "end": 16.94,
+      "speaker": "masto",
+      "en": "Cortez Masto: it comes with\na security briefing",
+      "zh": "寇茲瑪斯托: 會接受\n安全簡報，"
+    },
+    {
+      "start": 16.94,
+      "end": 20.02,
+      "speaker": "masto",
+      "en": "Cortez Masto: on your obligations to protect\nclassified information, correct?",
+      "zh": "寇茲瑪斯托: 簡報會說明您有\n保護機密資訊的義務，對嗎？"
+    },
+    {
+      "start": 20.54,
+      "end": 22.4,
+      "speaker": "huang",
+      "en": "Huang: I did not fill out…",
+      "zh": "黃仁勳: 我沒有填……"
+    },
+    {
+      "start": 22.4,
+      "end": 24.72,
+      "speaker": "huang",
+      "en": "Huang: I don’t recall filling out the form.",
+      "zh": "黃仁勳: 我不記得\n填過那張表。"
+    },
+    {
+      "start": 24.72,
+      "end": 26.02,
+      "speaker": "huang",
+      "en": "Huang: I believe somebody in the company\nfilled out the form.",
+      "zh": "黃仁勳: 我想是\n公司其他人填的。"
+    },
+    {
+      "start": 26.02,
+      "end": 28.96,
+      "speaker": "masto",
+      "en": "Cortez Masto: There is a briefing that comes\nafter you receive that clearance",
+      "zh": "寇茲瑪斯托: 取得許可後\n會有一場簡報，"
+    },
+    {
+      "start": 28.96,
+      "end": 33.76,
+      "speaker": "masto",
+      "en": "Cortez Masto: on what you must do to comply\nto keep that clearance. Isn’t that correct?",
+      "zh": "寇茲瑪斯托: 說明要保有許可\n得遵守哪些規範，對嗎？"
+    },
+    {
+      "start": 34.8,
+      "end": 37.16,
+      "speaker": "huang",
+      "en": "Huang: I recall seeing a video,\nbut I don’t recall.",
+      "zh": "黃仁勳: 我記得看過一段影片，\n但我不記得了。"
+    },
+    {
+      "start": 37.16,
+      "end": 40.49,
+      "speaker": "masto",
+      "en": "Cortez Masto: All right, and in that briefing,\nyou were made aware that",
+      "zh": "寇茲瑪斯托: 好，那場簡報告訴您，"
+    },
+    {
+      "start": 40.49,
+      "end": 43.78,
+      "speaker": "masto",
+      "en": "Cortez Masto: violations of federal laws\nprotecting classified information",
+      "zh": "寇茲瑪斯托: 如果違反聯邦\n保護機密資訊的法律，"
+    },
+    {
+      "start": 43.78,
+      "end": 46.5,
+      "speaker": "masto",
+      "en": "Cortez Masto: can carry serious civil\nand criminal penalties,",
+      "zh": "寇茲瑪斯托: 可能面臨嚴重的\n民事與刑事處罰。"
+    },
+    {
+      "start": 46.5,
+      "end": 48.22,
+      "speaker": "masto",
+      "en": "Cortez Masto: and you were\nmade aware,",
+      "zh": "寇茲瑪斯托: 您也得知，"
+    },
+    {
+      "start": 48.22,
+      "end": 51.77,
+      "speaker": "masto",
+      "en": "Cortez Masto: to have that security clearance\nfrom the federal government,",
+      "zh": "寇茲瑪斯托: 若要持有聯邦政府的\n安全許可，"
+    },
+    {
+      "start": 51.77,
+      "end": 53.44,
+      "speaker": "masto",
+      "en": "Cortez Masto: that you were\nrequired to report",
+      "zh": "寇茲瑪斯托: 您就必須通報"
+    },
+    {
+      "start": 53.44,
+      "end": 55.94,
+      "speaker": "masto",
+      "en": "Cortez Masto: close and continuing contact\nwith foreign contacts,",
+      "zh": "寇茲瑪斯托: 與外國人士\n密切而持續的往來，"
+    },
+    {
+      "start": 56.94,
+      "end": 58.82,
+      "speaker": "masto",
+      "en": "Cortez Masto: especially\nromantic relationships.",
+      "zh": "寇茲瑪斯托: 尤其是\n感情關係。"
+    },
+    {
+      "start": 58.82,
+      "end": 60.77,
+      "speaker": "masto",
+      "en": "Cortez Masto: Did you ever report\nyour relationship",
+      "zh": "寇茲瑪斯托: 您曾向\n聯邦政府通報"
+    },
+    {
+      "start": 60.77,
+      "end": 63.0,
+      "speaker": "masto",
+      "en": "Cortez Masto: with Alice Huang\nto the federal government?",
+      "zh": "寇茲瑪斯托: 與 Alice Huang 的\n關係嗎？"
+    },
+    {
+      "start": 63.25,
+      "end": 64.74,
+      "speaker": "huang",
+      "en": "Huang: I did not.",
+      "zh": "黃仁勳: 我沒有。"
+    },
+    {
+      "start": 64.94,
+      "end": 67.94,
+      "speaker": "huang",
+      "en": "Huang: I did not put…",
+      "zh": "黃仁勳: 我沒有填……"
+    },
+    {
+      "start": 67.94,
+      "end": 73.22,
+      "speaker": "huang",
+      "en": "Huang: My understanding is that I did not\nhave to disclose Alice in the form.",
+      "zh": "黃仁勳: 據我了解，\n不必在表格上申報 Alice。"
+    },
+    {
+      "start": 74,
+      "end": 77.62,
+      "speaker": "huang",
+      "en": "Huang: I had a conversation with my attorneys,\nand they advised me so.",
+      "zh": "黃仁勳: 我跟律師談過，\n他們是這麼建議我的。"
+    },
+    {
+      "start": 78.22,
+      "end": 80.44,
+      "speaker": "masto",
+      "en": "Cortez Masto: So your attorneys are aware\nof your security clearance,",
+      "zh": "寇茲瑪斯托: 您的律師知道\n您持有安全許可，"
+    },
+    {
+      "start": 80.44,
+      "end": 82.36,
+      "speaker": "masto",
+      "en": "Cortez Masto: told you\nyou did not have to comply",
+      "zh": "寇茲瑪斯托: 卻告訴您\n不必遵守"
+    },
+    {
+      "start": 82.36,
+      "end": 84.68,
+      "speaker": "masto",
+      "en": "Cortez Masto: with the obligations of that\nsecurity clearance. Is that correct?",
+      "zh": "寇茲瑪斯托: 安全許可所附的義務。\n是這樣嗎？"
+    },
+    {
+      "start": 85.02,
+      "end": 87.32,
+      "speaker": "huang",
+      "en": "Huang: My attorneys gave me that advice,\nma’am.",
+      "zh": "黃仁勳: 律師是這樣建議我的，\n參議員。"
+    }
+  ],
+  "focus_cards": [
+    {
+      "start": 58.82,
+      "end": 63,
+      "text": "曾向聯邦政府申報？",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    },
+    {
+      "start": 63.25,
+      "end": 67.94,
+      "text": "黃仁勳稱未申報",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    }
+  ]
+}

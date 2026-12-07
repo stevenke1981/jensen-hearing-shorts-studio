@@ -1,0 +1,113 @@
+{
+  "source_start": 4898.78,
+  "source_end": 4937.04,
+  "credit": "影片來源　C-SPAN",
+  "eyebrow": "美國參議院聽證｜2026.12.03",
+  "title_lines": [
+    "甘迺迪質詢黃仁勳",
+    "安全團隊查過",
+    "Alice 的背景嗎？"
+  ],
+  "highlights": {
+    "甘迺迪": "yellow",
+    "背景": "red"
+  },
+  "focus_cards": [
+    {
+      "start": 4.9,
+      "end": 8.15,
+      "text": "情報機構會用中間人？"
+    },
+    {
+      "start": 36.12,
+      "end": 38.26,
+      "text": "不知是否有人查核"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.15,
+      "end": 5.15,
+      "speaker": "kennedy",
+      "en": "Kennedy: Were you aware that the Chinese intelligence services",
+      "zh": "甘迺迪｜你知道\n中國情報機構"
+    },
+    {
+      "start": 5.51,
+      "end": 8.15,
+      "speaker": "kennedy",
+      "en": "sometimes use intermediaries?",
+      "zh": "有時會透過中間人嗎？"
+    },
+    {
+      "start": 8.5,
+      "end": 10.85,
+      "speaker": "kennedy",
+      "en": "They don't just send somebody to talk to you",
+      "zh": "他們不會直接派人來找你，"
+    },
+    {
+      "start": 11.18,
+      "end": 14.04,
+      "speaker": "kennedy",
+      "en": "and say, “I want to be your best friend.\nI'm a Chinese spy.”",
+      "zh": "然後說：「我想當你最好的朋友。\n我是中國間諜。」"
+    },
+    {
+      "start": 14.04,
+      "end": 16.04,
+      "speaker": "kennedy",
+      "en": "It doesn't work that way, does it?",
+      "zh": "他們不會這樣做，對吧？"
+    },
+    {
+      "start": 18.96,
+      "end": 21.58,
+      "speaker": "kennedy",
+      "en": "And none of this raised a red flag?",
+      "zh": "這些事都沒讓你起疑嗎？"
+    },
+    {
+      "start": 22.28,
+      "end": 24.39,
+      "speaker": "huang",
+      "en": "Huang: I did not believe she was a spy.",
+      "zh": "黃仁勳｜我當時不認為她是間諜。"
+    },
+    {
+      "start": 24.74,
+      "end": 26.45,
+      "speaker": "huang",
+      "en": "It did not raise a red flag.",
+      "zh": "這沒有讓我起疑。"
+    },
+    {
+      "start": 26.45,
+      "end": 28.87,
+      "speaker": "kennedy",
+      "en": "Kennedy: Did you have your security services—",
+      "zh": "甘迺迪｜你有讓安全團隊……"
+    },
+    {
+      "start": 29.01,
+      "end": 30.45,
+      "speaker": "huang",
+      "en": "Huang: Clearly, I should have been more careful.",
+      "zh": "黃仁勳｜顯然我本該更謹慎。"
+    },
+    {
+      "start": 30.45,
+      "end": 33.2,
+      "speaker": "kennedy",
+      "en": "Kennedy: Did you have your security services vet her?",
+      "zh": "甘迺迪｜你有請安全團隊查核她的背景嗎？"
+    },
+    {
+      "start": 36.12,
+      "end": 38.24,
+      "speaker": "huang",
+      "en": "Huang: I don't know if anybody\nvetted her, sir.",
+      "zh": "黃仁勳｜我不知道有沒有人查核過她。"
+    }
+  ]
+}

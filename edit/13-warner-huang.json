@@ -1,0 +1,184 @@
+{
+  "source_start": 3346.34,
+  "source_end": 3431.09,
+  "credit": "影片來源　C-SPAN",
+  "eyebrow": "美國參議院聽證｜2026.12.03",
+  "title_lines": [
+    "華納追問出口合規",
+    "黃仁勳說明省略原因"
+  ],
+  "highlights": {
+    "出口合規": "yellow",
+    "省略原因": "red"
+  },
+  "focus_cards": [
+    {
+      "start": 51.02,
+      "end": 55.4,
+      "text": "是否違反出口管制？",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 64.35,
+      "end": 68.43,
+      "text": "黃仁勳: 想補充內容",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.08,
+      "end": 2.91,
+      "speaker": "warner",
+      "en": "Warner: You would agree that, as CEO,\nthe buck stops with you?",
+      "zh": "華納: 您是執行長，\n最終責任在您，對吧？"
+    },
+    {
+      "start": 4.52,
+      "end": 8.07,
+      "speaker": "huang",
+      "en": "Huang: I have the guidance, and I rely\non many people, but ultimately—",
+      "zh": "黃仁勳: 我會聽取建議，\n也仰賴很多人，但最終還是……"
+    },
+    {
+      "start": 8.34,
+      "end": 12.18,
+      "speaker": "warner",
+      "en": "Warner: Yes. And again, I've seen\nyour presentations many times.",
+      "zh": "華納: 是，我看過很多次您的簡報。"
+    },
+    {
+      "start": 12.33,
+      "end": 14.2,
+      "speaker": "warner",
+      "en": "Warner: You are the king of AI.",
+      "zh": "華納: 您是 AI 之王。"
+    },
+    {
+      "start": 14.35,
+      "end": 19.21,
+      "speaker": "warner",
+      "en": "Warner: You made very clear you had\nan unusual 60 direct reports,",
+      "zh": "華納: 您曾說，有多達 60 人\n直接向您報告，這很不尋常。"
+    },
+    {
+      "start": 19.36,
+      "end": 25.33,
+      "speaker": "warner",
+      "en": "Warner: because you wanted to know\neverything going on at NVIDIA at all times.",
+      "zh": "華納: 因為您希望隨時掌握\n輝達的所有情況。"
+    },
+    {
+      "start": 25.38,
+      "end": 27.69,
+      "speaker": "warner",
+      "en": "Warner: There's a remarkable record,",
+      "zh": "華納: 這項紀錄\n相當了不起。"
+    },
+    {
+      "start": 27.69,
+      "end": 31.53,
+      "speaker": "warner",
+      "en": "Warner: but that all indicated\nthat everything ends with you.",
+      "zh": "華納: 但這也顯示，\n凡事最終都由您負責。"
+    },
+    {
+      "start": 31.55,
+      "end": 36.59,
+      "speaker": "warner",
+      "en": "Warner: In fact, the market clearly\nreflected that when you were removed.",
+      "zh": "華納: 事實上，您被撤換時，\n市場反應也清楚反映了這一點。"
+    },
+    {
+      "start": 36.79,
+      "end": 40.34,
+      "speaker": "warner",
+      "en": "Warner: One thing struck me\nin your statement this morning.",
+      "zh": "華納: 今早的陳述裡，\n有一點讓我注意到。"
+    },
+    {
+      "start": 40.36,
+      "end": 45.8,
+      "speaker": "warner",
+      "en": "Warner: You removed a line from your House\ntestimony a couple of days earlier:",
+      "zh": "華納: 您今天的證詞省去了\n幾天前在眾議院說的一句話："
+    },
+    {
+      "start": 45.8,
+      "end": 48.89,
+      "speaker": "warner",
+      "en": "Warner: that NVIDIA complied with\nall U.S. export controls.",
+      "zh": "華納: 輝達遵守所有\n美國出口管制規定。"
+    },
+    {
+      "start": 48.91,
+      "end": 50.51,
+      "speaker": "warner",
+      "en": "Warner: You left that out today.",
+      "zh": "華納: 您今天沒提到這句。"
+    },
+    {
+      "start": 51.02,
+      "end": 55.4,
+      "speaker": "warner",
+      "en": "Warner: Are you now willing to acknowledge\nthat NVIDIA had violated those laws?",
+      "zh": "華納: 您現在願意承認，\n輝達曾違反這些規定嗎？"
+    },
+    {
+      "start": 56.55,
+      "end": 57.56,
+      "speaker": "huang",
+      "en": "Huang: No, sir.",
+      "zh": "黃仁勳: 不，參議員。"
+    },
+    {
+      "start": 58.25,
+      "end": 60.02,
+      "speaker": "warner",
+      "en": "Warner: Why did you take\nthe sentence out then?",
+      "zh": "華納: 那您為什麼\n刪掉這句？"
+    },
+    {
+      "start": 60.12,
+      "end": 64.33,
+      "speaker": "huang",
+      "en": "Huang: Because I had two opportunities\nto give opening statements,",
+      "zh": "黃仁勳: 因為我有兩次機會\n發表開場陳述，"
+    },
+    {
+      "start": 64.35,
+      "end": 68.43,
+      "speaker": "huang",
+      "en": "Huang: I thought it was a good opportunity\nto add more content. And so—",
+      "zh": "黃仁勳: 我想正好可以\n補充更多內容，所以……"
+    },
+    {
+      "start": 68.44,
+      "end": 72.46,
+      "speaker": "warner",
+      "en": "Warner: Excuse me. I'm not going to let you\nfilibuster your opening statement.",
+      "zh": "華納: 抱歉，我不會讓您用\n開場陳述來拖時間。"
+    },
+    {
+      "start": 72.78,
+      "end": 78.27,
+      "speaker": "warner",
+      "en": "Warner: In the House, you specifically said NVIDIA\ncomplied with all U.S. export control laws.",
+      "zh": "華納: 在眾議院，您明確說過，\n輝達遵守美國所有出口管制法規。"
+    },
+    {
+      "start": 78.36,
+      "end": 83.14,
+      "speaker": "warner",
+      "en": "Warner: It is more than a passing fancy\nthat you omitted that today.",
+      "zh": "華納: 您今天省略這句話，\n這不是一件小事。"
+    },
+    {
+      "start": 83.16,
+      "end": 84.73,
+      "speaker": "warner",
+      "en": "Warner: Let's move on.",
+      "zh": "華納: 我們談下一題。"
+    }
+  ]
+}

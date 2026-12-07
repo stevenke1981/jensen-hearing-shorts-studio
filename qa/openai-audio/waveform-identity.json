@@ -1,0 +1,23 @@
+{
+  "hearing": {
+    "offset_samples": 0,
+    "samples": 6525440,
+    "exact_wav_slice_of_master": true,
+    "decoded_aac_correlation_at_zero_sample_shift": 0.9999493254796626,
+    "decoded_samples": 6525440
+  },
+  "decoupling": {
+    "offset_samples": 5139840,
+    "samples": 581760,
+    "exact_wav_slice_of_master": true,
+    "decoded_aac_correlation_at_zero_sample_shift": 0.9999595531402123,
+    "decoded_samples": 581760
+  },
+  "remote-access": {
+    "offset_samples": 4306400,
+    "samples": 683360,
+    "exact_wav_slice_of_master": true,
+    "decoded_aac_correlation_at_zero_sample_shift": 0.9999418327204785,
+    "decoded_samples": 683360
+  }
+}

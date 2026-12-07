@@ -1,0 +1,766 @@
+{
+  "source_start": 10132.1,
+  "source_end": 10501.33,
+  "vertical_style": "fullscreen-news",
+  "caption_style": "sliding",
+  "fullscreen_split": {
+    "mode": "single-camera",
+    "single_center_x": 0.55
+  },
+  "title_lines": [
+    "奧索布魯克斯緊咬 SEC 調查",
+    "「新加坡營收 22% 突消失？」",
+    "黃仁勳正面反擊：從未欺瞞股東"
+  ],
+  "english_title": "Sen. Alsobrooks Presses Jensen Huang on SEC Probe: Why Did NVIDIA Stop Disclosing 22% Singapore Revenue?",
+  "highlights": {},
+  "credit": "來源 美國參議院銀行委員會   |   當地時間 2026/12/03",
+  "progress_bar": true,
+  "audio_normalize": true,
+  "speaker_labels": {
+    "alsobrooks": "奧索布魯克斯｜參議員 · Alsobrooks",
+    "huang": "黃仁勳｜輝達執行長 · Jensen Huang"
+  },
+  "speaker_colors": {
+    "alsobrooks": "#FFFFFF",
+    "huang": "#FFFFFF"
+  },
+  "caption_outline": "#666E7A",
+  "speaker_nameplates": {
+    "alsobrooks": {
+      "role": "美國參議員",
+      "name": "奧索布魯克斯",
+      "side": "left",
+      "accent": "#FFE08A"
+    },
+    "huang": {
+      "role": "輝達執行長",
+      "name": "黃仁勳",
+      "side": "right",
+      "accent": "#76E5C5"
+    }
+  },
+  "focus_cards": [
+    {
+      "start": 0.2,
+      "end": 3.8,
+      "text": "白宮來電護航？\n為何停揭 22% 營收",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 24.5,
+      "end": 37.0,
+      "text": "是否承諾護航\n免受證交會調查？",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 51.0,
+      "end": 62.0,
+      "text": "2022 證交會和解案\n黃仁勳：我不記得了",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    },
+    {
+      "start": 92.5,
+      "end": 102.0,
+      "text": "證交會正查會計？\n黃：僅知有過討論"
+    },
+    {
+      "start": 131.0,
+      "end": 144.0,
+      "text": "7 月報告寫 22%\n10 月突停止揭露",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    },
+    {
+      "start": 164.0,
+      "end": 178.5,
+      "text": "黃仁勳：新加坡\n不可能佔 20% 業務",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    },
+    {
+      "start": 198.5,
+      "end": 215.9,
+      "text": "黃仁勳：新加坡只是\n開單與採購中心",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    },
+    {
+      "start": 254.5,
+      "end": 266.0,
+      "text": "點名 Megaspeed\n疑非法轉供晶片",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    },
+    {
+      "start": 277.3,
+      "end": 289.5,
+      "text": "是謊言、彌天大謊\n還是單純巧合？",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 324.7,
+      "end": 345.4,
+      "text": "黃仁勳：供應鏈在亞洲\n晶片終點大多在美國"
+    },
+    {
+      "start": 358.0,
+      "end": 369.0,
+      "text": "指控隱匿不實\n黃：我們沒欺瞞股東"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.2,
+      "end": 1.75,
+      "speaker": "alsobrooks",
+      "en": "Thank you. Good afternoon, Mr. Huang.",
+      "zh": "謝謝。黃先生，午安。"
+    },
+    {
+      "start": 1.75,
+      "end": 7.14,
+      "speaker": "alsobrooks",
+      "en": "You testified today that you received\ntwo phone calls from the President",
+      "zh": "您今天作證提到，\n曾接到總統兩通電話，"
+    },
+    {
+      "start": 7.14,
+      "end": 11.82,
+      "speaker": "alsobrooks",
+      "en": "and one phone call from VP Vance\nregarding getting your job back.",
+      "zh": "還有一通范斯副總統來電，\n談及讓您復職一事。"
+    },
+    {
+      "start": 11.82,
+      "end": 15.88,
+      "speaker": "alsobrooks",
+      "en": "And during those phone calls, did an SEC investigation",
+      "zh": "在這幾通電話中，美國證交會的調查"
+    },
+    {
+      "start": 15.88,
+      "end": 19.4,
+      "speaker": "alsobrooks",
+      "en": "come up on any of the phone calls you received?",
+      "zh": "是否曾在\n您接到的通話中被提及？"
+    },
+    {
+      "start": 21.3,
+      "end": 22.25,
+      "speaker": "huang",
+      "en": "No, ma'am.",
+      "zh": "沒有，參議員女士。"
+    },
+    {
+      "start": 22.3,
+      "end": 25.42,
+      "speaker": "alsobrooks",
+      "en": "So I want to know, Mr. Huang, yes or no.",
+      "zh": "我想知道，黃先生，請回答是或否。"
+    },
+    {
+      "start": 25.42,
+      "end": 30.15,
+      "speaker": "alsobrooks",
+      "en": "Did the President, the VP, or any of the officials",
+      "zh": "總統、副總統或任何白宮官員，"
+    },
+    {
+      "start": 30.15,
+      "end": 33.31,
+      "speaker": "alsobrooks",
+      "en": "from the White House promise to protect you",
+      "zh": "是否曾承諾保護您"
+    },
+    {
+      "start": 33.31,
+      "end": 36.54,
+      "speaker": "alsobrooks",
+      "en": "or NVIDIA from an SEC investigation?",
+      "zh": "或輝達免受美國證交會調查？"
+    },
+    {
+      "start": 37.28,
+      "end": 37.94,
+      "speaker": "huang",
+      "en": "No, ma'am.",
+      "zh": "沒有，參議員女士。"
+    },
+    {
+      "start": 39.0,
+      "end": 43.64,
+      "speaker": "alsobrooks",
+      "en": "So then I can assume that the\ncurrent SEC investigation is ongoing.",
+      "zh": "那我可以推斷，\n證交會調查仍在進行。"
+    },
+    {
+      "start": 43.64,
+      "end": 45.84,
+      "speaker": "alsobrooks",
+      "en": "Now, let's take a step back.",
+      "zh": "現在讓我們回頭看。"
+    },
+    {
+      "start": 45.84,
+      "end": 51.1,
+      "speaker": "alsobrooks",
+      "en": "Can you confirm that NVIDIA\nsettled with the SEC in 2022",
+      "zh": "您能否確認輝達\n在 2022 年曾與證交會和解？"
+    },
+    {
+      "start": 51.1,
+      "end": 53.62,
+      "speaker": "alsobrooks",
+      "en": "for inadequate disclosures?",
+      "zh": "因為財報揭露不足？"
+    },
+    {
+      "start": 55.04,
+      "end": 56.46,
+      "speaker": "huang",
+      "en": "I don't recall.",
+      "zh": "我不記得了。"
+    },
+    {
+      "start": 57.58,
+      "end": 58.78,
+      "speaker": "alsobrooks",
+      "en": "You don't recall?",
+      "zh": "您不記得了？"
+    },
+    {
+      "start": 59.48,
+      "end": 64.12,
+      "speaker": "alsobrooks",
+      "en": "Well, it's public knowledge that NVIDIA did not provide",
+      "zh": "眾所周知，輝達當時並未充分說明"
+    },
+    {
+      "start": 64.12,
+      "end": 69.17,
+      "speaker": "alsobrooks",
+      "en": "ample information about the growth of its\nChina business development, internal sales,",
+      "zh": "中國業務拓展與\n內部銷售的成長狀況，"
+    },
+    {
+      "start": 69.17,
+      "end": 73.06,
+      "speaker": "alsobrooks",
+      "en": "despite records showing surging sales to China.",
+      "zh": "儘管紀錄顯示，\n對中銷售大幅飆升。"
+    },
+    {
+      "start": 73.14,
+      "end": 77.78,
+      "speaker": "alsobrooks",
+      "en": "You're saying you're unfamiliar\nwith this SEC investigation?",
+      "zh": "您是說您不熟悉這起證交會調查？"
+    },
+    {
+      "start": 77.8,
+      "end": 80.48,
+      "speaker": "huang",
+      "en": "I'm not suggesting— I'm familiar with it.\nI just don't recall.",
+      "zh": "我不是那個意思，\n我知道這件事，只是不記得。"
+    },
+    {
+      "start": 80.48,
+      "end": 85.1,
+      "speaker": "huang",
+      "en": "A lot has happened at NVIDIA over the past.\nI don't remember right now.",
+      "zh": "過去輝達發生很多事，\n我此刻一時想不起來。"
+    },
+    {
+      "start": 85.42,
+      "end": 88.57,
+      "speaker": "alsobrooks",
+      "en": "Okay. Well,\ncan you confirm then that the SEC has an active",
+      "zh": "好。那您能否確認，\n證交會目前是否正針對"
+    },
+    {
+      "start": 88.57,
+      "end": 91.92,
+      "speaker": "alsobrooks",
+      "en": "investigation into NVIDIA's accounting practices?",
+      "zh": "輝達的會計作業進行調查？"
+    },
+    {
+      "start": 93.42,
+      "end": 97.94,
+      "speaker": "huang",
+      "en": "I'm aware there's SEC discussions.\nI don't know the details of it.",
+      "zh": "我知道與證交會有過討論，\n但我不清楚具體細節。"
+    },
+    {
+      "start": 98.3,
+      "end": 101.52,
+      "speaker": "alsobrooks",
+      "en": "Okay. Discussions, investigation,\nwe'll give you that one.",
+      "zh": "好，討論也好、\n調查也罷，這點暫且算了。"
+    },
+    {
+      "start": 101.52,
+      "end": 105.54,
+      "speaker": "alsobrooks",
+      "en": "Now, it's been publicly reported that\nthe SEC is investigating whether you",
+      "zh": "如今已有報導指出，\n證交會正調查貴公司是否"
+    },
+    {
+      "start": 105.54,
+      "end": 109.3,
+      "speaker": "alsobrooks",
+      "en": "concealed material information to investors again.",
+      "zh": "再次對投資人隱匿重要資訊。"
+    },
+    {
+      "start": 109.5,
+      "end": 114.29,
+      "speaker": "alsobrooks",
+      "en": "And there's constant reporting\nabout massive AI chip smuggling",
+      "zh": "外界也不斷報導\n大規模 AI 晶片走私事件，"
+    },
+    {
+      "start": 114.29,
+      "end": 119.14,
+      "speaker": "alsobrooks",
+      "en": "that your disclosures treat as really mere hypothetical.",
+      "zh": "貴公司的揭露文件\n卻只當作純屬假設。"
+    },
+    {
+      "start": 119.14,
+      "end": 124.18,
+      "speaker": "alsobrooks",
+      "en": "So let's set the record straight.\nAccording to your July 2025 SEC filing,",
+      "zh": "我們把事實攤開來。\n據您 2025 年 7 月 SEC 申報，"
+    },
+    {
+      "start": 124.18,
+      "end": 130.36,
+      "speaker": "alsobrooks",
+      "en": "Singapore was one of your largest markets,\ngenerating 22% of your revenue.",
+      "zh": "新加坡是最大市場，\n貢獻高達 22% 營收。"
+    },
+    {
+      "start": 131.02,
+      "end": 137.7,
+      "speaker": "alsobrooks",
+      "en": "But in your October 2025 report,\nwhich I find really, really strange,",
+      "zh": "但在 2025 年 10 月，\n我覺得非常奇怪的是，"
+    },
+    {
+      "start": 137.7,
+      "end": 141.96,
+      "speaker": "alsobrooks",
+      "en": "you stopped disclosing revenue\nfrom Singapore to investors.",
+      "zh": "您不再向投資人揭露\n來自新加坡的營收。"
+    },
+    {
+      "start": 142.74,
+      "end": 148.12,
+      "speaker": "alsobrooks",
+      "en": "And I want to know whether you\nbelieve sales to Singapore is 22%.",
+      "zh": "我想知道您是否認為\n新加坡銷售佔營收 22%。"
+    },
+    {
+      "start": 148.12,
+      "end": 152.64,
+      "speaker": "alsobrooks",
+      "en": "Is that not material information that\nshould be disclosed to investors?",
+      "zh": "這難道不是應該\n向投資人揭露的重要資訊嗎？"
+    },
+    {
+      "start": 152.84,
+      "end": 159.62,
+      "speaker": "huang",
+      "en": "Senator, we changed our disclosure to\naddress precisely your misunderstanding.",
+      "zh": "參議員，我們調整揭露方式，\n正是為了釐清您的誤解。"
+    },
+    {
+      "start": 160.74,
+      "end": 165.38,
+      "speaker": "huang",
+      "en": "Singapore is a small city-state.",
+      "zh": "新加坡只是小城市國家。"
+    },
+    {
+      "start": 165.38,
+      "end": 170.82,
+      "speaker": "huang",
+      "en": "It is impossible that Singapore is\n20% of our company's business.",
+      "zh": "新加坡不可能佔我們公司\n高達 20% 的業務。"
+    },
+    {
+      "start": 171.44,
+      "end": 175.36,
+      "speaker": "huang",
+      "en": "And because it is abundantly clear to\neverybody in the world that Singapore",
+      "zh": "全世界都非常清楚，\n新加坡不可能代表"
+    },
+    {
+      "start": 175.36,
+      "end": 178.88,
+      "speaker": "huang",
+      "en": "can't represent 20% of NVIDIA's business,",
+      "zh": "輝達 20% 的業務，"
+    },
+    {
+      "start": 179.02,
+      "end": 181.82,
+      "speaker": "huang",
+      "en": "they wanted to understand how\nthe NVIDIA business really worked.",
+      "zh": "大家想了解輝達的業務\n究竟是如何運作。"
+    },
+    {
+      "start": 182.02,
+      "end": 185.8,
+      "speaker": "alsobrooks",
+      "en": "Well, Mr. Huang,\nlet me interrupt because I have limited time. Excuse me.",
+      "zh": "黃先生，請容我打斷，\n因為我的時間有限，抱歉。"
+    },
+    {
+      "start": 186.08,
+      "end": 191.7,
+      "speaker": "alsobrooks",
+      "en": "Your report as of July of 2025,\nin fact, said that Singapore",
+      "zh": "您 2025 年 7 月報告\n白紙黑字寫著新加坡"
+    },
+    {
+      "start": 191.7,
+      "end": 196.82,
+      "speaker": "alsobrooks",
+      "en": "was one of your largest markets,\ngenerating 22% of your revenue.",
+      "zh": "是最大市場之一，\n貢獻了 22% 的營收。"
+    },
+    {
+      "start": 196.94,
+      "end": 198.48,
+      "speaker": "alsobrooks",
+      "en": "I don't think I misunderstand that.",
+      "zh": "我並不認為我有誤解這點。"
+    },
+    {
+      "start": 198.48,
+      "end": 203.84,
+      "speaker": "huang",
+      "en": "Singapore is a billing and procurement entities hub",
+      "zh": "新加坡是一個開單與採購中心，"
+    },
+    {
+      "start": 203.84,
+      "end": 211.5,
+      "speaker": "huang",
+      "en": "where many companies locate their\nbillings and procurement entities hub",
+      "zh": "許多跨國企業都會在當地\n設立開單與採購據點，"
+    },
+    {
+      "start": 211.5,
+      "end": 215.94,
+      "speaker": "huang",
+      "en": "because they have such wonderful,\nsuch beneficial trade.",
+      "zh": "因為當地有極佳\n且優惠的貿易條件。"
+    },
+    {
+      "start": 216.0,
+      "end": 219.76,
+      "speaker": "alsobrooks",
+      "en": "Well, let me say this then. Investors,\nI think, cannot clearly assess",
+      "zh": "那我這麼說好了。\n我認為投資人已無法清楚評估"
+    },
+    {
+      "start": 219.76,
+      "end": 223.76,
+      "speaker": "alsobrooks",
+      "en": "sales from Singapore anymore\nbecause it's no longer a part of your—",
+      "zh": "來自新加坡的銷售，\n因為這已不再列入您的——"
+    },
+    {
+      "start": 223.76,
+      "end": 227.54,
+      "speaker": "huang",
+      "en": "Singapore is a small city-state and\nit's a small region for customers.",
+      "zh": "新加坡是個小城市國家，\n對終端客戶來說只是小市場。"
+    },
+    {
+      "start": 227.74,
+      "end": 229.68,
+      "speaker": "alsobrooks",
+      "en": "Well, 22% of revenue is significant.",
+      "zh": "但 22% 營收非常可觀。"
+    },
+    {
+      "start": 230.0,
+      "end": 230.9,
+      "speaker": "huang",
+      "en": "It has never been 22%.",
+      "zh": "從來就不是 22%。"
+    },
+    {
+      "start": 230.9,
+      "end": 233.18,
+      "speaker": "alsobrooks",
+      "en": "And let me just say this,\nand this is what I find interesting.",
+      "zh": "容我這麼說，\n這正是我覺得耐人尋味之處。"
+    },
+    {
+      "start": 233.3,
+      "end": 239.28,
+      "speaker": "alsobrooks",
+      "en": "At the exact moment people worry about\nSingapore firms smuggling chips to China",
+      "zh": "就在外界憂心\n新加坡公司走私晶片到中國時，"
+    },
+    {
+      "start": 239.28,
+      "end": 244.5,
+      "speaker": "alsobrooks",
+      "en": "is the same moment we now decide\ninvestors shouldn't know whether NVIDIA's",
+      "zh": "我們卻正好決定\n不讓投資人知道輝達的"
+    },
+    {
+      "start": 244.5,
+      "end": 247.46,
+      "speaker": "alsobrooks",
+      "en": "chips are being sold to Singapore\nbecause you said it's too small.",
+      "zh": "晶片是否賣往新加坡，\n理由是您說當地市場太小。"
+    },
+    {
+      "start": 248.38,
+      "end": 251.86,
+      "speaker": "alsobrooks",
+      "en": "And so let's put this all together.\nSingapore becomes a key market.",
+      "zh": "把這一切串起來。\n新加坡成了關鍵市場。"
+    },
+    {
+      "start": 251.96,
+      "end": 253.6,
+      "speaker": "alsobrooks",
+      "en": "22% is a key market.",
+      "zh": "22% 就是關鍵市場。"
+    },
+    {
+      "start": 254.6,
+      "end": 260.4,
+      "speaker": "alsobrooks",
+      "en": "Intermediaries based there,\nlike Megaspeed, who just happens to be",
+      "zh": "設在當地的中介商，\n像是 Megaspeed，而對方正好是"
+    },
+    {
+      "start": 260.4,
+      "end": 264.22,
+      "speaker": "alsobrooks",
+      "en": "a person you've had an affair with,\nare facilitating illegal chip access to China.",
+      "zh": "與您有過婚外情的人，\n正協助讓中國非法取得晶片。"
+    },
+    {
+      "start": 264.94,
+      "end": 270.02,
+      "speaker": "alsobrooks",
+      "en": "And just as American regulators and\ninvestors are starting to take notice,",
+      "zh": "就在美國監管機構與\n投資人開始注意之際，"
+    },
+    {
+      "start": 270.02,
+      "end": 273.02,
+      "speaker": "alsobrooks",
+      "en": "you and your company change your accounting and",
+      "zh": "您和公司就修改了會計做法，"
+    },
+    {
+      "start": 273.02,
+      "end": 277.24,
+      "speaker": "alsobrooks",
+      "en": "stop telling the public how much of\nyour sales were tied to Singapore.",
+      "zh": "不再告訴大眾有多少\n銷售與新加坡有關。"
+    },
+    {
+      "start": 277.38,
+      "end": 280.52,
+      "speaker": "alsobrooks",
+      "en": "So I think, sir, that this is either one of three things.",
+      "zh": "因此先生，\n我認為這不外乎三種可能之一。"
+    },
+    {
+      "start": 280.54,
+      "end": 284.36,
+      "speaker": "alsobrooks",
+      "en": "It's a lie, a damn lie,\nor this is a coincidence of some sort.",
+      "zh": "不是謊言、彌天大謊，\n就是某種巧合。"
+    },
+    {
+      "start": 284.36,
+      "end": 289.3,
+      "speaker": "alsobrooks",
+      "en": "So let me ask you,\ndo you think it's a coincidence that these things happen?",
+      "zh": "所以請問您，\n您覺得這一切發生只是巧合嗎？"
+    },
+    {
+      "start": 290.1,
+      "end": 293.86,
+      "speaker": "huang",
+      "en": "I believe your characterization is just wrong.",
+      "zh": "我認為您的說法完全錯誤。"
+    },
+    {
+      "start": 294.77,
+      "end": 299.26,
+      "speaker": "huang",
+      "en": "We did it so that we could provide\nfor better disclosure to investors,",
+      "zh": "我們這麼做是為了向投資人\n提供更準確的財報揭露，"
+    },
+    {
+      "start": 299.26,
+      "end": 301.22,
+      "speaker": "huang",
+      "en": "and the investors appreciated that.",
+      "zh": "投資人對此也相當肯定。"
+    },
+    {
+      "start": 301.76,
+      "end": 305.5,
+      "speaker": "huang",
+      "en": "Singapore is a billing and procurement entity.",
+      "zh": "新加坡只是開單與採購主體，"
+    },
+    {
+      "start": 306.0,
+      "end": 311.1,
+      "speaker": "huang",
+      "en": "It is not a region where we ship\nmuch product for destination.",
+      "zh": "並非我們實際運交\n大量產品的最終目的地。"
+    },
+    {
+      "start": 311.3,
+      "end": 315.37,
+      "speaker": "huang",
+      "en": "They wanted us to show them where do we sell chips to",
+      "zh": "股東希望我們呈現\n晶片究竟賣到哪裡、"
+    },
+    {
+      "start": 315.37,
+      "end": 319.04,
+      "speaker": "huang",
+      "en": "and where are those companies located.",
+      "zh": "以及這些客戶公司位於何處。"
+    },
+    {
+      "start": 320.1,
+      "end": 323.98,
+      "speaker": "huang",
+      "en": "Much of our supply chain is in Asia.",
+      "zh": "我們的供應鏈大多在亞洲。"
+    },
+    {
+      "start": 324.7,
+      "end": 328.0,
+      "speaker": "huang",
+      "en": "But much of the destination of\nthe products are in America.",
+      "zh": "但產品的最終目的地\n大多其實在美國。"
+    },
+    {
+      "start": 328.14,
+      "end": 333.18,
+      "speaker": "huang",
+      "en": "So surprisingly to you, probably that 22%,\na lot of that actually—",
+      "zh": "這或許會讓您驚訝，\n那 22% 其實有很大一部分——"
+    },
+    {
+      "start": 333.18,
+      "end": 338.58,
+      "speaker": "huang",
+      "en": "the destination of those data centers,\nthose chips, are actually in America.",
+      "zh": "那些資料中心與晶片的終點，\n其實都在美國境內。"
+    },
+    {
+      "start": 339.34,
+      "end": 342.38,
+      "speaker": "huang",
+      "en": "Our shareholders wanted us to break that apart.",
+      "zh": "我們的股東希望我們\n把這兩者分開揭露。"
+    },
+    {
+      "start": 343.02,
+      "end": 345.46,
+      "speaker": "huang",
+      "en": "And so our disclosure was much more complete.",
+      "zh": "因此我們的揭露其實更加完整。"
+    },
+    {
+      "start": 345.46,
+      "end": 349.02,
+      "speaker": "alsobrooks",
+      "en": "I think, sir, you're giving this— I think that it's",
+      "zh": "先生，\n您這麼說——我認為這件事已經"
+    },
+    {
+      "start": 349.02,
+      "end": 353.56,
+      "speaker": "alsobrooks",
+      "en": "painfully obvious that you were\ndishonest to your investors.",
+      "zh": "顯而易見，您對投資人有所欺瞞。"
+    },
+    {
+      "start": 353.56,
+      "end": 359.38,
+      "speaker": "alsobrooks",
+      "en": "The concern is I don't think you\nwere honest in not disclosing this.",
+      "zh": "令人擔憂的是，\n您未揭露這些資訊並不誠實。"
+    },
+    {
+      "start": 359.54,
+      "end": 362.5,
+      "speaker": "alsobrooks",
+      "en": "Changing this accounting seems more than a coincidence.",
+      "zh": "在這時修改會計方式，\n看來絕非單純巧合。"
+    },
+    {
+      "start": 362.76,
+      "end": 367.2,
+      "speaker": "alsobrooks",
+      "en": "It really does seem dishonest in terms\nof what you disclosed to your investors.",
+      "zh": "就您對投資人的揭露，\n這真的顯得很不誠實。"
+    },
+    {
+      "start": 367.2,
+      "end": 368.8,
+      "speaker": "huang",
+      "en": "We were not dishonest to our shareholders.",
+      "zh": "我們沒有對股東不誠實。"
+    }
+  ],
+  "source_punch_ins": [
+    {
+      "start": 77.8,
+      "end": 85.2,
+      "zoom": 1.15,
+      "center_x": 0.5,
+      "center_y": 0.42,
+      "push_in_seconds": 0.55,
+      "pull_out_seconds": 0.4
+    },
+    {
+      "start": 152.84,
+      "end": 181.9,
+      "zoom": 1.15,
+      "center_x": 0.5,
+      "center_y": 0.42,
+      "push_in_seconds": 0.55,
+      "pull_out_seconds": 0.4,
+      "drift_zoom": 0.05
+    },
+    {
+      "start": 198.48,
+      "end": 215.96,
+      "zoom": 1.15,
+      "center_x": 0.5,
+      "center_y": 0.42,
+      "push_in_seconds": 0.55,
+      "pull_out_seconds": 0.4
+    },
+    {
+      "start": 290.1,
+      "end": 345.46,
+      "zoom": 1.15,
+      "center_x": 0.5,
+      "center_y": 0.42,
+      "push_in_seconds": 0.55,
+      "pull_out_seconds": 0.4,
+      "drift_zoom": 0.05
+    }
+  ]
+}

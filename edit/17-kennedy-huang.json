@@ -1,0 +1,285 @@
+{
+  "source_start": 4676.42,
+  "source_end": 4755.02,
+  "vertical_style": "bold-news",
+  "source_crop": {
+    "zoom": 1.046,
+    "center_x": 0.503125,
+    "center_y": 0
+  },
+  "eyebrow": "美國參議院聽證　2026.12.03",
+  "title_lines": [
+    "黃仁勳證實",
+    "曾與高階員工有性關係"
+  ],
+  "highlights": {
+    "性關係": "yellow"
+  },
+  "credit": "影片來源　C-SPAN",
+  "focus_cards": [
+    {
+      "start": 0.52,
+      "end": 6.16,
+      "text": "曾和高階員工\n有性關係？",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 7.08,
+      "end": 9.03,
+      "text": "黃仁勳回答\n是，有過"
+    },
+    {
+      "start": 34.02,
+      "end": 37.54,
+      "text": "黃仁勳稱\n對方仍在職"
+    },
+    {
+      "start": 72.42,
+      "end": 78.6,
+      "text": "黃仁勳稱\n自行提出辭呈",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.46,
+      "end": 2.7,
+      "speaker": "kennedy",
+      "en": "Kennedy: Did you have\na sexual affair",
+      "zh": "甘迺迪: 您是否曾有過性關係，"
+    },
+    {
+      "start": 3.73,
+      "end": 6.11,
+      "speaker": "kennedy",
+      "en": "Kennedy: with a senior employee\nat your company?",
+      "zh": "甘迺迪: 對象是貴公司的\n一位高階員工？"
+    },
+    {
+      "start": 7.05,
+      "end": 8.46,
+      "speaker": "huang",
+      "en": "Huang: Yes, sir. I did.",
+      "zh": "黃仁勳: 是的，參議員，有過。"
+    },
+    {
+      "start": 9.3,
+      "end": 12.48,
+      "speaker": "kennedy",
+      "en": "Kennedy: Now, you’re still employed.",
+      "zh": "甘迺迪: 現在，您依然在職。"
+    },
+    {
+      "start": 12.68,
+      "end": 15.18,
+      "speaker": "kennedy",
+      "en": "Kennedy: In fact, you’re the CEO at NVIDIA.",
+      "zh": "甘迺迪: 而且，您還是\n輝達執行長。"
+    },
+    {
+      "start": 15.93,
+      "end": 18.12,
+      "speaker": "kennedy",
+      "en": "Kennedy: And she’s not with the company anymore.",
+      "zh": "甘迺迪: 但她已不在公司任職。"
+    },
+    {
+      "start": 18.73,
+      "end": 20.14,
+      "speaker": "kennedy",
+      "en": "Kennedy: Do you think that’s fair?",
+      "zh": "甘迺迪: 您覺得這樣公平嗎？"
+    },
+    {
+      "start": 24.48,
+      "end": 26.73,
+      "speaker": "huang",
+      "en": "Huang: Her status hasn’t changed, sir.",
+      "zh": "黃仁勳: 參議員，\n她的任職狀態沒有改變。"
+    },
+    {
+      "start": 27.86,
+      "end": 29.89,
+      "speaker": "huang",
+      "en": "Huang: But it doesn’t change the fact—",
+      "zh": "黃仁勳: 但這無法改變\n一個事實——"
+    },
+    {
+      "start": 29.94,
+      "end": 31.26,
+      "speaker": "kennedy",
+      "en": "Kennedy: She’s at work today?",
+      "zh": "甘迺迪: 她今天有上班嗎？"
+    },
+    {
+      "start": 31.63,
+      "end": 33.68,
+      "speaker": "huang",
+      "en": "Huang: I don’t know where she is today,",
+      "zh": "黃仁勳: 我不知道她今天在哪，"
+    },
+    {
+      "start": 34.01,
+      "end": 35.51,
+      "speaker": "huang",
+      "en": "Huang: but she is still employed.",
+      "zh": "黃仁勳: 但她仍在公司任職。"
+    },
+    {
+      "start": 35.78,
+      "end": 37.56,
+      "speaker": "huang",
+      "en": "Huang: I feel terribly about it.",
+      "zh": "黃仁勳: 我對此感到很難受。"
+    },
+    {
+      "start": 37.57,
+      "end": 39.66,
+      "speaker": "kennedy",
+      "en": "Kennedy: She’s taken leave, hasn’t she?",
+      "zh": "甘迺迪: 她請假了，對吧？"
+    },
+    {
+      "start": 40.13,
+      "end": 41.18,
+      "speaker": "huang",
+      "en": "Huang: I don’t know, sir.",
+      "zh": "黃仁勳: 我不知道，參議員。"
+    },
+    {
+      "start": 41.62,
+      "end": 45.44,
+      "speaker": "huang",
+      "en": "Huang: First of all, a comment that I made—",
+      "zh": "黃仁勳: 首先，我剛才\n提到了一點——"
+    },
+    {
+      "start": 45.44,
+      "end": 47.31,
+      "speaker": "huang",
+      "en": "Huang: I just want to make sure\nthat I made one comment.",
+      "zh": "黃仁勳: 我只想確定\n有把這點說清楚。"
+    },
+    {
+      "start": 47.72,
+      "end": 49.66,
+      "speaker": "huang",
+      "en": "Huang: I made a code of conduct violation.",
+      "zh": "黃仁勳: 我違反了行為準則。"
+    },
+    {
+      "start": 49.66,
+      "end": 51.7,
+      "speaker": "huang",
+      "en": "Huang: The reason why\nI submitted my resignation—",
+      "zh": "黃仁勳: 我提出辭呈的原因——"
+    },
+    {
+      "start": 51.7,
+      "end": 52.97,
+      "speaker": "kennedy",
+      "en": "Kennedy: You and I both know",
+      "zh": "甘迺迪: 您我都知道，"
+    },
+    {
+      "start": 52.97,
+      "end": 55.36,
+      "speaker": "kennedy",
+      "en": "Kennedy: that she’s no longer\nwith the company.",
+      "zh": "甘迺迪: 她已不在公司任職。"
+    },
+    {
+      "start": 55.66,
+      "end": 60.34,
+      "speaker": "kennedy",
+      "en": "Kennedy: And I’m just suggesting to you\nthat that’s not fair.",
+      "zh": "甘迺迪: 我只是想指出，\n這樣並不公平。"
+    },
+    {
+      "start": 60.86,
+      "end": 64.81,
+      "speaker": "kennedy",
+      "en": "Kennedy: And I don’t think NVIDIA\nwants to be known as",
+      "zh": "甘迺迪: 我也不認為輝達希望\n外界這樣看它："
+    },
+    {
+      "start": 64.81,
+      "end": 68.49,
+      "speaker": "kennedy",
+      "en": "Kennedy: “Me Too for everybody\nexcept for NVIDIA.”",
+      "zh": "甘迺迪: 「#MeToo 適用於所有人，\n唯獨輝達例外。」"
+    },
+    {
+      "start": 68.79,
+      "end": 69.46,
+      "speaker": "kennedy",
+      "en": "Kennedy: That’s all.",
+      "zh": "甘迺迪: 就是這樣。"
+    },
+    {
+      "start": 69.7,
+      "end": 71.26,
+      "speaker": "huang",
+      "en": "Huang: I violated the code of conduct.",
+      "zh": "黃仁勳: 我違反了行為準則。"
+    },
+    {
+      "start": 71.26,
+      "end": 72.4,
+      "speaker": "huang",
+      "en": "Huang: I took it very seriously.",
+      "zh": "黃仁勳: 我非常重視此事。"
+    },
+    {
+      "start": 72.4,
+      "end": 74.2,
+      "speaker": "huang",
+      "en": "Huang: I submitted my resignation.",
+      "zh": "黃仁勳: 我提出了辭呈。"
+    },
+    {
+      "start": 74.47,
+      "end": 76.13,
+      "speaker": "huang",
+      "en": "Huang: The board did not ask me to leave.",
+      "zh": "黃仁勳: 董事會沒要求我離職。"
+    },
+    {
+      "start": 76.16,
+      "end": 78.6,
+      "speaker": "huang",
+      "en": "Huang: I submitted my resignation\nbecause of that.",
+      "zh": "黃仁勳: 我是因此提出辭呈的。"
+    }
+  ],
+  "speaker_colors": {
+    "kennedy": "#FFE08A",
+    "huang": "#89F1DC"
+  },
+  "source_punch_ins": [
+    {
+      "start": 6.55,
+      "end": 8.66,
+      "zoom": 2.02,
+      "center_x": 0.758,
+      "center_y": 0.282,
+      "push_in_seconds": 0.55
+    },
+    {
+      "start": 31.29,
+      "end": 37.57,
+      "zoom": 2.02,
+      "center_x": 0.758,
+      "center_y": 0.282,
+      "push_in_seconds": 0.55
+    },
+    {
+      "start": 69.5,
+      "end": 78.6,
+      "zoom": 2.02,
+      "center_x": 0.758,
+      "center_y": 0.285,
+      "push_in_seconds": 0.55
+    }
+  ]
+}

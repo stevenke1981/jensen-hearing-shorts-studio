@@ -1,0 +1,795 @@
+1
+00:00:00,000 --> 00:00:01,450
+華納: 主席。黃先生，幸會。
+Warner: Chairman. Mr. Huang,
+it’s good to see you.
+
+2
+00:00:01,450 --> 00:00:04,440
+華納: 關於您的開場陳述，
+我想先說一點，
+Warner: One of the things I would say is,
+in your opening statement,
+
+3
+00:00:04,440 --> 00:00:08,940
+華納: 您創立了一家非常成功的
+美國公司，這點我承認。
+Warner: I will acknowledge you built
+a remarkably successful American company.
+
+4
+00:00:08,980 --> 00:00:10,600
+華納: 您同意……
+Warner: Would you agree—
+
+5
+00:00:10,600 --> 00:00:13,510
+華納: 接下來我會常打斷您。
+Warner: And I’m going to cut you off
+fairly regularly.
+
+6
+00:00:13,510 --> 00:00:15,610
+華納: 我在這行做了 20 年，
+Warner: I don’t need—having been
+in the business for 20 years,
+
+7
+00:00:15,610 --> 00:00:18,760
+華納: 不用從頭向我介紹
+AI 或晶片怎麼運作。
+Warner: I don’t need a primer
+on how AI works or chips work.
+
+8
+00:00:18,760 --> 00:00:22,200
+華納: 請您配合，簡短回答我的問題，
+我會很感謝。
+Warner: So if you’ll go along with me on that
+and answer my questions quickly, I’d appreciate it.
+
+9
+00:00:22,300 --> 00:00:25,130
+華納: 您是執行長，
+最終責任在您，對吧？
+Warner: You would agree that, as CEO,
+the buck stops with you?
+
+10
+00:00:27,130 --> 00:00:30,290
+黃仁勳: 我會聽取建議，
+也仰賴很多人，但最終還是……
+Huang: I have the guidance, and I rely
+on many people, but ultimately—
+
+11
+00:00:30,560 --> 00:00:34,400
+華納: 是，我看過很多次
+您的簡報。
+Warner: Yes. And again, I've seen
+your presentations many times.
+
+12
+00:00:34,550 --> 00:00:36,420
+華納: 您是 AI 之王。
+Warner: You are the king of AI.
+
+13
+00:00:36,570 --> 00:00:41,430
+華納: 您曾說，有多達 60 人
+直接向您報告，這很不尋常。
+Warner: You made very clear you had
+an unusual 60 direct reports,
+
+14
+00:00:41,580 --> 00:00:47,550
+華納: 因為您希望隨時掌握
+輝達的所有情況。
+Warner: because you wanted to know
+everything going on at NVIDIA at all times.
+
+15
+00:00:47,600 --> 00:00:49,910
+華納: 這項紀錄
+相當了不起。
+Warner: There's a remarkable record,
+
+16
+00:00:49,910 --> 00:00:53,750
+華納: 但這也顯示，
+凡事最終都由您負責。
+Warner: but that all indicated
+that everything ends with you.
+
+17
+00:00:53,770 --> 00:00:58,810
+華納: 事實上，您被撤換時，
+市場反應也清楚反映了這一點。
+Warner: In fact, the market clearly
+reflected that when you were removed.
+
+18
+00:00:59,010 --> 00:01:02,560
+華納: 今早的陳述裡，
+有一點讓我注意到。
+Warner: One thing struck me
+in your statement this morning.
+
+19
+00:01:02,580 --> 00:01:08,020
+華納: 您今天的證詞省去了
+幾天前在眾議院說的一句話：
+Warner: You removed a line from your House
+testimony a couple of days earlier:
+
+20
+00:01:08,020 --> 00:01:11,110
+華納: 輝達遵守所有
+美國出口管制規定。
+Warner: that NVIDIA complied with
+all U.S. export controls.
+
+21
+00:01:11,130 --> 00:01:12,730
+華納: 您今天沒提到這句。
+Warner: You left that out today.
+
+22
+00:01:13,240 --> 00:01:17,620
+華納: 您現在願意承認，
+輝達曾違反這些規定嗎？
+Warner: Are you now willing to acknowledge
+that NVIDIA had violated those laws?
+
+23
+00:01:19,170 --> 00:01:19,940
+黃仁勳: 不，參議員。
+Huang: No, sir.
+
+24
+00:01:20,470 --> 00:01:22,240
+華納: 那您為什麼
+刪掉這句？
+Warner: Why did you take
+the sentence out then?
+
+25
+00:01:22,340 --> 00:01:26,550
+黃仁勳: 因為我有兩次機會
+發表開場陳述，
+Huang: Because I had two opportunities
+to give opening statements,
+
+26
+00:01:26,570 --> 00:01:30,650
+黃仁勳: 我想正好可以
+補充更多內容，所以……
+Huang: I thought it was a good opportunity
+to add more content. And so—
+
+27
+00:01:30,660 --> 00:01:34,680
+華納: 抱歉，我不會讓您用
+開場陳述來拖時間。
+Warner: Excuse me. I'm not going to let you
+filibuster your opening statement.
+
+28
+00:01:35,000 --> 00:01:40,490
+華納: 在眾議院，您明確說過，
+輝達遵守美國所有出口管制法規。
+Warner: In the House, you specifically said NVIDIA
+complied with all U.S. export control laws.
+
+29
+00:01:40,580 --> 00:01:45,360
+華納: 您今天省略這句話，
+這不是一件小事。
+Warner: It is more than a passing fancy
+that you omitted that today.
+
+30
+00:01:45,380 --> 00:01:46,950
+華納: 我們談下一題。
+Warner: Let's move on.
+
+31
+00:01:47,890 --> 00:01:49,790
+華納: 您最早是何時知道，
+Warner: When did you first learn
+that the President was
+
+32
+00:01:49,790 --> 00:01:51,720
+華納: 總統主張
+讓您復任執行長？
+Warner: advocating for your reinstatement
+as CEO?
+
+33
+00:01:51,950 --> 00:01:56,080
+華納: 應該沒過多久。
+那是什麼時候？
+Warner: It wasn’t that long ago.
+So how long?
+
+34
+00:01:56,270 --> 00:02:00,140
+黃仁勳: 他在電視上說，
+會支持我回任。
+Huang: On TV, he said that he would be
+supportive of me coming back.
+
+35
+00:02:00,140 --> 00:02:03,960
+華納: 您有直接跟政府官員談過嗎？
+包括總統在內。
+Warner: Did you speak directly with anyone in
+the administration, including the President,
+
+36
+00:02:03,960 --> 00:02:07,220
+華納: 就是您卸下執行長職務那段，
+我記得是 11 天。
+Warner: during those, I believe, 11 days
+that you were not CEO?
+
+37
+00:02:08,060 --> 00:02:08,710
+黃仁勳: 有，參議員。
+Huang: Yes, sir.
+
+38
+00:02:08,760 --> 00:02:09,790
+華納: 您和誰談過？
+Warner: Who did you speak with?
+
+39
+00:02:09,830 --> 00:02:14,580
+黃仁勳: 我和范斯副總統談過，
+也和總統談過。
+Huang: I spoke to Vice President Vance,
+and I spoke to the President.
+
+40
+00:02:14,680 --> 00:02:17,650
+黃仁勳: 總統打給我，
+問我家人的情況，
+Huang: The President called me
+to ask me about my family
+
+41
+00:02:17,650 --> 00:02:18,930
+黃仁勳: 還要告訴我……
+Huang: and also to tell me…
+
+42
+00:02:18,930 --> 00:02:22,500
+華納: 總統和您談過幾次
+復職的事？
+Warner: How many times did the President
+talk to you about reinstatement?
+
+43
+00:02:22,890 --> 00:02:27,240
+黃仁勳: 那段時間，大約兩個星期，
+他打了兩通電話給我。
+Huang: During that time, during that
+couple of weeks, he called me twice.
+
+44
+00:02:27,240 --> 00:02:30,800
+黃仁勳: 第一次他問我家人的情況，
+也確認我一切都好。
+Huang: The first time he asked about my family,
+made sure that I was okay,
+
+45
+00:02:30,990 --> 00:02:34,260
+黃仁勳: 他也說，如果我回任，
+他會很高興。
+Huang: and he said that he would be
+delighted if I would come back.
+
+46
+00:02:34,430 --> 00:02:36,630
+華納: 副總統和您通了一次電話，
+對嗎？
+Warner: And the Vice President
+had one call, all right?
+
+47
+00:02:36,730 --> 00:02:38,300
+黃仁勳: 參議員，我和副總統
+通過一次電話。
+Huang: I had one call
+with the Vice President, sir.
+
+48
+00:02:38,300 --> 00:02:39,620
+華納: 沒有政府裡的其他人？
+Warner: Nobody else in the administration?
+
+49
+00:02:40,430 --> 00:02:41,220
+黃仁勳: 我記得沒有，參議員。
+Huang: Not that I recall, sir.
+
+50
+00:02:41,220 --> 00:02:43,720
+華納: 您那 60 名直屬部屬中，
+Warner: Did any of your 60 direct reports,
+
+51
+00:02:43,720 --> 00:02:46,670
+華納: 包括貴公司法律顧問
+Teter 先生，
+Warner: including your counsel, Mr. Teter,
+
+52
+00:02:46,930 --> 00:02:49,270
+華納: 有沒有人跟
+政府官員談過？
+Warner: have conversations with folks
+inside the administration?
+
+53
+00:02:49,430 --> 00:02:51,290
+黃仁勳: 我想沒有，參議員。
+Huang: I don’t believe so, sir.
+
+54
+00:02:52,350 --> 00:02:53,230
+華納: 您想沒有？
+Warner: You don’t believe so?
+
+55
+00:02:53,400 --> 00:02:55,380
+黃仁勳: 我想沒有，參議員。
+Huang: I don’t believe so, sir.
+
+56
+00:02:56,360 --> 00:03:02,570
+華納: 我認為總統有一番話
+說得令人意外……
+Warner: One of the things that the President,
+I think, remarkably said…
+
+57
+00:03:02,570 --> 00:03:03,550
+黃仁勳: 至少我並不知情。
+Huang: Or at least not to my knowledge.
+
+58
+00:03:03,800 --> 00:03:07,730
+華納: 總統有番話
+讓我覺得相當意外，
+Warner: One of the things the President
+remarkably said and seemed to give
+
+59
+00:03:07,730 --> 00:03:10,960
+華納: 他似乎向董事會表示，
+Warner: comments to the board:
+
+60
+00:03:10,960 --> 00:03:14,040
+華納: 「不用擔心，
+一切都沒有問題。」
+Warner: “Well, don’t worry.
+Everything’s in the clear.”
+
+61
+00:03:14,100 --> 00:03:15,890
+華納: 您或您的團隊知不知道，
+Warner: Are you or your team aware
+
+62
+00:03:15,890 --> 00:03:19,250
+華納: 美國司法部目前
+仍在調查
+Warner: that there are still ongoing
+Justice Department investigations
+
+63
+00:03:19,250 --> 00:03:21,150
+華納: 黃女士與 Megaspeed？
+Warner: into Ms. Huang and Megaspeed?
+
+64
+00:03:21,160 --> 00:03:23,340
+黃仁勳: 參議員，我並不知情。
+Huang: Not to my knowledge, sir.
+
+65
+00:03:24,030 --> 00:03:30,730
+黃仁勳: 據我了解，有針對
+Megaspeed 的整體調查。
+Huang: I understand that there are overall
+investigations into Megaspeed.
+
+66
+00:03:30,770 --> 00:03:34,540
+黃仁勳: 但我不了解調查細節。
+Huang: I am not privy to the details
+of the investigations.
+
+67
+00:03:34,690 --> 00:03:37,110
+華納: 依我們的制度，
+通常要先完成調查，
+Warner: Usually in our system,
+an investigation is completed
+
+68
+00:03:37,110 --> 00:03:39,980
+華納: 才能說一切沒有問題。
+Warner: before somebody can give you
+a clean bill of health.
+
+69
+00:03:39,980 --> 00:03:41,390
+華納: 總統先生，我也希望
+Warner: And I do hope, Mr. President,
+
+70
+00:03:41,390 --> 00:03:44,570
+華納: 總統或政府官員
+能就此作些澄清。
+Warner: we can get some clarification from
+the President or folks in his administration.
+
+71
+00:03:45,080 --> 00:03:48,660
+華納: 您跟總統或副總統
+談話時，
+Warner: In any of the conversations you had
+with the President or the Vice President,
+
+72
+00:03:49,040 --> 00:03:55,740
+華納: 他們有沒有表示願意
+為您提供協助，
+Warner: did they give you
+any offers of assistance during
+
+73
+00:03:55,740 --> 00:03:58,220
+華納: 在接下來的
+聽證或調查中？
+Warner: these hearings or investigations
+going forward?
+
+74
+00:03:59,720 --> 00:04:01,670
+黃仁勳: 跟聽證無關，參議員。
+Huang: Not related to hearing, sir.
+
+75
+00:04:01,960 --> 00:04:03,450
+華納: 那調查方面呢？
+Warner: But in terms of the investigations?
+
+76
+00:04:05,290 --> 00:04:08,360
+黃仁勳: 范斯副總統打給我，
+Huang: Vice President Vance called me,
+
+77
+00:04:08,360 --> 00:04:13,480
+黃仁勳: 他說，如果這對我們的
+董事會有幫助，
+Huang: and he offered, if it was helpful
+to our board of directors,
+
+78
+00:04:13,620 --> 00:04:16,990
+黃仁勳: 董事會可以
+和政府接觸，
+Huang: that they could have access
+to the administration
+
+79
+00:04:16,990 --> 00:04:20,700
+黃仁勳: 政府願意向他們保證，
+Huang: and the administration would be
+willing to provide assurances
+
+80
+00:04:20,700 --> 00:04:22,870
+黃仁勳: 我復任輝達執行長
+Huang: that my return as the CEO of NVIDIA
+
+81
+00:04:22,870 --> 00:04:25,540
+黃仁勳: 不會構成國安風險，
+Huang: would not pose
+a national security risk
+
+82
+00:04:25,540 --> 00:04:29,370
+黃仁勳: 而且司法部認為，
+Huang: and that the Justice Department felt
+
+83
+00:04:29,370 --> 00:04:32,640
+黃仁勳: 沒有證據顯示我做了
+違法的事……
+Huang: that there’s no evidence of me
+doing unlawful—
+
+84
+00:04:32,640 --> 00:04:34,250
+華納: 儘管調查還在進行。
+Warner: Even though there were
+ongoing investigations.
+
+85
+00:04:34,250 --> 00:04:38,050
+華納: 我想您多次跟總統談過，
+應該也知道這件事。
+Warner: I think you’re probably aware of this
+in your many conversations with the President.
+
+86
+00:04:38,050 --> 00:04:40,240
+華納: 我還記得，有一次
+您上電視時，
+Warner: I still remember one of the times
+you were on TV,
+
+87
+00:04:40,240 --> 00:04:42,360
+華納: 他在直播中直接打給您。
+Warner: and he called you directly
+on TV live.
+
+88
+00:04:42,360 --> 00:04:46,360
+華納: 您想必知道，總統和他的家人、
+他的兒子，
+Warner: You must have been aware that
+the President and his family, his son,
+
+89
+00:04:46,360 --> 00:04:48,650
+華納: 盧特尼克部長，以及我想
+還有他的部分家人，
+Warner: Secretary Lutnick, and I believe
+parts of his family,
+
+90
+00:04:48,650 --> 00:04:52,660
+華納: 都很看好貴公司，
+而且投資了貴公司？
+Warner: were all major believers in your company
+and investors in your company?
+
+91
+00:04:52,690 --> 00:04:53,970
+黃仁勳: 我並不知道，參議員。
+Huang: I did not, sir.
+
+92
+00:04:54,110 --> 00:04:58,940
+華納: 在您多次與總統
+談話的過程中，
+Warner: Through all of these conversations
+with the President,
+
+93
+00:04:58,940 --> 00:05:02,670
+華納: 總統從來沒有跟您說過，
+Warner: the President never acknowledged that…
+
+94
+00:05:02,670 --> 00:05:05,390
+華納: 「仁勳，我非常相信你。
+Warner: “Gosh, Jensen, I believe so much in you.
+
+95
+00:05:05,390 --> 00:05:06,630
+華納: 我跟你一起投資。
+Warner: I’m investing with you.
+
+96
+00:05:07,620 --> 00:05:09,380
+華納: 我相信你的公司。
+Warner: I believe in your company.
+
+97
+00:05:09,380 --> 00:05:11,540
+華納: 我用自己的資金
+支持你。」
+Warner: I put my own capital behind you.”
+
+98
+00:05:11,590 --> 00:05:12,670
+華納: 他從沒提過嗎？
+Warner: He never mentioned that?
+
+99
+00:05:12,950 --> 00:05:14,210
+黃仁勳: 一次都沒有，參議員。
+Huang: Not one time, sir.
+
+100
+00:05:15,720 --> 00:05:18,000
+華納: 盧特尼克部長
+或他的任何家人，
+Warner: Did Secretary Lutnick
+or any of his family
+
+101
+00:05:18,000 --> 00:05:20,650
+華納: 有提過投資您的公司嗎？
+Warner: ever mention that
+they were invested with you?
+
+102
+00:05:20,650 --> 00:05:21,330
+黃仁勳: 從來沒有，參議員。
+Huang: Never, sir.
+
+103
+00:05:21,410 --> 00:05:26,120
+華納: 所以當我們看到股市
+出現顯著回升，
+Warner: So when we saw a remarkable recovery
+in the stock market
+
+104
+00:05:26,120 --> 00:05:29,140
+華納: 也就是您復職時，
+Warner: when you were reinstated,
+
+105
+00:05:29,140 --> 00:05:35,440
+華納: 您完全沒想到，這可能讓
+政府高階官員個人得利嗎？
+Warner: you had no idea there could be personal
+gain for senior administration officials?
+
+106
+00:05:36,160 --> 00:05:36,760
+黃仁勳: 沒有，參議員。
+Huang: No, sir.
+
+107
+00:05:36,760 --> 00:05:37,150
+華納: 謝謝。
+Warner: Thank you.
+
+108
+00:05:37,640 --> 00:05:42,320
+華納: 但您也得理解，
+Warner: Now, you’ve got to understand
+
+109
+00:05:42,320 --> 00:05:46,490
+華納: 這件事至少看起來
+可能有利益衝突。
+Warner: how this at least has an appearance
+of conflicts of interest.
+
+110
+00:05:47,330 --> 00:05:51,980
+華納: 我想請問，總統以
+前所未見的方式
+Warner: Now, do you believe,
+in light of the President’s unprecedented
+
+111
+00:05:51,980 --> 00:05:55,830
+華納: 介入企業決策。
+Warner: intervention in a corporate decision-making,
+
+112
+00:05:55,830 --> 00:05:58,480
+華納: 我自己當過執行長。
+Warner: something that,
+as a former CEO myself,
+
+113
+00:05:58,480 --> 00:06:02,000
+華納: 坦白說，我覺得
+這非常離譜。
+Warner: I find outstandingly outrageous, frankly,
+
+114
+00:06:02,090 --> 00:06:05,670
+華納: 這違背基本法治，
+也違背美國的自由市場原則。
+Warner: all against basic rule of law
+and American free markets.
+
+115
+00:06:06,510 --> 00:06:11,180
+華納: 您認為總統希望
+您有所回報嗎？
+Warner: Do you believe the President expects
+anything from you in return,
+
+116
+00:06:11,180 --> 00:06:15,120
+華納: 他以前所未見的方式
+介入並促成您的復任。
+Warner: in light of his unprecedented
+interference in getting you reinstated?
+
+117
+00:06:15,140 --> 00:06:15,850
+黃仁勳: 不，參議員。
+Huang: No, sir.
+
+118
+00:06:15,850 --> 00:06:19,980
+黃仁勳: 我相信總統認為，
+我對輝達有幫助，
+Huang: I believe the President believes
+that I am good for NVIDIA
+
+119
+00:06:19,980 --> 00:06:22,730
+黃仁勳: 而輝達也有助於
+整個產業。
+Huang: and NVIDIA is good for the industry.
+
+120
+00:06:22,770 --> 00:06:26,180
+黃仁勳: 我相信他為
+我們公司感到驕傲。
+Huang: And I believe he’s proud of our company.
+
+121
+00:06:26,180 --> 00:06:28,270
+黃仁勳: 他為輝達是美國企業
+感到驕傲，
+Huang: He’s proud that NVIDIA
+is an American company,
+
+122
+00:06:28,270 --> 00:06:29,790
+黃仁勳: 也為我們的成功
+感到驕傲。
+Huang: that we’re a successful company.
+
+123
+00:06:29,790 --> 00:06:34,310
+黃仁勳: 我相信，他為輝達的運算技術
+領先全球而感到驕傲。
+Huang: I believe he’s proud that NVIDIA
+is leading the world in computing technology.
+
+124
+00:06:34,310 --> 00:06:36,510
+華納: 我們也為輝達的成功
+感到驕傲。
+Warner: We’re proud of NVIDIA’s success.
+
+125
+00:06:36,510 --> 00:06:39,850
+華納: 但有些事讓我相當擔憂，
+Warner: But there are extraordinary concerns
+I have
+
+126
+00:06:39,850 --> 00:06:41,360
+華納: 就是您最近的一些做法。
+Warner: with some of your recent behavior.
+
+127
+00:06:41,360 --> 00:06:42,080
+華納: 謝謝您。
+Warner: Thank you, sir.
+
+128
+00:06:42,080 --> 00:06:43,220
+主席: 提里斯參議員。
+Chair: Senator Tillis.
+
+129
+00:06:43,470 --> 00:06:44,280
+提里斯: 謝謝主席。
+Tillis: Thank you, Mr. Chair.

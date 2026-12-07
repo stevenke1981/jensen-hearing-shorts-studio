@@ -1,0 +1,718 @@
+{
+  "status": "PASS",
+  "source": {
+    "feed": "C-SPAN",
+    "feed_url": "https://www.youtube.com/watch?v=KHXsEA4Pg18",
+    "hearing": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+    "source_sha256": "1f7c192b104cb7f7c3345102478ad28399a2d8be89ee59c1fbaed14852d2abb3"
+  },
+  "scope": "One uninterrupted Kennedy exchange on a senior NVIDIA employee. It starts with the complete question, retains Huang confirming it, both speakers' statements about employment, and ends after Huang explains code-of-conduct violation and voluntary resignation.",
+  "transcription": "Local OpenAI Whisper large-v3-turbo Q5_0, original recording with verified boundaries.",
+  "speaker_color_rgb": {
+    "kennedy": "#FFE08A",
+    "huang": "#89F1DC"
+  },
+  "source_framing": {
+    "base": {
+      "zoom": 1.046,
+      "center_x": 0.503125,
+      "center_y": 0
+    },
+    "punch_ins": [
+      {
+        "start": 6.55,
+        "end": 8.66,
+        "zoom": 2.02,
+        "center_x": 0.758,
+        "center_y": 0.282,
+        "push_in_seconds": 0.55
+      },
+      {
+        "start": 31.29,
+        "end": 37.57,
+        "zoom": 2.02,
+        "center_x": 0.758,
+        "center_y": 0.282,
+        "push_in_seconds": 0.55
+      },
+      {
+        "start": 69.5,
+        "end": 78.6,
+        "zoom": 2.02,
+        "center_x": 0.758,
+        "center_y": 0.285,
+        "push_in_seconds": 0.55
+      }
+    ]
+  },
+  "technical_checks": {
+    "status": "PASS",
+    "picture": "1080x1920 yuv420p H.264, 30fps",
+    "frames": 2358,
+    "source_range_seconds": [
+      4676.42,
+      4755.02
+    ],
+    "source_sha256": "1f7c192b104cb7f7c3345102478ad28399a2d8be89ee59c1fbaed14852d2abb3",
+    "previous_sha256": "56536e8013815bdbf8c482067c08dcf4f9bdace179022bedb847f5882447a911",
+    "identical_bilingual_srt_and_ass_events": "PASS",
+    "same_three_push_in_and_return_times": "PASS",
+    "source_credit_only_text": "PASS",
+    "edge_comparisons_by_mobile_frame": [
+      {
+        "seconds": 4.8,
+        "tested": "LIVE_hue_pixels",
+        "old_pixels": 389,
+        "new_pixels": 0
+      },
+      {
+        "seconds": 7.75,
+        "tested": "seam_pixels_in_one_column",
+        "old_pixels": 170,
+        "new_pixels": 0
+      },
+      {
+        "seconds": 9.6,
+        "tested": "LIVE_hue_pixels",
+        "old_pixels": 393,
+        "new_pixels": 0
+      },
+      {
+        "seconds": 34.66,
+        "tested": "seam_pixels_in_one_column",
+        "old_pixels": 170,
+        "new_pixels": 0
+      },
+      {
+        "seconds": 38.55,
+        "tested": "LIVE_hue_pixels",
+        "old_pixels": 394,
+        "new_pixels": 0
+      },
+      {
+        "seconds": 74.9,
+        "tested": "seam_pixels_in_one_column",
+        "old_pixels": 170,
+        "new_pixels": 0
+      },
+      {
+        "seconds": 78.56,
+        "tested": "seam_pixels_in_one_column",
+        "old_pixels": 170,
+        "new_pixels": 0
+      }
+    ],
+    "live_strip_pixel_scan": {
+      "test_region_360x640": [
+        290,
+        347,
+        352,
+        363
+      ],
+      "before": {
+        "frames": 2358,
+        "frames_with_live_pixels": 1842,
+        "maximum_live_pixels_per_frame": 403
+      },
+      "after": {
+        "frames": 2358,
+        "frames_with_live_pixels": 0,
+        "maximum_live_pixels_per_frame": 0
+      }
+    },
+    "narrow_candidate_sha256": "f590fed6fb9646d1a8ed51b84ec4977acb853dde24d810aadfd20c71e3ee464e",
+    "left_edge_recheck_seconds": [
+      8.967,
+      9.6,
+      46.4,
+      58.0
+    ],
+    "source_mask_ffmpeg_filter": "drawbox=x=0:y=280:w=iw:h=ih-280:color=0x111822:t=fill",
+    "render_wrapper_sha256": "fb90aa8da8a1e27b0a80636f95af6209f6145b0b31b523d453d66d2b192efc3a",
+    "new_source_crop": {
+      "zoom": 1.046,
+      "center_x": 0.503125,
+      "center_y": 0
+    },
+    "new_source_punch_ins": [
+      {
+        "start": 6.55,
+        "end": 8.66,
+        "zoom": 2.02,
+        "center_x": 0.758,
+        "center_y": 0.282,
+        "push_in_seconds": 0.55
+      },
+      {
+        "start": 31.29,
+        "end": 37.57,
+        "zoom": 2.02,
+        "center_x": 0.758,
+        "center_y": 0.282,
+        "push_in_seconds": 0.55
+      },
+      {
+        "start": 69.5,
+        "end": 78.6,
+        "zoom": 2.02,
+        "center_x": 0.758,
+        "center_y": 0.285,
+        "push_in_seconds": 0.55
+      }
+    ],
+    "audio": "AAC stereo 48kHz original C-SPAN",
+    "source_pcm_correlation_zero_shift": 0.9999455,
+    "source_audio_samples_16khz_mono": 1257600,
+    "identical_aac_payload_to_prior_delivery": "PASS",
+    "aac_sha256": "SHA256=ed7d8859d0ef5521bada3c71f1518498b442ccdbeedf2996d57615af7336f011",
+    "no_orange_title_panel": "PASS",
+    "strong_orange_fraction_in_header_sample": 3.3e-05,
+    "both_languages_and_caption_layout_verified": "PASS",
+    "speaker_colors_verified_in_rendered_frames": {
+      "Opening question": {
+        "speaker": "kennedy",
+        "seconds": 4.8,
+        "zh": {
+          "expected_hue_pixels": 1767,
+          "other_hue_pixels": 0
+        },
+        "en": {
+          "expected_hue_pixels": 755,
+          "other_hue_pixels": 0
+        }
+      },
+      "First returned": {
+        "speaker": "kennedy",
+        "seconds": 9.6,
+        "zh": {
+          "expected_hue_pixels": 1141,
+          "other_hue_pixels": 0
+        },
+        "en": {
+          "expected_hue_pixels": 534,
+          "other_hue_pixels": 0
+        }
+      },
+      "First settled": {
+        "speaker": "huang",
+        "seconds": 7.75,
+        "zh": {
+          "expected_hue_pixels": 1150,
+          "other_hue_pixels": 0
+        },
+        "en": {
+          "expected_hue_pixels": 275,
+          "other_hue_pixels": 0
+        }
+      },
+      "Second settled": {
+        "speaker": "huang",
+        "seconds": 34.66,
+        "zh": {
+          "expected_hue_pixels": 1126,
+          "other_hue_pixels": 0
+        },
+        "en": {
+          "expected_hue_pixels": 489,
+          "other_hue_pixels": 0
+        }
+      },
+      "Second returned": {
+        "speaker": "kennedy",
+        "seconds": 38.55,
+        "zh": {
+          "expected_hue_pixels": 1042,
+          "other_hue_pixels": 0
+        },
+        "en": {
+          "expected_hue_pixels": 590,
+          "other_hue_pixels": 0
+        }
+      },
+      "Final settled": {
+        "speaker": "huang",
+        "seconds": 74.9,
+        "zh": {
+          "expected_hue_pixels": 1396,
+          "other_hue_pixels": 0
+        },
+        "en": {
+          "expected_hue_pixels": 611,
+          "other_hue_pixels": 0
+        }
+      }
+    },
+    "frame_motion_verification": {
+      "status": "PASS",
+      "checked_mp4_sha256": "4279835fd1a5eaaddecc81f89166cee8b93b2d9068e71c374f278485d4ccb25a",
+      "samples": [
+        {
+          "push": 1,
+          "stage": "before",
+          "at_seconds": 6.467,
+          "correlation": {
+            "expected": 0.9966,
+            "base": 0.9966,
+            "close": 0.1163
+          }
+        },
+        {
+          "push": 1,
+          "stage": "during",
+          "at_seconds": 6.833,
+          "correlation": {
+            "expected": 0.9721,
+            "base": 0.1702,
+            "close": -0.0043
+          }
+        },
+        {
+          "push": 1,
+          "stage": "settled",
+          "at_seconds": 7.467,
+          "correlation": {
+            "expected": 0.933,
+            "base": 0.1355,
+            "close": 0.933
+          }
+        },
+        {
+          "push": 1,
+          "stage": "returned",
+          "at_seconds": 8.7,
+          "correlation": {
+            "expected": 0.9968,
+            "base": 0.9968,
+            "close": 0.0921
+          }
+        },
+        {
+          "push": 2,
+          "stage": "before",
+          "at_seconds": 31.2,
+          "correlation": {
+            "expected": 0.9965,
+            "base": 0.9965,
+            "close": 0.1118
+          }
+        },
+        {
+          "push": 2,
+          "stage": "during",
+          "at_seconds": 31.567,
+          "correlation": {
+            "expected": 0.9963,
+            "base": 0.2743,
+            "close": 0.0967
+          }
+        },
+        {
+          "push": 2,
+          "stage": "settled",
+          "at_seconds": 32.2,
+          "correlation": {
+            "expected": 0.9366,
+            "base": 0.1295,
+            "close": 0.9366
+          }
+        },
+        {
+          "push": 2,
+          "stage": "returned",
+          "at_seconds": 37.633,
+          "correlation": {
+            "expected": 0.9966,
+            "base": 0.9966,
+            "close": 0.1313
+          }
+        },
+        {
+          "push": 3,
+          "stage": "before",
+          "at_seconds": 69.433,
+          "correlation": {
+            "expected": 0.9968,
+            "base": 0.9968,
+            "close": 0.1346
+          }
+        },
+        {
+          "push": 3,
+          "stage": "during",
+          "at_seconds": 69.767,
+          "correlation": {
+            "expected": 0.9924,
+            "base": 0.2672,
+            "close": 0.0532
+          }
+        },
+        {
+          "push": 3,
+          "stage": "settled",
+          "at_seconds": 70.4,
+          "correlation": {
+            "expected": 0.9193,
+            "base": 0.0557,
+            "close": 0.9193
+          }
+        },
+        {
+          "push": 3,
+          "stage": "final_frame",
+          "at_seconds": 78.567,
+          "correlation": {
+            "expected": 0.9176,
+            "base": 0.0731,
+            "close": 0.9176
+          }
+        }
+      ]
+    },
+    "output_sha256": "4279835fd1a5eaaddecc81f89166cee8b93b2d9068e71c374f278485d4ccb25a",
+    "duration_seconds": 78.6,
+    "bytes": 11587072,
+    "full_decode": "PASS",
+    "faststart": "PASS"
+  },
+  "independent_review": {
+    "status": "PASS",
+    "checked_mp4_sha256": "4279835fd1a5eaaddecc81f89166cee8b93b2d9068e71c374f278485d4ccb25a",
+    "cut_seconds": 78.6,
+    "mp4_duration_seconds": 78.6,
+    "source_range_seconds": [
+      4676.42,
+      4755.02
+    ],
+    "sample_frame_count": 45,
+    "sample_groups": {
+      "opening-tail": {
+        "evidence": ".work/senate-20/review/mobile-17-4279835f/opening-tail.jpg",
+        "frame_indices": [
+          0,
+          23,
+          48,
+          233,
+          2322,
+          2357
+        ],
+        "times_seconds": [
+          0.0,
+          0.767,
+          1.6,
+          7.767,
+          77.4,
+          78.567
+        ]
+      },
+      "long-captions": {
+        "evidence": ".work/senate-20/review/mobile-17-4279835f/long-captions.jpg",
+        "frame_indices": [
+          1740,
+          1392,
+          1886,
+          2000,
+          769
+        ],
+        "times_seconds": [
+          58.0,
+          46.4,
+          62.867,
+          66.667,
+          25.633
+        ]
+      },
+      "targeted-review": {
+        "evidence": ".work/senate-20/review/mobile-17-4279835f/targeted-review.jpg",
+        "frame_indices": [
+          269,
+          288,
+          1392,
+          1740
+        ],
+        "times_seconds": [
+          8.967,
+          9.6,
+          46.4,
+          58.0
+        ]
+      },
+      "card-1": {
+        "evidence": ".work/senate-20/review/mobile-17-4279835f/card-1.jpg",
+        "frame_indices": [
+          14,
+          18,
+          101,
+          183,
+          185
+        ],
+        "times_seconds": [
+          0.467,
+          0.6,
+          3.367,
+          6.1,
+          6.167
+        ]
+      },
+      "card-2": {
+        "evidence": ".work/senate-20/review/mobile-17-4279835f/card-2.jpg",
+        "frame_indices": [
+          211,
+          215,
+          242,
+          269,
+          271
+        ],
+        "times_seconds": [
+          7.033,
+          7.167,
+          8.067,
+          8.967,
+          9.033
+        ]
+      },
+      "card-3": {
+        "evidence": ".work/senate-20/review/mobile-17-4279835f/card-3.jpg",
+        "frame_indices": [
+          1019,
+          1023,
+          1074,
+          1125,
+          1127
+        ],
+        "times_seconds": [
+          33.967,
+          34.1,
+          35.8,
+          37.5,
+          37.567
+        ]
+      },
+      "card-4": {
+        "evidence": ".work/senate-20/review/mobile-17-4279835f/card-4.jpg",
+        "frame_indices": [
+          2171,
+          2175,
+          2266,
+          2357,
+          2357
+        ],
+        "times_seconds": [
+          72.367,
+          72.5,
+          75.533,
+          78.567,
+          78.567
+        ]
+      },
+      "push-1": {
+        "evidence": ".work/senate-20/review/mobile-17-4279835f/push-1.jpg",
+        "frame_indices": [
+          196,
+          202,
+          208,
+          215,
+          259,
+          260
+        ],
+        "times_seconds": [
+          6.533,
+          6.733,
+          6.933,
+          7.167,
+          8.633,
+          8.667
+        ]
+      },
+      "push-2": {
+        "evidence": ".work/senate-20/review/mobile-17-4279835f/push-2.jpg",
+        "frame_indices": [
+          938,
+          944,
+          950,
+          957,
+          1127,
+          1128
+        ],
+        "times_seconds": [
+          31.267,
+          31.467,
+          31.667,
+          31.9,
+          37.567,
+          37.6
+        ]
+      },
+      "push-3": {
+        "evidence": ".work/senate-20/review/mobile-17-4279835f/push-3.jpg",
+        "frame_indices": [
+          2084,
+          2090,
+          2096,
+          2103,
+          2356,
+          2357
+        ],
+        "times_seconds": [
+          69.467,
+          69.667,
+          69.867,
+          70.1,
+          78.533,
+          78.567
+        ]
+      }
+    },
+    "method": "從受驗實檔獨立解碼並實看 45 張 360 × 640 手機畫格。",
+    "source_punch_in_windows_seconds": [
+      [
+        6.55,
+        8.66
+      ],
+      [
+        31.29,
+        37.57
+      ],
+      [
+        69.5,
+        78.6
+      ]
+    ],
+    "card_windows_seconds": [
+      [
+        0.52,
+        6.16
+      ],
+      [
+        7.08,
+        9.03
+      ],
+      [
+        34.02,
+        37.54
+      ],
+      [
+        72.42,
+        78.6
+      ]
+    ],
+    "criteria": [
+      {
+        "dimension": "構圖、視覺層級與取景",
+        "weight": 20,
+        "rating": 5,
+        "observation": "雙人寬景在 8.967、9.600、46.400、58.000 秒都把甘迺迪與黃仁勳的髮頂、側臉及下巴留在畫面內。黃仁勳三段近景完整。",
+        "evidence": [
+          ".work/senate-20/review/mobile-17-4279835f/targeted-review.jpg",
+          ".work/senate-20/review/mobile-17-4279835f/opening-tail.jpg",
+          ".work/senate-20/review/mobile-17-4279835f/push-1.jpg",
+          ".work/senate-20/review/mobile-17-4279835f/push-2.jpg",
+          ".work/senate-20/review/mobile-17-4279835f/push-3.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "字體、可讀性與資訊清楚度",
+        "weight": 15,
+        "rating": 4,
+        "observation": "甘迺迪淡金、黃仁勳薄荷青的署名及雙語在推鏡前後保持一致。較長雙語各自最多兩行。來源字較小，手機尺寸仍可辨。",
+        "evidence": [
+          ".work/senate-20/review/mobile-17-4279835f/long-captions.jpg",
+          ".work/senate-20/review/mobile-17-4279835f/opening-tail.jpg",
+          ".work/senate-20/review/mobile-17-4279835f/card-3.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "配色、對比與影像",
+        "weight": 20,
+        "rating": 4,
+        "observation": "沿用深底白黃標題。雙人畫面底部整齊使用深色遮擋。細部受原播解析度與近景放大略柔，表情仍可辨。",
+        "evidence": [
+          ".work/senate-20/review/mobile-17-4279835f/targeted-review.jpg",
+          ".work/senate-20/review/mobile-17-4279835f/push-2.jpg",
+          ".work/senate-20/review/mobile-17-4279835f/push-3.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "間距、一致性與細節",
+        "weight": 15,
+        "rating": 5,
+        "observation": "四張字卡、透明圖示及雙語避開人物，純文字 C-SPAN 來源持續可辨。深色下緣在雙人構圖保留足夠臉部空間。",
+        "evidence": [
+          ".work/senate-20/review/mobile-17-4279835f/card-1.jpg",
+          ".work/senate-20/review/mobile-17-4279835f/card-2.jpg",
+          ".work/senate-20/review/mobile-17-4279835f/card-3.jpg",
+          ".work/senate-20/review/mobile-17-4279835f/card-4.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "運鏡與畫面連續性",
+        "weight": 15,
+        "rating": 5,
+        "observation": "兩次在 8.667 與 37.600 秒切回雙人，第三次維持到 78.567 秒末幀。三次推鏡前的均勻深色下緣均量到約 33 像素逐步退到 0，近景沒有露出原播跑馬。四卡淡入淡出及末句雙語通過。",
+        "evidence": [
+          ".work/senate-20/review/mobile-17-4279835f/push-1.jpg",
+          ".work/senate-20/review/mobile-17-4279835f/push-2.jpg",
+          ".work/senate-20/review/mobile-17-4279835f/push-3.jpg",
+          ".work/senate-20/review/mobile-17-4279835f/card-4.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "版型參考、風格與用途",
+        "weight": 15,
+        "rating": 5,
+        "observation": "保留完整問答的雙人鏡位及焦點切換。對仍在職及辭呈的字卡保留黃仁勳署名。",
+        "evidence": [
+          ".work/senate-20/review/mobile-17-4279835f/opening-tail.jpg",
+          ".work/senate-20/review/mobile-17-4279835f/card-2.jpg",
+          ".work/senate-20/review/mobile-17-4279835f/card-3.jpg",
+          ".work/senate-20/review/mobile-17-4279835f/card-4.jpg"
+        ],
+        "status": "PASS"
+      }
+    ],
+    "weighted_score": 93.0,
+    "critical_defects": 0,
+    "minor_findings": [
+      "手機尺寸的來源字較小。近景放大後原播影像略柔。雙人畫窗的新深色下緣占約三十多像素，推鏡時收進畫窗。"
+    ],
+    "facebook_app_playback": "NOT_RUN",
+    "scope": "本機手機尺寸畫格與動態抽查，音軌與逐字時間另有技術驗收。",
+    "revision_check": {
+      "initial_report": ".work/senate-20/review/visual-review-17.json",
+      "initial_mp4_sha256": "f590fed6fb9646d1a8ed51b84ec4977acb853dde24d810aadfd20c71e3ee464e",
+      "rechecked_seconds": [
+        8.967,
+        9.6,
+        46.4,
+        58
+      ],
+      "frame_evidence": ".work/senate-20/review/mobile-17-4279835f/targeted-review.jpg",
+      "edge_retraction": ".work/senate-20/review/mobile-17-4279835f/edge-retreat.json",
+      "status": "PASS"
+    }
+  },
+  "reproduction": {
+    "script": "edit/17-kennedy-huang-render.py",
+    "script_sha256": "968b972c2d11cd0a38624519e44db4722d0bd4cc7d688176057adc5768ab2764",
+    "filter_graph_sha256": "5f77e6ea595909037df20951043cb13a53aa66ed98843f73e4fbe678c9b2bda7",
+    "identical_to_reviewed_filter_graph": "PASS",
+    "tested_preview_seconds": 10.2,
+    "actual_source_format": [
+      640,
+      360
+    ],
+    "command": "py -3.12 edit/17-kennedy-huang-render.py --input $clipSource --edit edit/17-kennedy-huang.json --output .work/17-kennedy-huang-rebuilt.mp4 --layout vertical"
+  },
+  "output": {
+    "file": "delivery/17-kennedy-huang-original.mp4",
+    "srt": "subtitles/17-kennedy-huang-bilingual.srt",
+    "edit": "edit/17-kennedy-huang.json",
+    "preview": "qa/17-kennedy-huang-preview.jpg",
+    "sha256": "4279835fd1a5eaaddecc81f89166cee8b93b2d9068e71c374f278485d4ccb25a"
+  },
+  "facebook_app_playback": "NOT_RUN"
+}

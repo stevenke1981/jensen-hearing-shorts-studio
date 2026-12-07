@@ -1,0 +1,49 @@
+{
+  "format": "facebook-news-layout",
+  "version": 1,
+  "name": "YouTube Vertical Studio v2.0 (All-Text +2 Steps)",
+  "vertical_style": "fullscreen-news",
+  "output_format": "youtube-vertical",
+  "caption_style": "sliding",
+  "caption_outline": "#666E7A",
+  "progress_bar": true,
+  "layout": {
+    "ticker_y_offset": 80,
+    "ticker_fs": 36,
+    "title_positions": [
+      {
+        "x": 540,
+        "y": 204
+      },
+      {
+        "x": 540,
+        "y": 86
+      }
+    ],
+    "title_sizes": [
+      74,
+      81
+    ],
+    "nameplate_y": 1178,
+    "nameplate_left_y": 1178,
+    "nameplate_left_x": 700,
+    "nameplate_h": 96,
+    "nameplate_role_fs": 30,
+    "nameplate_name_fs": 48,
+    "card_y": 1095,
+    "card_x": 340,
+    "card_fs": 60,
+    "credit_y": 1832,
+    "credit_x": 43,
+    "credit_fs": 34,
+    "caption_x": 46,
+    "caption_y": 1296,
+    "caption_w": 988,
+    "caption_h": 340,
+    "zh_top_offset": 46,
+    "en_top_offset": 214,
+    "zh_fs": 70,
+    "en_fs": 44,
+    "bar_y": 1650
+  }
+}

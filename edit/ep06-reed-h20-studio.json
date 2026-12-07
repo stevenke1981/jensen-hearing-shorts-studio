@@ -1,0 +1,254 @@
+{
+  "source_start": 3788.59,
+  "source_end": 3859.19,
+  "vertical_style": "fullscreen-news",
+  "caption_style": "sliding",
+  "fullscreen_split": {
+    "mode": "single-camera",
+    "single_center_x": 0.55
+  },
+  "title_lines": [
+    "「出口新規會再讓輝達慘賠數十億？」",
+    "黃仁勳談 H20 庫存報廢真相"
+  ],
+  "english_title": "Sen. Jack Reed Questions Jensen Huang on New Export Controls & Billions in H20 Inventory Write-Downs",
+  "highlights": {},
+  "credit": "來源 美國參議院銀行委員會   |   當地時間 2026/12/03",
+  "progress_bar": true,
+  "audio_normalize": true,
+  "speaker_labels": {
+    "reed": "里德｜參議員 · Reed",
+    "huang": "黃仁勳｜輝達執行長 · Jensen Huang"
+  },
+  "speaker_colors": {
+    "reed": "#FFFFFF",
+    "huang": "#FFFFFF"
+  },
+  "caption_outline": "#666E7A",
+  "speaker_nameplates": {
+    "reed": {
+      "role": "美國參議員",
+      "name": "里德",
+      "side": "left",
+      "accent": "#FFE08A"
+    },
+    "huang": {
+      "role": "輝達執行長",
+      "name": "黃仁勳",
+      "side": "right",
+      "accent": "#76E5C5"
+    }
+  },
+  "nameplate_spans": [
+    {
+      "speaker": "reed",
+      "start": 0.15,
+      "end": 17.16
+    },
+    {
+      "speaker": "huang",
+      "start": 17.46,
+      "end": 29.86
+    },
+    {
+      "speaker": "reed",
+      "start": 30.16,
+      "end": 39.72
+    },
+    {
+      "speaker": "huang",
+      "start": 40.02,
+      "end": 70.45
+    }
+  ],
+  "focus_cards": [
+    {
+      "start": 0.4,
+      "end": 12.0,
+      "text": "新規再釀數十億減記？\n追問出口管制衝擊",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 48.0,
+      "end": 69.5,
+      "text": "九個月供應鏈週期\n改推全球通用晶片",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 3.48,
+      "speaker": "reed",
+      "en": "There are new rules\nwith respect to export controls.",
+      "zh": "出口管制有了新規定。"
+    },
+    {
+      "start": 3.62,
+      "end": 7.98,
+      "speaker": "reed",
+      "en": "You criticized highly the rules\nin the Biden administration.",
+      "zh": "您曾強烈批評\n拜登政府的管制規定。"
+    },
+    {
+      "start": 8.16,
+      "end": 11.12,
+      "speaker": "reed",
+      "en": "Will the rules in the\nTrump administration have the same effect,",
+      "zh": "川普政府的規定\n也會造成同樣後果，"
+    },
+    {
+      "start": 11.24,
+      "end": 15.31,
+      "speaker": "reed",
+      "en": "multibillion-dollar write-off\nand inventory that can’t be sold?",
+      "zh": "例如數十億美元的減記，\n以及無法出售的存貨？"
+    },
+    {
+      "start": 16.66,
+      "end": 18.52,
+      "speaker": "huang",
+      "en": "The inventory write-off\nthat we had",
+      "zh": "我們當時減記存貨，"
+    },
+    {
+      "start": 18.52,
+      "end": 23.36,
+      "speaker": "huang",
+      "en": "was because the export control\nbanned H20 abruptly.",
+      "zh": "是因為出口管制\n突然禁止出口 H20。"
+    },
+    {
+      "start": 23.36,
+      "end": 25.33,
+      "speaker": "huang",
+      "en": "When it bans… and our supply chain",
+      "zh": "一旦禁令生效……\n我們的供應鏈"
+    },
+    {
+      "start": 25.33,
+      "end": 28.53,
+      "speaker": "huang",
+      "en": "is nine months old, sir—\nnine months long.",
+      "zh": "有九個月了，參議員，\n是說週期長達九個月。"
+    },
+    {
+      "start": 28.54,
+      "end": 29.44,
+      "speaker": "reed",
+      "en": "Excuse me.",
+      "zh": "不好意思。"
+    },
+    {
+      "start": 29.71,
+      "end": 33.68,
+      "speaker": "reed",
+      "en": "This is a somewhat abrupt new rule.",
+      "zh": "這項新規來得有點突然。"
+    },
+    {
+      "start": 33.96,
+      "end": 38.24,
+      "speaker": "reed",
+      "en": "It seemed to descend immediately\nafter all this controversy emerged.",
+      "zh": "這些爭議才浮上檯面，\n新規似乎隨即公布。"
+    },
+    {
+      "start": 38.45,
+      "end": 39.9,
+      "speaker": "huang",
+      "en": "I was about to explain, sir.",
+      "zh": "參議員，我正要解釋。"
+    },
+    {
+      "start": 40.08,
+      "end": 43.91,
+      "speaker": "huang",
+      "en": "H20 was built only for China.",
+      "zh": "H20 是專為\n中國市場打造的。"
+    },
+    {
+      "start": 44.11,
+      "end": 47.8,
+      "speaker": "huang",
+      "en": "And so when the supply chain\nis nine months old",
+      "zh": "在供應鏈週期\n長達九個月的情況下，"
+    },
+    {
+      "start": 47.8,
+      "end": 50.77,
+      "speaker": "huang",
+      "en": "and we learn of a new rule\nthat happens abruptly,",
+      "zh": "如果突然得知有新規，"
+    },
+    {
+      "start": 51.04,
+      "end": 54.21,
+      "speaker": "huang",
+      "en": "then all of the work,\nwhat’s called WIP,",
+      "zh": "所有仍在生產的產品，\n我們稱作 WIP，"
+    },
+    {
+      "start": 54.21,
+      "end": 58.17,
+      "speaker": "huang",
+      "en": "the work in process,\nhas to be scrapped.",
+      "zh": "也就是在製品，\n全都得報廢。"
+    },
+    {
+      "start": 58.55,
+      "end": 60.16,
+      "speaker": "reed",
+      "en": "And that’s not going to happen now?",
+      "zh": "這次就不會再發生嗎？"
+    },
+    {
+      "start": 60.34,
+      "end": 61.67,
+      "speaker": "huang",
+      "en": "This time it’s different",
+      "zh": "這次不一樣，"
+    },
+    {
+      "start": 61.67,
+      "end": 66.15,
+      "speaker": "huang",
+      "en": "because we’re not selling chips\nthat are only for China.",
+      "zh": "因為我們現在沒有販售\n只供中國的晶片。"
+    },
+    {
+      "start": 66.54,
+      "end": 70.42,
+      "speaker": "huang",
+      "en": "Most of the chips that we have today\nare fungible across different customers.",
+      "zh": "我們目前大多數的晶片，\n都能調配給不同客戶。"
+    }
+  ],
+  "source_punch_ins": [],
+  "layout": {
+    "ticker_y_offset": 80,
+    "title_positions": [
+      {
+        "x": 523,
+        "y": 215
+      },
+      {
+        "x": 529,
+        "y": 96
+      }
+    ],
+    "nameplate_left_y": 1195,
+    "nameplate_left_x": 754,
+    "card_y": 1113,
+    "card_x": 291,
+    "credit_y": 1837,
+    "credit_x": 43,
+    "caption_y": 1316,
+    "caption_x": 79,
+    "title_sizes": [
+      null,
+      76
+    ]
+  },
+  "output_format": "youtube-vertical"
+}

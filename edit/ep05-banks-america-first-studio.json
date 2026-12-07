@@ -1,0 +1,218 @@
+{
+  "source_start": 9869.75,
+  "source_end": 9941.44,
+  "vertical_style": "fullscreen-news",
+  "caption_style": "sliding",
+  "fullscreen_split": {
+    "mode": "single-camera",
+    "single_center_x": 0.55
+  },
+  "title_lines": [
+    "「砸五百萬美元遊說反對法案？」",
+    "黃仁勳重申：美國優先取得"
+  ],
+  "english_title": "Sen. Jim Banks Confronts Jensen Huang on $5M GAIN AI Act Lobbying — Huang Reaffirms America First",
+  "highlights": {},
+  "credit": "來源 美國參議院銀行委員會   |   當地時間 2026/12/03",
+  "progress_bar": true,
+  "audio_normalize": true,
+  "speaker_labels": {
+    "banks": "班克斯｜參議員 · Banks",
+    "huang": "黃仁勳｜輝達執行長 · Jensen Huang"
+  },
+  "speaker_colors": {
+    "banks": "#FFFFFF",
+    "huang": "#FFFFFF"
+  },
+  "caption_outline": "#666E7A",
+  "speaker_nameplates": {
+    "banks": {
+      "role": "美國參議員",
+      "name": "班克斯",
+      "side": "left",
+      "accent": "#FFE08A"
+    },
+    "huang": {
+      "role": "輝達執行長",
+      "name": "黃仁勳",
+      "side": "right",
+      "accent": "#76E5C5"
+    }
+  },
+  "focus_cards": [
+    {
+      "start": 0.4,
+      "end": 12.0,
+      "text": "砸五百萬美元遊說？\n追問 GAIN AI 法案立場",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    },
+    {
+      "start": 59.5,
+      "end": 71.2,
+      "text": "黃仁勳重申立場\n最先進技術美國優先",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.04,
+      "end": 4.19,
+      "speaker": "banks",
+      "en": "Mr. Huang, why did you spend $5 million, reportedly,",
+      "zh": "黃先生，據報你們\n花了五百萬美元，"
+    },
+    {
+      "start": 4.19,
+      "end": 8.94,
+      "speaker": "banks",
+      "en": "to lobby against my bill to do exactly what you’re saying right now?",
+      "zh": "遊說反對我的法案？法案要做的\n正是你現在說的這件事。"
+    },
+    {
+      "start": 9.02,
+      "end": 12.08,
+      "speaker": "banks",
+      "en": "The GAIN AI bill last year that I introduced",
+      "zh": "我去年提出的 GAIN AI 法案，"
+    },
+    {
+      "start": 12.08,
+      "end": 16.93,
+      "speaker": "banks",
+      "en": "that said that NVIDIA cannot sell your high-end chips to China",
+      "zh": "規定輝達不能把高階晶片\n賣給中國，"
+    },
+    {
+      "start": 16.93,
+      "end": 18.56,
+      "speaker": "banks",
+      "en": "when there are American customers first.",
+      "zh": "如果還有美國客戶等著買。"
+    },
+    {
+      "start": 19.06,
+      "end": 23.83,
+      "speaker": "banks",
+      "en": "NVIDIA spent $5 million, hired dozens of lobbyists in this town",
+      "zh": "輝達花了五百萬美元，\n在華府聘了數十名說客，"
+    },
+    {
+      "start": 23.83,
+      "end": 28.0,
+      "speaker": "banks",
+      "en": "to lobby against my bill and pressure me to abandon it.",
+      "zh": "遊說反對我的法案，\n施壓要我放棄。"
+    },
+    {
+      "start": 28.74,
+      "end": 30.25,
+      "speaker": "banks",
+      "en": "And now you’re saying you’re for it?",
+      "zh": "現在你卻說你支持？"
+    },
+    {
+      "start": 32.04,
+      "end": 35.33,
+      "speaker": "huang",
+      "en": "Sir, I don’t know the details of your bill.",
+      "zh": "我不清楚\n您法案的細節。"
+    },
+    {
+      "start": 35.33,
+      "end": 38.88,
+      "speaker": "huang",
+      "en": "What I just explained about my perspective.",
+      "zh": "我剛才是在說明自己的立場。"
+    },
+    {
+      "start": 39.22,
+      "end": 41.33,
+      "speaker": "banks",
+      "en": "You don’t know the details of my bill,",
+      "zh": "你說你不清楚法案細節，"
+    },
+    {
+      "start": 41.33,
+      "end": 44.46,
+      "speaker": "banks",
+      "en": "but you said that my bill was, quote—you said this.",
+      "zh": "但你曾這麼形容我的法案。\n這是你親口說的。"
+    },
+    {
+      "start": 44.6,
+      "end": 48.27,
+      "speaker": "banks",
+      "en": "These were your words, not from your staff or your army of lobbyists,",
+      "zh": "這是你的原話，\n不是幕僚或遊說團隊說的。"
+    },
+    {
+      "start": 48.27,
+      "end": 51.44,
+      "speaker": "banks",
+      "en": "that you spent $5 million to lobby against the bill.",
+      "zh": "你為反對法案花了\n五百萬美元遊說。"
+    },
+    {
+      "start": 51.72,
+      "end": 56.48,
+      "speaker": "banks",
+      "en": "You said my bill was, quote, detrimental to the United States.",
+      "zh": "你說我的法案「對美國有害」。"
+    },
+    {
+      "start": 57.3,
+      "end": 58.95,
+      "speaker": "banks",
+      "en": "Now you’re saying you support it?",
+      "zh": "現在你說你支持？"
+    },
+    {
+      "start": 59.72,
+      "end": 63.54,
+      "speaker": "huang",
+      "en": "I don’t recall making that comment, sir, and I don’t recall the context.",
+      "zh": "我不記得說過這句話，\n也不記得當時的情況。"
+    },
+    {
+      "start": 64.3,
+      "end": 67.78,
+      "speaker": "huang",
+      "en": "However, I’ve been very clear, and I always have been,",
+      "zh": "但我一向都把立場說得很清楚，"
+    },
+    {
+      "start": 67.78,
+      "end": 71.34,
+      "speaker": "huang",
+      "en": "that the United States should have the most advanced, first, and most.",
+      "zh": "最先進的技術應由美國優先取得，\n美國也應擁有最多。"
+    }
+  ],
+  "source_punch_ins": [],
+  "layout": {
+    "ticker_y_offset": 80,
+    "title_positions": [
+      {
+        "x": 523,
+        "y": 215
+      },
+      {
+        "x": 529,
+        "y": 96
+      }
+    ],
+    "nameplate_left_y": 1195,
+    "nameplate_left_x": 754,
+    "card_y": 1113,
+    "card_x": 291,
+    "credit_y": 1837,
+    "credit_x": 43,
+    "caption_y": 1316,
+    "caption_x": 79,
+    "title_sizes": [
+      null,
+      76
+    ]
+  },
+  "output_format": "youtube-vertical"
+}

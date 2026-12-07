@@ -1,0 +1,122 @@
+{
+  "02-hearing-mandarin.mp4": {
+    "file": "02-hearing-mandarin.mp4",
+    "video_sha256": "f716328fdbab7ff2203b5bad198aff6b6c7556a76adc2072a3a0d7faa4a0ad34",
+    "video_timing_sha256": "c8ddc6785a5578cbc06e575731be3cba74b93a3505ceb5395bfc30019f7e2fd8",
+    "audio_sha256": "a2de0105369a0afe06146a88b33078da32781eb90cda24ffe4aece4ac4e83ca5",
+    "stream_info": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.000000",
+        "duration": "407.833333",
+        "nb_frames": "12235"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "r_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "407.840000",
+        "nb_frames": "19119"
+      }
+    ],
+    "duration": "407.840000",
+    "faststart": true,
+    "check": {
+      "same_H264_bitstream": true,
+      "same_video_packet_timing": true,
+      "different_AAC_bitstream": true,
+      "same_video_metadata": true,
+      "within_one_frame_duration_delta": true,
+      "faststart": true
+    }
+  },
+  "04-decoupling-mandarin.mp4": {
+    "file": "04-decoupling-mandarin.mp4",
+    "video_sha256": "5c35a26114060eb29e4cd934d94b0f887964ce3ae7b98acf163c55a27578a37a",
+    "video_timing_sha256": "b5d94b1599d281ecf82e3e3032650c621ca1a80e86cb420466a6b4f64ad8e075",
+    "audio_sha256": "8e20e67c30e6504bd4f6fe8b44d7fac4ad02c414a893b09d93afbffdd377ac9a",
+    "stream_info": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.033333",
+        "duration": "36.333333",
+        "nb_frames": "1090"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "r_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "36.360000",
+        "nb_frames": "1706"
+      }
+    ],
+    "duration": "36.366666",
+    "faststart": true,
+    "check": {
+      "same_H264_bitstream": true,
+      "same_video_packet_timing": true,
+      "different_AAC_bitstream": true,
+      "same_video_metadata": true,
+      "within_one_frame_duration_delta": true,
+      "faststart": true
+    }
+  },
+  "06-remote-access-mandarin.mp4": {
+    "file": "06-remote-access-mandarin.mp4",
+    "video_sha256": "5a37f9ebce10c921b9bb99fa3f2b62ff9bc5c18dab0c6b3fe08ba987c8d30e35",
+    "video_timing_sha256": "5fa3c04c51383704cb090fe78211d9fa6477e9382f918aaf17945b5f7e0f7033",
+    "audio_sha256": "74cc89f6829e9253d6e9794932bb7f213a8b00b17f1625ad955c152b8e5e55ca",
+    "stream_info": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_time": "0.033333",
+        "duration": "42.700000",
+        "nb_frames": "1281"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "r_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_time": "0.000000",
+        "duration": "42.710000",
+        "nb_frames": "2004"
+      }
+    ],
+    "duration": "42.733333",
+    "faststart": true,
+    "check": {
+      "same_H264_bitstream": true,
+      "same_video_packet_timing": true,
+      "different_AAC_bitstream": true,
+      "same_video_metadata": true,
+      "within_one_frame_duration_delta": true,
+      "faststart": true
+    }
+  }
+}

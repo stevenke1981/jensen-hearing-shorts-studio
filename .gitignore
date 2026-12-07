@@ -1,0 +1,11 @@
+﻿# Local media, caches, and render intermediates
+*.mp4
+*.mp3
+*.wav
+*.mkv
+*.mov
+*.zip
+.work/
+delivery/.news-render-*/
+__pycache__/
+*.pyc

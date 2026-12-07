@@ -1,0 +1,32 @@
+{
+  "02-hearing-mandarin.mp4": {
+    "planned_speech_cues": 111,
+    "intentional_empty_cues": [
+      34,
+      106
+    ],
+    "cues_under_16ms_above_minus35dBFS": [],
+    "decoded_samples": 6525440,
+    "decoded_duration_seconds": 407.84,
+    "above_minus35dBFS_outside_speech_slots_over_45ms_ms": 0.0,
+    "decoded_clipped_samples": 0
+  },
+  "04-decoupling-mandarin.mp4": {
+    "planned_speech_cues": 9,
+    "intentional_empty_cues": [],
+    "cues_under_16ms_above_minus35dBFS": [],
+    "decoded_samples": 581760,
+    "decoded_duration_seconds": 36.36,
+    "above_minus35dBFS_outside_speech_slots_over_45ms_ms": 0.0,
+    "decoded_clipped_samples": 0
+  },
+  "06-remote-access-mandarin.mp4": {
+    "planned_speech_cues": 11,
+    "intentional_empty_cues": [],
+    "cues_under_16ms_above_minus35dBFS": [],
+    "decoded_samples": 683360,
+    "decoded_duration_seconds": 42.71,
+    "above_minus35dBFS_outside_speech_slots_over_45ms_ms": 0.0,
+    "decoded_clipped_samples": 0
+  }
+}

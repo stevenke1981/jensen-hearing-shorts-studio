@@ -1,0 +1,221 @@
+{
+  "status": "PASS",
+  "entry_point": "tools/layout-studio.html",
+  "baseline_commit": "b59b16d3a6e3f0bad56bd59e0ee3e8caedfe88ae",
+  "environment": {
+    "os": "Windows",
+    "chrome": "Chrome 158.0.8127.108",
+    "playwright": "1.65.1",
+    "node": "v26.13.1",
+    "python": "3.12.10",
+    "ffmpeg": "9.1",
+    "new_dependencies_installed": false
+  },
+  "interaction": {
+    "status": "PASS",
+    "independent_browser_checks": {
+      "passed": 7,
+      "total": 7
+    },
+    "viewport_sizes": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "headline_count_range": [
+      0,
+      12
+    ],
+    "browser_errors": 0,
+    "reviewed_product_files": {
+      "tools/layout-studio.html": "e2be3ebcfcfe933805feab732c467c666120663c8d7fad762828e643f6215556",
+      "tools/layout-studio/model.js": "62a805ae6e9f8e4c1caec32bfdba5cfaf9a3cb0b3196e762439c9491561e1a60",
+      "tools/layout-studio/preview.js": "c2047a073bbaec7f254958be7617d314a64151a9f0387cbeef6db8080041894e",
+      "tools/layout-studio/studio.js": "4bab1fda1dc096ab8a69a28d1b8d5cb3964ab2b75dbe627a5e98b48d76324974",
+      "tools/layout-studio/studio.css": "137487db2ef0969db31ceca2e74dfb505b348bc9dbb45d75b9bcf6079e51e00d",
+      "tools/layout-studio/demo.js": "4b735a54801bd85fc03b3e6721f9054f8ee41211c856b398cf9a3d2172b52608",
+      "tools/layout-studio/demo-alsobrooks.jpg": "ce3124425a35fdc002dd21dc967c9b36f1d4e98c041efd65f59ee3956e5d7c06",
+      "tools/layout-studio/demo-huang.jpg": "eda37f07515bcc11fcc6b8795fde9c6bb994262d170579b9202c69690b637a5e",
+      ".agents/skills/facebook-bilingual-news-video/scripts/render_news.py": "04779fc3c6b45bf76580940022fc7e8d32473862dc4e38f99f86a7b2658046b6",
+      ".agents/skills/facebook-bilingual-news-video/scripts/write_srt.py": "b11950209e92f0c666edc092221d186164d586a39204e86a7ec80d3b7e869a3a"
+    },
+    "checked": [
+      "Add, remove a middle row, edit X and Y, drag independently, restore automatic position, undo and redo.",
+      "Switch between formats, save and reopen both orientations, apply a compatible profile, reject the wrong orientation.",
+      "Verify subtitle retention and zero horizontal overflow in checked previews."
+    ]
+  },
+  "visual": {
+    "status": "PASS",
+    "independent_score": 94,
+    "minimum_dimension_rating": 4,
+    "critical_defects": 0,
+    "dimensions": [
+      {
+        "dimension": "composition",
+        "weight": 20,
+        "rating": 5,
+        "evidence": "natural-five-title-portrait-1440x900.png",
+        "observation": "Automatic rows and headlines separate from real footage."
+      },
+      {
+        "dimension": "typography",
+        "weight": 15,
+        "rating": 4,
+        "evidence": "natural-twelve-title-landscape-1440x900.png",
+        "observation": "Dense twelve-title narrow type and small mobile landscape preview."
+      },
+      {
+        "dimension": "color",
+        "weight": 20,
+        "rating": 5,
+        "evidence": "natural-five-title-fullscreen-landscape-1440x900.png",
+        "observation": "Readable news colors and distinction of alerts, titles, and captions."
+      },
+      {
+        "dimension": "spacing",
+        "weight": 15,
+        "rating": 4,
+        "evidence": "arranged-four-title-landscape-1280x720.png",
+        "observation": "Measured gaps above footage and ticker. A previous row edge can peek above the sticky tools."
+      },
+      {
+        "dimension": "interaction",
+        "weight": 15,
+        "rating": 5,
+        "evidence": "cross-column-drag-portrait-1440x900.png",
+        "observation": "Pointer and keyboard workflows verified. Each row retains its values and action feedback."
+      },
+      {
+        "dimension": "suitability",
+        "weight": 15,
+        "rating": 5,
+        "evidence": "arranged-four-title-landscape-390x844.png",
+        "observation": "Actual editorial material, bilingual captions and source available across required orientations."
+      }
+    ],
+    "iteration": "The fourth automatic headline could meet or overlap footage. A two-column arrangement separated the headings from footage and the English ticker in the reviewed excerpts.",
+    "before": ".work/studio-formats/review/candidate/natural-five-title-portrait-1440x900.png",
+    "desktop_after": ".work/studio-formats/root/final-five-wide-desktop.png",
+    "mobile_after": ".work/studio-formats/review/candidate/after-auto-grid/natural-five-title-portrait-390x844.png"
+  },
+  "contract": {
+    "status": "PASS",
+    "command": "py -3.12 tools/layout-studio/check_contract.py",
+    "field_ranges": 78,
+    "output_formats": 4,
+    "profile_and_title_position_round_trips": 8
+  },
+  "renderer": {
+    "status": "PASS",
+    "legacy_cases": 37,
+    "inherited_text_fit_errors": 1,
+    "invalid_cases": 20,
+    "legacy_reference_mp4_hashes_unchanged": 2,
+    "formats": {
+      "youtube-shorts": {
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "sha256": "a9ccb760d0cddf98ffff6f37cddccf2071736bd85dc6857198c2385035aa5d66",
+        "full_decode": "PASS"
+      },
+      "reels": {
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "sha256": "1fa3262dc7a76345e12b69b30b6d3797d74c8df4e6ba042c2a8e15705305084e",
+        "full_decode": "PASS"
+      },
+      "youtube-vertical": {
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "sha256": "9714326f3157df40f058413ffa76230f09e88996865730805481b6f390f557e6",
+        "full_decode": "PASS"
+      },
+      "youtube-landscape": {
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "sha256": "4f918e286ed55da8b52bfb8fc70a46b0fb6d77ad99c9dc40f2d8299435a7ce06",
+        "full_decode": "PASS"
+      }
+    },
+    "browser_exports": [
+      {
+        "path": ".work/studio-formats/root/final-grid-wide.mp4",
+        "sha256": "86bbf01f030081b1d7eb4c0660c17cd9e2054f7dc0dd1bd5703aca3d762605f3",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "headline_count": 5,
+        "seconds": 4,
+        "video": "H.264 at 30 fps",
+        "audio": "AAC",
+        "full_decode": "PASS"
+      },
+      {
+        "path": ".work/studio-formats/root/browser-proof-no-title.mp4",
+        "sha256": "ae8d77175520309236c250840c8b8fe6e3cd26bebe7aeaac564354e547eeecf5",
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "headline_count": 0,
+        "seconds": 4,
+        "video": "H.264 at 30 fps",
+        "audio": "AAC",
+        "full_decode": "PASS"
+      }
+    ]
+  },
+  "preview_performance": {
+    "browser": "158.0.8127.108",
+    "viewport": [
+      1440,
+      900
+    ],
+    "method": "Time from control input to second animation frame, verifying title position or intrinsic canvas dimensions. Four warm-up edits excluded.",
+    "baseline": {
+      "count": 32,
+      "median_ms": 33.3,
+      "p95_ms": 35.2
+    },
+    "candidate": {
+      "count": 32,
+      "median_ms": 33.3,
+      "p95_ms": 35
+    },
+    "aspect_switch": {
+      "count": 16,
+      "median_ms": 33.3,
+      "p95_ms": 35.5
+    },
+    "status": "PASS"
+  },
+  "local_evidence": {
+    "independent_review": ".work/studio-formats/review/candidate/after-auto-grid/final-acceptance.json",
+    "renderer_details": ".work/studio-formats/renderer/renderer-test-results.json",
+    "final_render_frame": ".work/studio-formats/root/final-grid-wide.jpg"
+  },
+  "limitations": [
+    "Mobile uses a Chrome viewport simulation. Physical phones and additional browsers were not tested.",
+    "The twelve-title landscape layout uses smaller lettering. A narrow browser also shows a small landscape preview.",
+    "Chrome previews and FFmpeg output can differ in exact type fitting. MP4 checks used short source excerpts."
+  ]
+}

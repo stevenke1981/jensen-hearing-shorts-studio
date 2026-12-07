@@ -1,0 +1,42 @@
+{
+  "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+  "date": "2026-12-03",
+  "committee": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
+  "hearing": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+  "feed": "C-SPAN",
+  "feed_url": "https://www.youtube.com/watch?v=KHXsEA4Pg18",
+  "local_file": "D:\\jensenhuang\\Nvidia CEO Jensen Huang Testifies before U.S. Senate.mp4",
+  "source_sha256": "1f7c192b104cb7f7c3345102478ad28399a2d8be89ee59c1fbaed14852d2abb3",
+  "source_bytes": 643934889,
+  "source_duration_seconds": 14388.686077,
+  "source_video": "640x360, H.264, 30 fps",
+  "transcription": {
+    "model": "OpenAI Whisper large-v3-turbo Q5_0",
+    "runtime": "whisper.cpp b5907 (x64 BLAS)",
+    "runtime_url": "https://github.com/ggml-org/whisper.cpp/releases/tag/b5907",
+    "runtime_archive_sha256": "98a4691eb23a3a2afe91b0773bea5b2b4bcd5e7432a49e588724e84268711f11",
+    "model_url": "https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-large-v3-turbo-q5_0.bin",
+    "model_sha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "language": "en",
+    "extract_start_seconds": 7108,
+    "extract_length_seconds": 432,
+    "extract_format": "PCM signed 16-bit, 16 kHz, mono",
+    "raw_srt": "britt-raw-whisper-en.srt",
+    "decode_runtime_seconds": 174.948
+  },
+  "dub": {
+    "engine": "OpenAI Realtime API",
+    "model": "gpt-realtime-2.1-mini",
+    "language": "zh-TW",
+    "voices": {
+      "britt": "marin",
+      "huang": "cedar",
+      "chair": "ash"
+    },
+    "voice_type": "OpenAI built-in voices",
+    "audio_output": "PCM16 mono, 24000 Hz",
+    "master_audio": "PCM16 mono, 16000 Hz",
+    "render_label": "AI 中文配音",
+    "model_reference": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini"
+  }
+}

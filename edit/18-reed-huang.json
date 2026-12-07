@@ -1,0 +1,292 @@
+{
+  "source_start": 2792.54,
+  "source_end": 2896.18,
+  "vertical_style": "bold-news",
+  "source_crop": {
+    "zoom": 1.22,
+    "center_x": 0.52,
+    "center_y": 0.0
+  },
+  "eyebrow": "美國參議院聽證　2026.12.03",
+  "title_lines": [
+    "里德追問出口新規",
+    "黃仁勳談 H20 庫存損失"
+  ],
+  "highlights": {
+    "H20": "yellow"
+  },
+  "credit": "影片來源　C-SPAN",
+  "focus_cards": [
+    {
+      "start": 21.0,
+      "end": 25.14,
+      "text": "新出口管制\n會影響輝達獲利嗎？",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 50.16,
+      "end": 56.96,
+      "text": "黃仁勳說明\nH20 管制來得突然",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    },
+    {
+      "start": 83.78,
+      "end": 91.36,
+      "text": "管制突變\n在製品得報廢"
+    },
+    {
+      "start": 99.68,
+      "end": 103.64,
+      "text": "多數晶片\n能供應不同客戶"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.22,
+      "end": 3.37,
+      "speaker": "reed",
+      "en": "Reed: Now, during your May 2025\nearnings call,",
+      "zh": "里德: 您在 2025 年 5 月的\n財報電話會議上，"
+    },
+    {
+      "start": 3.37,
+      "end": 8.41,
+      "speaker": "reed",
+      "en": "Reed: you criticized export rules\nrestricting NVIDIA sales to China",
+      "zh": "里德: 曾批評出口管制\n限制輝達向中國銷售，"
+    },
+    {
+      "start": 8.41,
+      "end": 11.5,
+      "speaker": "reed",
+      "en": "Reed: for costing NVIDIA\na multibillion-dollar write-off on",
+      "zh": "里德: 因為這讓輝達認列了\n數十億美元的存貨減記，"
+    },
+    {
+      "start": 11.5,
+      "end": 14.47,
+      "speaker": "reed",
+      "en": "Reed: inventory that cannot\nbe sold or repurposed.",
+      "zh": "里德: 那些存貨無法出售，\n也不能改作他用。"
+    },
+    {
+      "start": 15.16,
+      "end": 18.54,
+      "speaker": "reed",
+      "en": "Reed: Last month, the Treasury Department\nand the National Security Council",
+      "zh": "里德: 上個月，美國財政部\n與國家安全會議"
+    },
+    {
+      "start": 18.54,
+      "end": 20.42,
+      "speaker": "reed",
+      "en": "Reed: crafted new interim rules.",
+      "zh": "里德: 擬訂了新的臨時規定。"
+    },
+    {
+      "start": 20.73,
+      "end": 24.98,
+      "speaker": "reed",
+      "en": "Reed: Will these new rules substantially\nimpact NVIDIA’s profitability?",
+      "zh": "里德: 這些新規是否會\n大幅影響輝達的獲利？"
+    },
+    {
+      "start": 28.37,
+      "end": 30.34,
+      "speaker": "huang",
+      "en": "Huang: I barely heard that, sir.",
+      "zh": "黃仁勳: 參議員，\n我剛才沒聽清楚。"
+    },
+    {
+      "start": 30.36,
+      "end": 31.64,
+      "speaker": "huang",
+      "en": "Huang: May I ask you to…?",
+      "zh": "黃仁勳: 可以請您再說一次嗎？"
+    },
+    {
+      "start": 31.69,
+      "end": 32.7,
+      "speaker": "reed",
+      "en": "Reed: Okay, fine.",
+      "zh": "里德: 好，沒問題。"
+    },
+    {
+      "start": 33.22,
+      "end": 36.7,
+      "speaker": "reed",
+      "en": "Reed: There are new rules\nwith respect to export controls.",
+      "zh": "里德: 出口管制有了新規定。"
+    },
+    {
+      "start": 36.84,
+      "end": 41.2,
+      "speaker": "reed",
+      "en": "Reed: You criticized highly the rules\nin the Biden administration.",
+      "zh": "里德: 您曾強烈批評\n拜登政府的管制規定。"
+    },
+    {
+      "start": 41.38,
+      "end": 44.34,
+      "speaker": "reed",
+      "en": "Reed: Will the rules in the\nTrump administration have the same effect,",
+      "zh": "里德: 川普政府的規定\n也會造成同樣後果，"
+    },
+    {
+      "start": 44.46,
+      "end": 48.53,
+      "speaker": "reed",
+      "en": "Reed: multibillion-dollar write-off\nand inventory that can’t be sold?",
+      "zh": "里德: 例如數十億美元的減記，\n以及無法出售的存貨？"
+    },
+    {
+      "start": 49.88,
+      "end": 51.74,
+      "speaker": "huang",
+      "en": "Huang: The inventory write-off\nthat we had",
+      "zh": "黃仁勳: 我們當時減記存貨，"
+    },
+    {
+      "start": 51.74,
+      "end": 56.58,
+      "speaker": "huang",
+      "en": "Huang: was because the export control\nbanned H20 abruptly.",
+      "zh": "黃仁勳: 是因為出口管制\n突然禁止出口 H20。"
+    },
+    {
+      "start": 56.58,
+      "end": 58.55,
+      "speaker": "huang",
+      "en": "Huang: When it bans… and our supply chain",
+      "zh": "黃仁勳: 一旦禁令生效……\n我們的供應鏈"
+    },
+    {
+      "start": 58.55,
+      "end": 61.75,
+      "speaker": "huang",
+      "en": "Huang: is nine months old, sir—\nnine months long.",
+      "zh": "黃仁勳: 有九個月了，參議員，\n是說週期長達九個月。"
+    },
+    {
+      "start": 61.76,
+      "end": 62.66,
+      "speaker": "reed",
+      "en": "Reed: Excuse me.",
+      "zh": "里德: 不好意思。"
+    },
+    {
+      "start": 62.93,
+      "end": 66.9,
+      "speaker": "reed",
+      "en": "Reed: This is a somewhat abrupt new rule.",
+      "zh": "里德: 這項新規來得有點突然。"
+    },
+    {
+      "start": 67.18,
+      "end": 71.46,
+      "speaker": "reed",
+      "en": "Reed: It seemed to descend immediately\nafter all this controversy emerged.",
+      "zh": "里德: 這些爭議才浮上檯面，\n新規似乎隨即公布。"
+    },
+    {
+      "start": 71.67,
+      "end": 73.12,
+      "speaker": "huang",
+      "en": "Huang: I was about to explain, sir.",
+      "zh": "黃仁勳: 參議員，我正要解釋。"
+    },
+    {
+      "start": 73.3,
+      "end": 77.13,
+      "speaker": "huang",
+      "en": "Huang: H20 was built only for China.",
+      "zh": "黃仁勳: H20 是專為\n中國市場打造的。"
+    },
+    {
+      "start": 77.33,
+      "end": 81.02,
+      "speaker": "huang",
+      "en": "Huang: And so when the supply chain\nis nine months old",
+      "zh": "黃仁勳: 在供應鏈週期\n長達九個月的情況下，"
+    },
+    {
+      "start": 81.02,
+      "end": 83.99,
+      "speaker": "huang",
+      "en": "Huang: and we learn of a new rule\nthat happens abruptly,",
+      "zh": "黃仁勳: 如果突然得知有新規，"
+    },
+    {
+      "start": 84.26,
+      "end": 87.43,
+      "speaker": "huang",
+      "en": "Huang: then all of the work,\nwhat’s called WIP,",
+      "zh": "黃仁勳: 所有仍在生產的產品，\n我們稱作 WIP，"
+    },
+    {
+      "start": 87.43,
+      "end": 91.39,
+      "speaker": "huang",
+      "en": "Huang: the work in process,\nhas to be scrapped.",
+      "zh": "黃仁勳: 也就是在製品，\n全都得報廢。"
+    },
+    {
+      "start": 91.77,
+      "end": 93.38,
+      "speaker": "reed",
+      "en": "Reed: And that’s not going to happen now?",
+      "zh": "里德: 這次就不會再發生嗎？"
+    },
+    {
+      "start": 93.56,
+      "end": 94.89,
+      "speaker": "huang",
+      "en": "Huang: This time it’s different",
+      "zh": "黃仁勳: 這次不一樣，"
+    },
+    {
+      "start": 94.89,
+      "end": 99.37,
+      "speaker": "huang",
+      "en": "Huang: because we’re not selling chips\nthat are only for China.",
+      "zh": "黃仁勳: 因為我們現在沒有販售\n只供中國的晶片。"
+    },
+    {
+      "start": 99.76,
+      "end": 103.64,
+      "speaker": "huang",
+      "en": "Huang: Most of the chips that we have today\nare fungible across different customers.",
+      "zh": "黃仁勳: 我們目前大多數的晶片，\n都能調配給不同客戶。"
+    }
+  ],
+  "speaker_colors": {
+    "reed": "#FFE08A",
+    "huang": "#89F1DC"
+  },
+  "source_punch_ins": [
+    {
+      "start": 49.16,
+      "end": 61.76,
+      "zoom": 2.04,
+      "center_x": 0.752,
+      "center_y": 0.286,
+      "push_in_seconds": 0.55
+    },
+    {
+      "start": 71.46,
+      "end": 91.39,
+      "zoom": 2.04,
+      "center_x": 0.752,
+      "center_y": 0.286,
+      "push_in_seconds": 0.55
+    },
+    {
+      "start": 93.38,
+      "end": 103.64,
+      "zoom": 2.04,
+      "center_x": 0.752,
+      "center_y": 0.286,
+      "push_in_seconds": 0.55
+    }
+  ]
+}

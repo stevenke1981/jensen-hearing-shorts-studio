@@ -1,0 +1,280 @@
+{
+  "status": "PASS",
+  "source": {
+    "feed": "C-SPAN",
+    "watch": "https://www.youtube.com/watch?v=KHXsEA4Pg18",
+    "hearing": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+    "sha256": "1f7c192b104cb7f7c3345102478ad28399a2d8be89ee59c1fbaed14852d2abb3"
+  },
+  "transcription": "OpenAI Whisper large-v3-turbo Q5_0 via local whisper.cpp. Source offsets measured against the local C-SPAN recording.",
+  "encoding": "H.264 1080x1920 at 30 fps, C-SPAN original audio encoded as AAC stereo 48 kHz",
+  "speaker_labels": "ASCII colon and one space. All 82 Chinese and English subtitle blocks include the name and opening words on the first line.",
+  "icons": {
+    "model": "gpt-image-2.6-flare",
+    "generation": "assets/cspan-focus-icons/generation.json",
+    "alpha_and_asset_hashes": "PASS",
+    "placement": "Left of the animated title text during each card's interval"
+  },
+  "review_dimensions": {
+    "framing": 20,
+    "legibility": 15,
+    "color_and_contrast": 20,
+    "spacing": 15,
+    "motion": 15,
+    "source_fidelity": 15
+  },
+  "independent_renderer_check": {
+    "prior_manifests_produce_same_ass_and_graph": "PASS",
+    "two_timed_pngs_at_paths_with_spaces_and_unicode": "PASS",
+    "both_source_and_optional_dub_audio_mapping": "PASS",
+    "vertical_ass_play_resolution": [
+      1080,
+      1920
+    ]
+  },
+  "fourteen_caption_wrap_refinement": {
+    "time_seconds": 59.15,
+    "encoded_audio_payload_hash_matches_previous_render": "SHA256=8476ebf91c41451d7318e122f6641b2a50d13259a67eb40f20228a0d2268addc"
+  },
+  "facebook_app_playback": "NOT_RUN",
+  "outputs": [
+    {
+      "file": "delivery/13-warner-huang-original.mp4",
+      "source_start": 3346.34,
+      "source_end": 3431.09,
+      "video_duration_seconds": 84.733333,
+      "audio_duration_seconds": 84.75,
+      "audio_channels": 2,
+      "subtitle_cues": 22,
+      "speaker_labels": {
+        "zh": {
+          "warner": "華納",
+          "huang": "黃仁勳"
+        },
+        "en": {
+          "warner": "Warner",
+          "huang": "Huang"
+        }
+      },
+      "focus_cards": [
+        {
+          "start": 51.02,
+          "end": 55.4,
+          "text": "是否違反出口管制？",
+          "icon": "../assets/cspan-focus-icons/question.png"
+        },
+        {
+          "start": 64.35,
+          "end": 68.43,
+          "text": "黃仁勳: 想補充內容",
+          "icon": "../assets/cspan-focus-icons/document-review.png"
+        }
+      ],
+      "srt_matches_burned_cues": "PASS",
+      "full_decode": "PASS",
+      "faststart": "PASS",
+      "source_audio_correlation_zero_shift": 0.9999448,
+      "compared_pcm_samples_at_16khz": 1356000,
+      "render_wall_seconds": 40.05,
+      "mobile_review_times_seconds": [
+        1.495,
+        53.21,
+        66.39,
+        83.945
+      ],
+      "preview": "qa/13-warner-huang-preview.jpg",
+      "sha256": "8e5dc214f517a646cd93dbc7c7028d9fb1a0ff93cc57e159a49f5c7f73c0ec42",
+      "independent_visual_review": {
+        "viewport": [
+          360,
+          640
+        ],
+        "ratings": [
+          5,
+          4,
+          5,
+          5,
+          4,
+          5
+        ],
+        "weighted_score": 94,
+        "critical_defects": 0,
+        "status": "PASS",
+        "frames_seconds": [
+          1.5,
+          51.12,
+          52.0,
+          53.21,
+          55.44,
+          56.84,
+          64.62,
+          66.4,
+          68.46,
+          83.94
+        ],
+        "note": "The export-control question, Huang's denial at 56.84s, and his reason for omitting the sentence are all visible in context. The animated icons are legible against the title band.",
+        "source_scope": "Warner asks who is accountable as CEO and why a sentence about complying with export controls was omitted. The exchange ends at Warner's explicit transition to a different question."
+      }
+    },
+    {
+      "file": "delivery/14-cortez-masto-huang-original.mp4",
+      "source_start": 5093.6,
+      "source_end": 5181.07,
+      "video_duration_seconds": 87.466667,
+      "audio_duration_seconds": 87.47,
+      "audio_channels": 2,
+      "subtitle_cues": 31,
+      "speaker_labels": {
+        "zh": {
+          "masto": "寇茲瑪斯托",
+          "huang": "黃仁勳"
+        },
+        "en": {
+          "masto": "Cortez Masto",
+          "huang": "Huang"
+        }
+      },
+      "focus_cards": [
+        {
+          "start": 58.82,
+          "end": 63,
+          "text": "曾向聯邦政府申報？",
+          "icon": "../assets/cspan-focus-icons/document-review.png"
+        },
+        {
+          "start": 63.25,
+          "end": 67.94,
+          "text": "黃仁勳稱未申報",
+          "icon": "../assets/cspan-focus-icons/question.png"
+        }
+      ],
+      "srt_matches_burned_cues": "PASS",
+      "full_decode": "PASS",
+      "faststart": "PASS",
+      "source_audio_correlation_zero_shift": 0.9999503,
+      "compared_pcm_samples_at_16khz": 1399520,
+      "render_wall_seconds": 40.73,
+      "mobile_review_times_seconds": [
+        0.63,
+        60.91,
+        65.595,
+        86.17
+      ],
+      "preview": "qa/14-cortez-masto-huang-preview.jpg",
+      "sha256": "68c93c8b62cee24223f031d729af161386c66e970ee6db945d14f81768ea20a9",
+      "independent_visual_review": {
+        "viewport": [
+          360,
+          640
+        ],
+        "ratings": [
+          5,
+          4,
+          5,
+          5,
+          4,
+          5
+        ],
+        "weighted_score": 94,
+        "critical_defects": 0,
+        "status": "PASS",
+        "frames_seconds": [
+          0.63,
+          58.8,
+          59.05,
+          59.15,
+          60.91,
+          62.94,
+          63.48,
+          65.59,
+          67.88,
+          68.02,
+          86.17
+        ],
+        "note": "The question and Huang's statement about reporting use separate cards. The cutoff retains his description of what his attorneys advised. The revised Chinese wrap keeps ‘聯邦政府通報’ together.",
+        "source_scope": "Cortez Masto asks about a security clearance, reporting foreign contacts and whether Huang reported his relationship. Huang states that he did not, describes his understanding and confirms the advice he received from his attorneys."
+      }
+    },
+    {
+      "file": "delivery/15-rounds-huang-original.mp4",
+      "source_start": 3180.05,
+      "source_end": 3285.86,
+      "video_duration_seconds": 105.8,
+      "audio_duration_seconds": 105.81,
+      "audio_channels": 2,
+      "subtitle_cues": 29,
+      "speaker_labels": {
+        "zh": {
+          "rounds": "朗茲",
+          "huang": "黃仁勳"
+        },
+        "en": {
+          "rounds": "Rounds",
+          "huang": "Huang"
+        }
+      },
+      "focus_cards": [
+        {
+          "start": 14.4,
+          "end": 19.15,
+          "text": "黃仁勳稱對方不讓查箱",
+          "icon": "../assets/cspan-focus-icons/chip-check.png"
+        },
+        {
+          "start": 42.08,
+          "end": 48.25,
+          "text": "BIS 客戶審查指引",
+          "icon": "../assets/cspan-focus-icons/document-review.png"
+        }
+      ],
+      "srt_matches_burned_cues": "PASS",
+      "full_decode": "PASS",
+      "faststart": "PASS",
+      "source_audio_correlation_zero_shift": 0.9999338,
+      "compared_pcm_samples_at_16khz": 1692960,
+      "render_wall_seconds": 52.58,
+      "mobile_review_times_seconds": [
+        2.44,
+        16.775,
+        45.165,
+        104.085
+      ],
+      "preview": "qa/15-rounds-huang-preview.jpg",
+      "sha256": "5bd880cd760a79fe575cbf7158e04a4e085282c73c52dc7212abe89675f54acc",
+      "independent_visual_review": {
+        "viewport": [
+          360,
+          640
+        ],
+        "ratings": [
+          5,
+          4,
+          5,
+          5,
+          4,
+          5
+        ],
+        "weighted_score": 94,
+        "critical_defects": 0,
+        "status": "PASS",
+        "frames_seconds": [
+          2.44,
+          14.34,
+          14.55,
+          16.77,
+          19.19,
+          42.23,
+          45.16,
+          48.3,
+          78.73,
+          80.37,
+          88.13,
+          103.5,
+          104.08
+        ],
+        "note": "The cut contains Huang's ‘That's possible’ and his account of being unable to inspect boxes. The original C-SPAN lower third briefly crossfades at 42.23s. The added graphics and subtitles stay readable.",
+        "source_scope": "Rounds asks why NVIDIA stopped selling to Megaspeed and follows up on BIS customer review guidance. Huang describes inspection attempts and answers the follow-up."
+      }
+    }
+  ]
+}

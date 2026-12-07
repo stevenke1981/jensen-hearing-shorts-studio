@@ -1,0 +1,658 @@
+{
+  "status": "PASS",
+  "source": {
+    "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+    "date": "2026-12-03",
+    "feed": "C-SPAN",
+    "feed_url": "https://www.youtube.com/watch?v=KHXsEA4Pg18",
+    "hearing": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+    "source_sha256": "1f7c192b104cb7f7c3345102478ad28399a2d8be89ee59c1fbaed14852d2abb3"
+  },
+  "scope": "A continuous exchange with Bernie Moreno on data-center tax incentives, taxpayer funding and NVIDIA's role in financing, from his transition to Huang's closing answer.",
+  "source_range_seconds": [
+    10252.9,
+    10353.97
+  ],
+  "transcription": {
+    "status": "PASS",
+    "source": {
+      "title": "Nvidia CEO Jensen Huang Testifies before U.S. Senate",
+      "feed": "C-SPAN",
+      "source_start_s": 10252.9,
+      "source_end_s": 10353.97,
+      "duration_s": 101.07
+    },
+    "recognition": {
+      "model": "OpenAI Whisper large-v3-turbo q5_0",
+      "runtime": "local whisper.cpp x64 BLAS CPU",
+      "threads": 8,
+      "elapsed_inference_s": 48.577,
+      "external_speech_calls": 0,
+      "raw": {
+        "wav": "moreno-10252.90-10353.97.wav",
+        "json": "moreno-10252.90-10353.97.json",
+        "srt": "moreno-10252.90-10353.97.srt",
+        "log": "moreno-10252.90-10353.97.log"
+      },
+      "search_window_offsets_s": [
+        10236,
+        10288,
+        10339
+      ],
+      "accepted_audio_samples": 1617120,
+      "audio_sample_rate_hz": 16000,
+      "segments": 42
+    },
+    "boundaries": {
+      "first_cue_s": 0.2,
+      "prior_subject_last_strong_signal_source_s": 10252.6,
+      "topic_start_strong_signal_source_s": 10253.12,
+      "chair_handoff_signal_onset_source_s": 10354.03,
+      "evidence": [
+        "moreno-head-energy.tsv",
+        "moreno-tail-energy.tsv",
+        "moreno-opening-10252.90.srt",
+        "moreno-ending-10353.78.srt",
+        "moreno-thanks-enhanced-window.srt"
+      ],
+      "method": "The exact-cut local transcript begins with Moreno’s topic transition, contains the full policy exchange and ends with Huang’s confirmed cooperation sentence. The end buffer includes the quieter trailing audio before the chair’s handoff."
+    },
+    "cues": {
+      "path": "cues.json",
+      "sha256": "cf58c3bb40f474424409435e5d822e12e83ab3e9f302046686e085ff795ed1e3",
+      "speaker_counts": {
+        "moreno": 30,
+        "huang": 15
+      },
+      "count": 45,
+      "first_qualified_huang_answer_s": [
+        44.85,
+        53.62
+      ],
+      "final_huang_answer_s": [
+        91.64,
+        100.83
+      ],
+      "fit_font_size_min": {
+        "zh": 61,
+        "en": 39
+      },
+      "fit_font_size_max": {
+        "zh": 65,
+        "en": 40
+      },
+      "proof_ass": "cues-layout-check.ass"
+    },
+    "overlap_source_10319_10324": {
+      "evidence": [
+        "moreno-handoff-10318.srt",
+        "moreno-handoff-10322.srt",
+        "source-moreno-handoff-contact.jpg"
+      ],
+      "ordering": [
+        "Moreno asks about tax incentives",
+        "Huang says he is not in a place to tell someone",
+        "Moreno says Yes you are",
+        "Huang says Two layers down",
+        "Moreno interjects insistently",
+        "Huang asks Really"
+      ],
+      "uncertainty": "The clipped how they … fragment between the interjection and Really differs among raw decodes. The original audio remains continuous and the subtitle uses the verified words."
+    },
+    "wording": {
+      "ride": "Two independent local windows and the full exact decode support You ride on your own. One public transcript says write. Chinese conveys the preceding financial context as 自己籌措資金.",
+      "back_guarantee": "The whole decode and a dedicated window agree on back guarantee. Chinese uses the general financial term 擔保.",
+      "tax_money": "The whole decode inserts I can’t before the phrase. The dedicated short window, middle broad window and published transcripts agree on And just say no tax money; the subtitle follows that, attributed to Moreno.",
+      "tail_thanks": "The isolated tail and amplified variant confirm sir and do not consistently decode the low-level possible closing thank you. The edit includes that original audio and subtitles the confirmed sentence.",
+      "answer_scope": "Huang’s yes follows The way you described it and is immediately qualified by his uncertainty on nuances. He describes the downstream tiers and offers to consider the proposal and cooperate in the final response.",
+      "timing_evidence": "Model word times, overlapping windows and source waveform levels were used; no claim of manual audition."
+    },
+    "sources": [
+      "https://longscribe.com/transcripts/jensen-huang-senate-banking-hearing-export-controls-december-3-2026",
+      "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+      "https://www.cna.com.tw/news/aopl/202604010021.aspx"
+    ]
+  },
+  "transcription_work_directory": ".work/senate-20/audio",
+  "transcription_model_sha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+  "speaker_color_rgb": {
+    "moreno": "#FFE08A",
+    "huang": "#89F1DC"
+  },
+  "source_framing": {
+    "base": {
+      "zoom": 1.3,
+      "center_x": 0.552,
+      "center_y": 0.0
+    },
+    "punch_ins": [
+      {
+        "start": 48.65,
+        "end": 79.36,
+        "zoom": 1.52,
+        "center_x": 0.605,
+        "center_y": 0.355,
+        "push_in_seconds": 0.55
+      },
+      {
+        "start": 94.3,
+        "end": 101.07,
+        "zoom": 1.52,
+        "center_x": 0.605,
+        "center_y": 0.355,
+        "push_in_seconds": 0.55
+      }
+    ],
+    "note": "The first push-in ends on the broadcast cut back to Moreno. The last holds on Huang through his closing reply."
+  },
+  "focus_cards": [
+    {
+      "start": 30.9,
+      "end": 39.3,
+      "text": "拿納稅人的錢\n就列入停售名單？",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 46.2,
+      "end": 53.6,
+      "text": "照描述會答應\n細節還不清楚"
+    },
+    {
+      "start": 61.84,
+      "end": 66.88,
+      "text": "輝達賣給電腦廠\n電腦廠供應資料中心",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    },
+    {
+      "start": 92.72,
+      "end": 101.07,
+      "text": "黃仁勳表示\n願意考慮並合作"
+    }
+  ],
+  "technical_checks": {
+    "status": "PASS",
+    "source_file_sha256_matches_metadata": "PASS",
+    "source_pcm_zero_shift_correlation": 0.9999471,
+    "pcm_samples_compared_16khz_mono": 1617120,
+    "audio_is_original_continuous_source": "PASS",
+    "full_decode": "PASS",
+    "faststart": "PASS",
+    "picture": "1080×1920 H.264 yuv420p 30fps",
+    "audio": "48 kHz stereo AAC",
+    "output_frames": 3032,
+    "source_duration_seconds": 101.07,
+    "video_duration_seconds": 101.066667,
+    "audio_duration_seconds": 101.07,
+    "audio_video_length_difference_seconds": -0.003333,
+    "bilingual_cues": 45,
+    "srt_matches_ass_text_grid_and_speaker_style": "PASS",
+    "speaker_color_pixel_evidence": {
+      "Original question": {
+        "seconds": 34.5,
+        "speaker": "moreno",
+        "zh": {
+          "moreno": 1816,
+          "huang": 0
+        },
+        "en": {
+          "moreno": 737,
+          "huang": 0
+        }
+      },
+      "Huang qualifies his answer": {
+        "seconds": 51.66,
+        "speaker": "huang",
+        "zh": {
+          "moreno": 0,
+          "huang": 1903
+        },
+        "en": {
+          "moreno": 0,
+          "huang": 820
+        }
+      },
+      "Huang describes the supply chain": {
+        "seconds": 64.4,
+        "speaker": "huang",
+        "zh": {
+          "moreno": 0,
+          "huang": 2256
+        },
+        "en": {
+          "moreno": 0,
+          "huang": 1125
+        }
+      },
+      "Moreno follows up on financing": {
+        "seconds": 84.6,
+        "speaker": "moreno",
+        "zh": {
+          "moreno": 1331,
+          "huang": 0
+        },
+        "en": {
+          "moreno": 550,
+          "huang": 0
+        }
+      },
+      "Huang expresses willingness to work together": {
+        "seconds": 97.8,
+        "speaker": "huang",
+        "zh": {
+          "moreno": 0,
+          "huang": 1266
+        },
+        "en": {
+          "moreno": 0,
+          "huang": 515
+        }
+      }
+    },
+    "animated_focus_cards": 4,
+    "all_cards_have_ass_animation": "PASS",
+    "pure_text_credit": "PASS",
+    "no_orange_header_panel": "PASS",
+    "strong_orange_fraction_maximum_in_header": 0.0,
+    "preview_frame_times_seconds": [
+      34.5,
+      48.92,
+      51.66,
+      64.4,
+      84.6,
+      97.8
+    ],
+    "mp4_sha256": "d1474adabb7a8f7c43a4fbcf91303b5d6c553b096539c04189c7c01d4af4bdd0",
+    "mp4_bytes": 16317263
+  },
+  "motion_checks": {
+    "status": "PASS",
+    "checked_mp4_sha256": "d1474adabb7a8f7c43a4fbcf91303b5d6c553b096539c04189c7c01d4af4bdd0",
+    "samples": [
+      {
+        "push": 1,
+        "stage": "before",
+        "at_seconds": 48.567,
+        "correlation": {
+          "expected": 0.985,
+          "base": 0.985,
+          "close": 0.2325
+        }
+      },
+      {
+        "push": 1,
+        "stage": "during",
+        "at_seconds": 48.933,
+        "correlation": {
+          "expected": 0.9847,
+          "base": 0.4348,
+          "close": 0.4174
+        }
+      },
+      {
+        "push": 1,
+        "stage": "settled",
+        "at_seconds": 49.533,
+        "correlation": {
+          "expected": 0.9915,
+          "base": 0.2511,
+          "close": 0.9915
+        }
+      },
+      {
+        "push": 1,
+        "stage": "returned",
+        "at_seconds": 79.4,
+        "correlation": {
+          "expected": 0.9885,
+          "base": 0.9885,
+          "close": 0.216
+        }
+      },
+      {
+        "push": 2,
+        "stage": "before",
+        "at_seconds": 94.233,
+        "correlation": {
+          "expected": 0.9859,
+          "base": 0.9859,
+          "close": 0.2406
+        }
+      },
+      {
+        "push": 2,
+        "stage": "during",
+        "at_seconds": 94.567,
+        "correlation": {
+          "expected": 0.9733,
+          "base": 0.5032,
+          "close": 0.4225
+        }
+      },
+      {
+        "push": 2,
+        "stage": "settled",
+        "at_seconds": 95.2,
+        "correlation": {
+          "expected": 0.9921,
+          "base": 0.2682,
+          "close": 0.9921
+        }
+      },
+      {
+        "push": 2,
+        "stage": "final_frame",
+        "at_seconds": 101.033,
+        "correlation": {
+          "expected": 0.9919,
+          "base": 0.2953,
+          "close": 0.9919
+        }
+      }
+    ]
+  },
+  "independent_review": {
+    "status": "PASS",
+    "checked_mp4_sha256": "d1474adabb7a8f7c43a4fbcf91303b5d6c553b096539c04189c7c01d4af4bdd0",
+    "cut_seconds": 101.07,
+    "mp4_duration_seconds": 101.07,
+    "source_range_seconds": [
+      10252.9,
+      10353.97
+    ],
+    "sample_frame_count": 46,
+    "sample_groups": {
+      "opening-tail": {
+        "evidence": ".work/senate-20/review/mobile-20-d1474ada/opening-tail.jpg",
+        "frame_indices": [
+          0,
+          23,
+          34,
+          1376,
+          2990,
+          3031
+        ],
+        "times_seconds": [
+          0.0,
+          0.767,
+          1.133,
+          45.867,
+          99.667,
+          101.033
+        ]
+      },
+      "long-captions": {
+        "evidence": ".work/senate-20/review/mobile-20-d1474ada/long-captions.jpg",
+        "frame_indices": [
+          1210,
+          1906,
+          2183,
+          534,
+          1025
+        ],
+        "times_seconds": [
+          40.333,
+          63.533,
+          72.767,
+          17.8,
+          34.167
+        ]
+      },
+      "card-1": {
+        "evidence": ".work/senate-20/review/mobile-20-d1474ada/card-1.jpg",
+        "frame_indices": [
+          925,
+          929,
+          1053,
+          1178,
+          1179
+        ],
+        "times_seconds": [
+          30.833,
+          30.967,
+          35.1,
+          39.267,
+          39.3
+        ]
+      },
+      "card-2": {
+        "evidence": ".work/senate-20/review/mobile-20-d1474ada/card-2.jpg",
+        "frame_indices": [
+          1384,
+          1388,
+          1497,
+          1607,
+          1608
+        ],
+        "times_seconds": [
+          46.133,
+          46.267,
+          49.9,
+          53.567,
+          53.6
+        ]
+      },
+      "card-3": {
+        "evidence": ".work/senate-20/review/mobile-20-d1474ada/card-3.jpg",
+        "frame_indices": [
+          1854,
+          1858,
+          1931,
+          2005,
+          2007
+        ],
+        "times_seconds": [
+          61.8,
+          61.933,
+          64.367,
+          66.833,
+          66.9
+        ]
+      },
+      "card-4": {
+        "evidence": ".work/senate-20/review/mobile-20-d1474ada/card-4.jpg",
+        "frame_indices": [
+          2780,
+          2784,
+          2907,
+          3031,
+          3031
+        ],
+        "times_seconds": [
+          92.667,
+          92.8,
+          96.9,
+          101.033,
+          101.033
+        ]
+      },
+      "push-1": {
+        "evidence": ".work/senate-20/review/mobile-20-d1474ada/push-1.jpg",
+        "frame_indices": [
+          1459,
+          1465,
+          1471,
+          1478,
+          2380,
+          2381
+        ],
+        "times_seconds": [
+          48.633,
+          48.833,
+          49.033,
+          49.267,
+          79.333,
+          79.367
+        ]
+      },
+      "push-2": {
+        "evidence": ".work/senate-20/review/mobile-20-d1474ada/push-2.jpg",
+        "frame_indices": [
+          2828,
+          2834,
+          2840,
+          2847,
+          3030,
+          3031
+        ],
+        "times_seconds": [
+          94.267,
+          94.467,
+          94.667,
+          94.9,
+          101.0,
+          101.033
+        ]
+      },
+      "source-anchors-1": {
+        "evidence": ".work/senate-20/review/mobile-20-d1474ada/source-anchors-1.jpg",
+        "frame_indices": [
+          1035,
+          1468,
+          1550,
+          1932,
+          2538,
+          2934
+        ],
+        "times_seconds": [
+          34.5,
+          48.933,
+          51.667,
+          64.4,
+          84.6,
+          97.8
+        ]
+      },
+      "source-anchors-2": {
+        "evidence": ".work/senate-20/review/mobile-20-d1474ada/source-anchors-2.jpg",
+        "frame_indices": [
+          3031
+        ],
+        "times_seconds": [
+          101.033
+        ]
+      }
+    },
+    "method": "從受驗實檔獨立解碼並實看 46 張 360 × 640 手機畫格。",
+    "source_punch_in_windows_seconds": [
+      [
+        48.65,
+        79.36
+      ],
+      [
+        94.3,
+        101.07
+      ]
+    ],
+    "card_windows_seconds": [
+      [
+        30.9,
+        39.3
+      ],
+      [
+        46.2,
+        53.6
+      ],
+      [
+        61.84,
+        66.88
+      ],
+      [
+        92.72,
+        101.07
+      ]
+    ],
+    "criteria": [
+      {
+        "dimension": "構圖、視覺層級與取景",
+        "weight": 20,
+        "rating": 5,
+        "observation": "原始轉播播莫雷諾與黃仁勳的輪流單人鏡位。兩段輕推都聚焦原本在畫面內的黃仁勳，且保留髮頂與下巴。",
+        "evidence": [
+          ".work/senate-20/review/mobile-20-d1474ada/opening-tail.jpg",
+          ".work/senate-20/review/mobile-20-d1474ada/push-1.jpg",
+          ".work/senate-20/review/mobile-20-d1474ada/push-2.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "字體、可讀性與資訊清楚度",
+        "weight": 15,
+        "rating": 4,
+        "observation": "最長畫格上的英文與繁中各自最多兩行。即使原帶短暫保留聽者鏡位，莫雷諾淡金及黃仁勳薄荷青的雙語署名仍明確。來源文字偏小但可辨。",
+        "evidence": [
+          ".work/senate-20/review/mobile-20-d1474ada/opening-tail.jpg",
+          ".work/senate-20/review/mobile-20-d1474ada/long-captions.jpg",
+          ".work/senate-20/review/mobile-20-d1474ada/source-anchors-1.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "配色、對比與影像",
+        "weight": 20,
+        "rating": 4,
+        "observation": "標題是深底白黃字，人物取景與兩位講者文字對比充分。源影像局部放大略柔，表情仍可辨。",
+        "evidence": [
+          ".work/senate-20/review/mobile-20-d1474ada/opening-tail.jpg",
+          ".work/senate-20/review/mobile-20-d1474ada/push-1.jpg",
+          ".work/senate-20/review/mobile-20-d1474ada/push-2.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "間距、一致性與細節",
+        "weight": 15,
+        "rating": 5,
+        "observation": "四張字卡、透明小圖示、雙語與 C-SPAN 純文字來源維持各自位置。長字幕未侵入字卡或片源位置。",
+        "evidence": [
+          ".work/senate-20/review/mobile-20-d1474ada/card-1.jpg",
+          ".work/senate-20/review/mobile-20-d1474ada/card-2.jpg",
+          ".work/senate-20/review/mobile-20-d1474ada/card-3.jpg",
+          ".work/senate-20/review/mobile-20-d1474ada/card-4.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "運鏡與畫面連續性",
+        "weight": 15,
+        "rating": 5,
+        "observation": "四卡均有淡入與淡出樣本。第一窗在 79.333 到 79.367 秒原播由黃仁勳轉到莫雷諾時同步回到基礎取景。第二窗保留黃仁勳到 101.033 秒，第四張卡隨片尾淡出。",
+        "evidence": [
+          ".work/senate-20/review/mobile-20-d1474ada/push-1.jpg",
+          ".work/senate-20/review/mobile-20-d1474ada/push-2.jpg",
+          ".work/senate-20/review/mobile-20-d1474ada/card-4.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "版型參考、風格與用途",
+        "weight": 15,
+        "rating": 5,
+        "observation": "畫面與字卡清楚分出莫雷諾的停售提問及黃仁勳答覆。關鍵字卡留住『照描述會答應』『細節還不清楚』與最後願意考慮的措辭。",
+        "evidence": [
+          ".work/senate-20/review/mobile-20-d1474ada/card-1.jpg",
+          ".work/senate-20/review/mobile-20-d1474ada/card-2.jpg",
+          ".work/senate-20/review/mobile-20-d1474ada/card-4.jpg",
+          ".work/senate-20/review/mobile-20-d1474ada/source-anchors-1.jpg"
+        ],
+        "status": "PASS"
+      }
+    ],
+    "weighted_score": 93.0,
+    "critical_defects": 0,
+    "minor_findings": [
+      "莫雷諾與黃仁勳的原播單人機位偶爾先留在聆聽者，45.867、72.767 秒可見，畫面雙語具名並維持分色。",
+      "C-SPAN 來源字較小，局部放大保留了原播壓縮造成的細節柔化。"
+    ],
+    "facebook_app_playback": "NOT_RUN",
+    "scope": "本機手機尺寸畫格與動態抽查，音軌與逐字時間另有技術驗收。"
+  },
+  "render_wall_seconds": 52.35,
+  "output": {
+    "file": "delivery/20-moreno-huang-original.mp4",
+    "srt": "subtitles/20-moreno-huang-bilingual.srt",
+    "edit": "edit/20-moreno-huang.json",
+    "preview": "qa/20-moreno-huang-preview.jpg",
+    "sha256": "d1474adabb7a8f7c43a4fbcf91303b5d6c553b096539c04189c7c01d4af4bdd0"
+  },
+  "facebook_app_playback": "NOT_RUN"
+}

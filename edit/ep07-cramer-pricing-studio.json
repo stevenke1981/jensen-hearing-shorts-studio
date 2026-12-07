@@ -1,0 +1,270 @@
+{
+  "source_start": 10807.9,
+  "source_end": 10877.1,
+  "vertical_style": "fullscreen-news",
+  "caption_style": "sliding",
+  "fullscreen_split": {
+    "mode": "single-camera",
+    "single_center_x": 0.55
+  },
+  "title_lines": [
+    "「賣晶片給海外會推高美國價格？」",
+    "黃仁勳直球反駁：實情恰好相反"
+  ],
+  "english_title": "Sen. Kevin Cramer Asks If Selling Chips Abroad Raises U.S. Prices — Jensen Huang Says 'Exactly the Opposite'",
+  "highlights": {},
+  "credit": "來源 美國參議院銀行委員會   |   當地時間 2026/12/03",
+  "progress_bar": true,
+  "audio_normalize": true,
+  "speaker_labels": {
+    "cramer": "克雷默｜參議員 · Cramer",
+    "huang": "黃仁勳｜輝達執行長 · Jensen Huang"
+  },
+  "speaker_colors": {
+    "cramer": "#FFFFFF",
+    "huang": "#FFFFFF"
+  },
+  "caption_outline": "#666E7A",
+  "speaker_nameplates": {
+    "cramer": {
+      "role": "美國參議員",
+      "name": "克雷默",
+      "side": "left",
+      "accent": "#FFE08A"
+    },
+    "huang": {
+      "role": "輝達執行長",
+      "name": "黃仁勳",
+      "side": "right",
+      "accent": "#76E5C5"
+    }
+  },
+  "nameplate_spans": [
+    {
+      "speaker": "cramer",
+      "start": 0.15,
+      "end": 17.75
+    },
+    {
+      "speaker": "huang",
+      "start": 18.05,
+      "end": 65.41
+    },
+    {
+      "speaker": "cramer",
+      "start": 65.71,
+      "end": 69.05
+    }
+  ],
+  "focus_cards": [
+    {
+      "start": 0.4,
+      "end": 14.0,
+      "text": "海外賣晶片製造短缺？\n克雷默質疑哄抬美價",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 30.0,
+      "end": 64.0,
+      "text": "銷量越大成本越低\n優先供貨美國企業",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 3.3,
+      "speaker": "cramer",
+      "en": "And that is, if you sell enough\nstuff to non-U.S. customers,",
+      "zh": "如果賣給非美國客戶的\n產品夠多，"
+    },
+    {
+      "start": 3.3,
+      "end": 6.8,
+      "speaker": "cramer",
+      "en": "you create your own scarcity\nin the United States of America.",
+      "zh": "就能在美國製造短缺。"
+    },
+    {
+      "start": 6.8,
+      "end": 11.04,
+      "speaker": "cramer",
+      "en": "And that allows you to charge a\nhigher price in the United States of America.",
+      "zh": "這樣就能在美國\n賣得更貴。"
+    },
+    {
+      "start": 11.1,
+      "end": 16.6,
+      "speaker": "cramer",
+      "en": "Is that a plausible reason to\ncreate scarcity and sell somewhere else?",
+      "zh": "為了製造短缺而把貨賣到\n別處，有沒有這個可能？"
+    },
+    {
+      "start": 16.75,
+      "end": 19.13,
+      "speaker": "huang",
+      "en": "It's not plausible, sir.\nIt's actually the backwards.",
+      "zh": "這說法不合理，參議員。\n實情恰好相反。"
+    },
+    {
+      "start": 19.13,
+      "end": 20.39,
+      "speaker": "huang",
+      "en": "The most important thing,",
+      "zh": "最重要的是，"
+    },
+    {
+      "start": 20.39,
+      "end": 22.87,
+      "speaker": "huang",
+      "en": "we sell to the United States,\nAmerican companies first.",
+      "zh": "我們優先供貨給美國企業。"
+    },
+    {
+      "start": 23.01,
+      "end": 27.13,
+      "speaker": "huang",
+      "en": "Eventually, the supply exceeds\nthe demand in the United States.",
+      "zh": "到後來，美國的供給\n會超過需求。"
+    },
+    {
+      "start": 27.13,
+      "end": 30.65,
+      "speaker": "huang",
+      "en": "If we could sell supply\noutside of the United States,",
+      "zh": "如果我們也能\n把貨賣到美國以外，"
+    },
+    {
+      "start": 30.65,
+      "end": 35.87,
+      "speaker": "huang",
+      "en": "all of the cost of the technology we\nsell inside of the United States is reduced",
+      "zh": "在美國販售的技術產品，\n成本就會降低，"
+    },
+    {
+      "start": 35.87,
+      "end": 39.91,
+      "speaker": "huang",
+      "en": "because the higher the volume,\nthe lower the amortized cost.",
+      "zh": "因為銷量越大，\n分攤後的成本越低。"
+    },
+    {
+      "start": 39.99,
+      "end": 42.81,
+      "speaker": "huang",
+      "en": "It's precisely the opposite\nof what you described.",
+      "zh": "這和您描述的情況恰好相反。"
+    },
+    {
+      "start": 42.95,
+      "end": 44.49,
+      "speaker": "huang",
+      "en": "If we have the ability,",
+      "zh": "如果我們有能力，"
+    },
+    {
+      "start": 44.49,
+      "end": 47.3,
+      "speaker": "huang",
+      "en": "American technology industry\nhave the ability",
+      "zh": "如果美國科技產業有能力"
+    },
+    {
+      "start": 47.3,
+      "end": 50.43,
+      "speaker": "huang",
+      "en": "to penetrate and participate\nand win around the world,",
+      "zh": "打進全球市場、\n參與競爭並取得勝利，"
+    },
+    {
+      "start": 50.43,
+      "end": 53.05,
+      "speaker": "huang",
+      "en": "we reduce the cost\nfor American companies.",
+      "zh": "就能降低美國企業的成本。"
+    },
+    {
+      "start": 53.13,
+      "end": 55.95,
+      "speaker": "huang",
+      "en": "We also enhance the technology\nfor American companies.",
+      "zh": "也能提升美國企業的技術。"
+    },
+    {
+      "start": 55.95,
+      "end": 57.48,
+      "speaker": "huang",
+      "en": "We create more jobs in America.",
+      "zh": "我們也在美國\n創造更多工作。"
+    },
+    {
+      "start": 57.48,
+      "end": 60.25,
+      "speaker": "huang",
+      "en": "We reindustrialize manufacturing\nin the United States.",
+      "zh": "讓美國製造業再次發展。"
+    },
+    {
+      "start": 60.25,
+      "end": 61.96,
+      "speaker": "huang",
+      "en": "It enhances our national security.",
+      "zh": "這也強化美國的國家安全。"
+    },
+    {
+      "start": 61.96,
+      "end": 63.83,
+      "speaker": "huang",
+      "en": "So, it's actually precisely opposite.",
+      "zh": "所以實情恰好相反。"
+    },
+    {
+      "start": 63.83,
+      "end": 65.44,
+      "speaker": "cramer",
+      "en": "I think selling your technology to China",
+      "zh": "我認為，把你們的技術\n賣給中國，"
+    },
+    {
+      "start": 65.44,
+      "end": 68.05,
+      "speaker": "cramer",
+      "en": "allows them to compete with us,\nnot the other way around.",
+      "zh": "會讓中國有能力\n跟美國競爭，而不是反過來。"
+    },
+    {
+      "start": 68.07,
+      "end": 69.03,
+      "speaker": "cramer",
+      "en": "Thank you, Mr. Chairman.",
+      "zh": "謝謝主席。"
+    }
+  ],
+  "source_punch_ins": [],
+  "layout": {
+    "ticker_y_offset": 80,
+    "title_positions": [
+      {
+        "x": 523,
+        "y": 215
+      },
+      {
+        "x": 529,
+        "y": 96
+      }
+    ],
+    "nameplate_left_y": 1195,
+    "nameplate_left_x": 754,
+    "card_y": 1113,
+    "card_x": 291,
+    "credit_y": 1837,
+    "credit_x": 43,
+    "caption_y": 1316,
+    "caption_x": 79,
+    "title_sizes": [
+      null,
+      72
+    ]
+  },
+  "output_format": "youtube-vertical"
+}

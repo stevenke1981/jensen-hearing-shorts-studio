@@ -1,0 +1,182 @@
+{
+  "source_file": "D:/jensenhuang/Nvidia CEO Jensen Huang Testifies before U.S. Senate.mp4",
+  "source_sha256": "1f7c192b104cb7f7c3345102478ad28399a2d8be89ee59c1fbaed14852d2abb3",
+  "hearing": "Protecting America's AI Advantage: Oversight of U.S. Export Controls (2026-12-03)",
+  "senator_rounds": [
+    {
+      "senator_en": "Elizabeth Warren",
+      "senator_zh": "伊莉莎白・華倫",
+      "party_state": "D-MA",
+      "approx_range_s": [1680, 1980],
+      "clips": [{"id": "11", "source_range_s": [1713.12, 1770.05], "scope": "excerpt", "file": "edit/11-warren-huang.json"}]
+    },
+    {
+      "senator_en": "Mike Crapo",
+      "senator_zh": "麥克・克雷波",
+      "party_state": "R-ID",
+      "approx_range_s": [2040, 2340],
+      "clips": [],
+      "status": "unclipped"
+    },
+    {
+      "senator_en": "Jack Reed",
+      "senator_zh": "傑克・里德",
+      "party_state": "D-RI",
+      "approx_range_s": [2640, 2940],
+      "clips": [{"id": "18", "source_range_s": [2792.54, 2896.18], "scope": "excerpt", "file": "edit/18-reed-huang.json"}]
+    },
+    {
+      "senator_en": "Mike Rounds",
+      "senator_zh": "麥克・朗茲",
+      "party_state": "R-SD",
+      "approx_range_s": [3180, 3340],
+      "clips": [{"id": "15", "source_range_s": [3180.05, 3285.86], "scope": "excerpt", "file": "edit/15-rounds-huang.json"}]
+    },
+    {
+      "senator_en": "Mark Warner",
+      "senator_zh": "馬克・華納",
+      "party_state": "D-VA",
+      "approx_range_s": [3340, 3760],
+      "clips": [
+        {"id": "13", "source_range_s": [3346.34, 3431.09], "scope": "excerpt", "file": "edit/13-warner-huang.json"},
+        {"id": "21", "source_range_s": [0.0, 404.304367], "scope": "full_office_feed", "file": "edit/21-warner-huang-full.json"}
+      ]
+    },
+    {
+      "senator_en": "Thom Tillis",
+      "senator_zh": "湯姆・提里斯",
+      "party_state": "R-NC",
+      "approx_range_s": [3840, 4140],
+      "clips": [],
+      "status": "unclipped"
+    },
+    {
+      "senator_en": "Chris Van Hollen",
+      "senator_zh": "克里斯・范霍倫",
+      "party_state": "D-MD",
+      "approx_range_s": [4200, 4560],
+      "clips": [{"id": "16", "source_range_s": [4265.43, 4364.68], "scope": "excerpt", "file": "edit/16-van-hollen-huang.json"}]
+    },
+    {
+      "senator_en": "John Kennedy",
+      "senator_zh": "約翰・甘迺迪",
+      "party_state": "R-LA",
+      "approx_range_s": [4670, 4960],
+      "clips": [
+        {"id": "17", "source_range_s": [4676.42, 4755.02], "scope": "excerpt", "file": "edit/17-kennedy-huang.json"},
+        {"id": "10", "source_range_s": [4898.78, 4937.04], "scope": "excerpt", "file": "edit/10-kennedy-huang.json"}
+      ]
+    },
+    {
+      "senator_en": "Catherine Cortez Masto",
+      "senator_zh": "凱瑟琳・寇茲瑪斯托",
+      "party_state": "D-NV",
+      "approx_range_s": [5040, 5340],
+      "clips": [{"id": "14", "source_range_s": [5093.6, 5181.07], "scope": "excerpt", "file": "edit/14-cortez-masto-huang.json"}]
+    },
+    {
+      "senator_en": "Bill Hagerty",
+      "senator_zh": "比爾・哈格蒂",
+      "party_state": "R-TN",
+      "approx_range_s": [5600, 5940],
+      "clips": [],
+      "status": "unclipped"
+    },
+    {
+      "senator_en": "Raphael Warnock",
+      "senator_zh": "拉斐爾・沃諾克",
+      "party_state": "D-GA",
+      "approx_range_s": [5980, 6300],
+      "clips": [],
+      "status": "unclipped"
+    },
+    {
+      "senator_en": "Cynthia Lummis",
+      "senator_zh": "辛西亞・魯米斯",
+      "party_state": "R-WY",
+      "approx_range_s": [6360, 6730],
+      "clips": [],
+      "status": "unclipped"
+    },
+    {
+      "senator_en": "Andy Kim",
+      "senator_zh": "金安迪",
+      "party_state": "D-NJ",
+      "approx_range_s": [6740, 7080],
+      "clips": [{"id": "19", "source_range_s": [6744.24, 6826.18], "scope": "excerpt", "file": "edit/19-kim-huang.json"}]
+    },
+    {
+      "senator_en": "Katie Britt",
+      "senator_zh": "凱蒂・布里特",
+      "party_state": "R-AL",
+      "approx_range_s": [7108, 7516],
+      "clips": [
+        {"id": "01-02", "source_range_s": [7108.0, 7515.84], "scope": "full_round", "file": "edit/hearing.json"},
+        {"id": "03-04", "source_range_s": [7429.24, 7465.6], "scope": "excerpt", "file": "edit/decoupling.json"},
+        {"id": "05-06", "source_range_s": [7377.15, 7419.86], "scope": "excerpt", "file": "edit/remote-access.json"}
+      ]
+    },
+    {
+      "senator_en": "Ruben Gallego",
+      "senator_zh": "魯本・加耶戈",
+      "party_state": "D-AZ",
+      "approx_range_s": [7560, 7960],
+      "clips": [],
+      "status": "unclipped"
+    },
+    {
+      "senator_en": "Pete Ricketts",
+      "senator_zh": "彼得・里克茲",
+      "party_state": "R-NE",
+      "approx_range_s": [8040, 8340],
+      "clips": [],
+      "status": "unclipped"
+    },
+    {
+      "senator_en": "Lisa Blunt Rochester",
+      "senator_zh": "麗莎・布朗特・羅徹斯特",
+      "party_state": "D-DE",
+      "approx_range_s": [8400, 8760],
+      "clips": [],
+      "status": "unclipped"
+    },
+    {
+      "senator_en": "Jim Banks",
+      "senator_zh": "吉姆・班克斯",
+      "party_state": "R-IN",
+      "approx_range_s": [8760, 9169],
+      "clips": [{"id": "12", "source_range_s": [8906.9, 8978.48], "scope": "excerpt", "file": "edit/12-banks-huang.json"}]
+    },
+    {
+      "senator_en": "Angela Alsobrooks",
+      "senator_zh": "安潔拉・奧索布魯克斯",
+      "party_state": "D-MD",
+      "approx_range_s": [9169.25, 9538.48],
+      "clips": [{"id": "23", "source_range_s": [9169.25, 9538.48], "scope": "full_round", "file": "edit/23-alsobrooks-huang.json"}],
+      "source_notes": "Clean split-screen from 9233.65s; brief 0.7s room walk-by across right panel around 9501.9s."
+    },
+    {
+      "senator_en": "Kevin Cramer",
+      "senator_zh": "凱文・克雷默",
+      "party_state": "R-ND",
+      "approx_range_s": [9539, 9915],
+      "clips": [{"id": "22", "source_range_s": [9818.52, 9914.1], "scope": "excerpt", "file": "edit/22-cramer-huang.json"}]
+    },
+    {
+      "senator_en": "Bernie Moreno",
+      "senator_zh": "伯尼・莫雷諾",
+      "party_state": "R-OH",
+      "approx_range_s": [10020, 10354],
+      "clips": [{"id": "20", "source_range_s": [10252.9, 10353.97], "scope": "excerpt", "file": "edit/20-moreno-huang.json"}]
+    },
+    {
+      "senator_en": "Dave McCormick",
+      "senator_zh": "戴夫・麥考密克",
+      "party_state": "R-PA",
+      "approx_range_s": [10367, 10740],
+      "clips": [],
+      "status": "unclipped",
+      "source_notes": "Macroblocking/drawn frame defects observed in .work/senate-22/review/visual-review.json around 10382-10391s and 10508-10515s."
+    }
+  ]
+}

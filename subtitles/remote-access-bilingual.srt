@@ -1,0 +1,57 @@
+1
+00:00:00,130 --> 00:00:01,890
+那就談談遠端存取。
+So let's talk about remote access.
+
+2
+00:00:02,590 --> 00:00:08,810
+如果中國企業能遠端使用
+位於新加坡的輝達先進晶片，
+If a Chinese company can remotely access advanced NVIDIA chips located in Singapore,
+
+3
+00:00:09,170 --> 00:00:14,460
+所能開發出的 AI 能力，
+is there a meaningful difference in AI capabilities that can develop
+
+4
+00:00:14,460 --> 00:00:17,130
+與實際持有晶片會有明顯差異嗎？
+compared to physically possessing those chips?
+
+5
+00:00:17,250 --> 00:00:20,650
+也就是說，遠端使用和實際拿到晶片，
+So the remote access versus if they actually get them in their hand,
+
+6
+00:00:20,750 --> 00:00:23,910
+對終端使用者有什麼差別？
+what is the difference that that would mean for an end user?
+
+7
+00:00:25,250 --> 00:00:27,290
+基本上沒有差別。
+There's largely no difference.
+
+8
+00:00:27,590 --> 00:00:30,870
+在上一套政策裡，
+遠端存取並非漏洞。
+Remote access is not a loophole of the last policy.
+
+9
+00:00:30,970 --> 00:00:32,750
+那是先前政策原有的設計。
+It's a feature of the last policy.
+
+10
+00:00:33,170 --> 00:00:38,290
+先前政策只是和現行不同，
+也有它的道理。
+The last policy is simply different than the current one, but the last policy had wisdom in it.
+
+11
+00:00:38,810 --> 00:00:42,470
+先前政策就是這樣，我們完全遵守。
+And so that's simply the last policy, and we complied with it fully.

@@ -1,0 +1,184 @@
+{
+  "status": "PASS",
+  "entry_point": "tools/layout-studio.html",
+  "baseline_commit": "c8cfdf98d36e07a1063d1144f452b766bc96bd3e",
+  "test_environment": {
+    "os": "Windows",
+    "browser": "Chrome 158.0.8127.108",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "source": "Built-in C-SPAN demo with correctly matched stills, and local video import exercised",
+    "ownedBrowserProcessesRemaining": 0,
+    "python": "3.12.10",
+    "ffmpeg": "9.1",
+    "new_dependencies": false
+  },
+  "independent_review": {
+    "functional_groups_passed": 5,
+    "groups": [
+      "Pointer, keyboard and emulated-touch order with separate orientation positions.",
+      "New mixed-manual/automatic title overlap refused in active and parked orientations.",
+      "Independent X/Y movement for card, left/right nameplates and captions, with current-frame collision feedback.",
+      "Subtitle and card angles, bounded nudging, undo/redo, edit save/reopen and layout profile round trips.",
+      "Desktop and narrow layout checks with no horizontal overflow."
+    ],
+    "visual": {
+      "status": "PASS",
+      "score": 94,
+      "minimumDimensionRating": 4,
+      "criticalDefects": 0,
+      "dimensions": [
+        {
+          "dimension": "Composition",
+          "weight": 20,
+          "rating": 5,
+          "evidence": "landscape-caption-edit-1440x900.png",
+          "observation": "The card and bilingual text separate around the main speaker. The wide angle leaves clear facial features."
+        },
+        {
+          "dimension": "Typography",
+          "weight": 15,
+          "rating": 4,
+          "evidence": "narrow-preview-390x844.png",
+          "observation": "Chinese and English remain readable at the sampled scale. Fine source and ticker text is small."
+        },
+        {
+          "dimension": "Color and contrast",
+          "weight": 20,
+          "rating": 5,
+          "evidence": "bilingual-caption-rotation-1440x900.png",
+          "observation": "A bright card, neutral captions, and light speaker labels remain distinct."
+        },
+        {
+          "dimension": "Spacing and craft",
+          "weight": 15,
+          "rating": 4,
+          "evidence": "narrow-title-options-390x844.png",
+          "observation": "Reorder, editable text, X/Y, reset, and remove controls fit the panel. Long title text scrolls within its field."
+        },
+        {
+          "dimension": "Interaction and feedback",
+          "weight": 15,
+          "rating": 5,
+          "evidence": "mixed-order-blocked-parked.png",
+          "observation": "Drag and keyboard feedback are visible, focus follows a successful move, and overlap guidance explains recovery."
+        },
+        {
+          "dimension": "Reference and suitability",
+          "weight": 15,
+          "rating": 5,
+          "evidence": "title-sort-final-1440x900.png",
+          "observation": "The same video studio layout exposes the marked actions. Both output orientations preserve their configured settings."
+        }
+      ]
+    },
+    "performance": {
+      "evidence": "performance.json",
+      "browser": "158.0.8127.108",
+      "baseline": {
+        "count": 32,
+        "p50_ms": 33.4,
+        "p95_ms": 33.6,
+        "max_ms": 33.8
+      },
+      "candidate": {
+        "count": 32,
+        "p50_ms": 33.4,
+        "p95_ms": 33.6,
+        "max_ms": 33.8
+      },
+      "budget_ms": 50.6,
+      "purpose": "Latency of equivalent card Y changes, sampled on second animation frame. Includes two frame boundaries.",
+      "target": "Candidate p95 no more than one 60Hz frame slower than the baseline.",
+      "status": "PASS"
+    },
+    "reviewed_files_sha256": {
+      "tools/layout-studio.html": "e2be3ebcfcfe933805feab732c467c666120663c8d7fad762828e643f6215556",
+      "tools/layout-studio/studio.js": "747c3b94881891496dd1c93bf66adc1ccf4fc31ac44eb5934578c391b9333f39",
+      "tools/layout-studio/preview.js": "7fa94101e1ae5ec4435208c1c477b61af0c857f4342d3547cec5bdacf957dfda",
+      "tools/layout-studio/model.js": "c13a71eb193c00bb424ff1ca55d86e360ccfce16448f34ebf4a5d7e0f14c8843",
+      "tools/layout-studio/demo.js": "4b735a54801bd85fc03b3e6721f9054f8ee41211c856b398cf9a3d2172b52608",
+      "tools/layout-studio/studio.css": "06ccb168c0f7952f83142171e9c2b40bdd001cda278d37c6417ac5e5b1ab4d7e",
+      ".agents/skills/facebook-bilingual-news-video/scripts/render_news.py": "49d6f2b3d746a1918504fd86db2ad56bae523ad5db8c9707009ebd024f544252"
+    },
+    "evidence_path": ".work/studio-layer-edit/review/final-acceptance.json"
+  },
+  "browser_renderer_contract": {
+    "status": "PASS",
+    "command": "py -3.12 tools/layout-studio/check_contract.py",
+    "field_ranges": 88,
+    "formats": 4,
+    "round_trips": 8
+  },
+  "renderer_regression": {
+    "status": "PASS",
+    "unchanged_legacy_ass": 146,
+    "legacy_cases": 37,
+    "inherited_text_fit_errors": 2,
+    "invalid_layout_cases_rejected": 18,
+    "legacy_mp4_bytes_equal": true,
+    "evidence_path": ".work/studio-layer-edit/render/renderer-evidence.json"
+  },
+  "actual_browser_exports": {
+    "youtube-landscape": {
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "seconds": 4,
+      "sha256": "61eb6d1c18b837479425faa04b2e1a836fbbc1ec244f210157348edebc8667b7",
+      "decode": "PASS",
+      "audio": "aac"
+    },
+    "reels": {
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "seconds": 4,
+      "sha256": "677fccc66bca65f859900a7a3233950ffb47a4988ca2e5e1af0d9a02417ab53b",
+      "decode": "PASS",
+      "audio": "aac"
+    }
+  },
+  "preview_rotation": [
+    {
+      "mode": "youtube-landscape",
+      "captionY": 848,
+      "inside": true,
+      "cardCollision": false,
+      "angle": "12deg"
+    },
+    {
+      "mode": "reels",
+      "captionY": 1312,
+      "inside": true,
+      "cardCollision": false,
+      "angle": "-8deg"
+    }
+  ],
+  "evidence": {
+    "initial": ".work/studio-layer-edit/review/baseline-1440x900.png",
+    "final_wide": ".work/studio-layer-edit/root/youtube-landscape-caption-clear.png",
+    "final_wide_render_frame": ".work/studio-layer-edit/root/youtube-landscape-browser-export.jpg",
+    "final_reels_render_frame": ".work/studio-layer-edit/root/reels-browser-export.jpg",
+    "narrow_sort": ".work/studio-layer-edit/review/narrow-title-options-390x844.png"
+  },
+  "limitations": [
+    "390px Chrome viewport and emulated touch, with no physical mobile-device run.",
+    "Collisions were inspected in representative paused cues. This review does not establish collision-free positioning for every cue in an arbitrary clip.",
+    "Layer geometry and subtitle line fitting can differ slightly between the HTML preview and FFmpeg rendering. Chrome owns its own font metrics."
+  ]
+}

@@ -1,0 +1,158 @@
+1
+00:00:00,160 --> 00:00:02,950
+金安迪: 謝謝主席。黃先生，
+我想請問，
+Kim: Thank you, Chairman.
+Mr. Huang, I wanted to ask,
+
+2
+00:00:02,950 --> 00:00:07,470
+金安迪: 您認為中國正在
+大規模進行 AI 模型蒸餾，
+Kim: do you believe that China is engaged
+in industrial-scale AI distillation
+
+3
+00:00:07,470 --> 00:00:10,200
+金安迪: 對象是美國的 AI 模型
+及其開發商嗎？
+Kim: of American AI models
+and companies?
+
+4
+00:00:13,220 --> 00:00:15,540
+黃仁勳: 我認為，幾乎每家
+開發模型的公司
+Huang: I believe that almost every
+model company
+
+5
+00:00:15,540 --> 00:00:20,280
+黃仁勳: 都會以某種方式
+進行模型蒸餾。
+Huang: does some form of distillation.
+
+6
+00:00:20,780 --> 00:00:22,120
+金安迪: 這樣有界線嗎？
+Kim: Is there a limit here? I mean,
+
+7
+00:00:22,120 --> 00:00:25,040
+金安迪: 我是說，以 Claude 為例，
+Kim: when we’re talking about,
+for instance, with Claude,
+
+8
+00:00:25,040 --> 00:00:28,460
+金安迪: 與 Claude 的互動
+超過 1.6 億次，
+Kim: over 160 million exchanges
+with Claude
+
+9
+00:00:28,460 --> 00:00:31,540
+金安迪: 來自 24,000 個
+不實帳號。
+Kim: from 24,000 fraudulent accounts,
+
+10
+00:00:31,540 --> 00:00:35,820
+金安迪: 您覺得中國企業
+這樣做合適嗎？
+Kim: does that sound like good behavior
+on behalf of Chinese companies?
+
+11
+00:00:35,840 --> 00:00:39,440
+黃仁勳: 您提到的是
+我不熟悉的情況。
+Huang: You’re reporting on something
+that I am not intimate with.
+
+12
+00:00:39,440 --> 00:00:41,650
+黃仁勳: 這些問題或許
+該去問 Anthropic。
+Huang: These are questions
+probably for Anthropic.
+
+13
+00:00:42,180 --> 00:00:44,450
+金安迪: 您說您不熟悉，
+Kim: Well, you’re not intimate with it,
+
+14
+00:00:44,450 --> 00:00:46,220
+金安迪: 但您以前說過，
+Kim: but yet you’ve said in the past
+
+15
+00:00:46,220 --> 00:00:49,430
+金安迪: 這只是競爭，
+不是竊取。
+Kim: that this is just competition.
+It’s not theft.
+
+16
+00:00:50,480 --> 00:00:53,400
+黃仁勳: 研究對手的產品，
+Huang: Studying a competitor’s product
+
+17
+00:00:53,490 --> 00:00:55,420
+黃仁勳: 再從中學習。
+Huang: and learning from it.
+
+18
+00:00:56,470 --> 00:00:58,990
+金安迪: 用 24,000 個
+不實帳號？
+Kim: With 24,000 fraudulent accounts?
+
+19
+00:01:00,020 --> 00:01:01,980
+黃仁勳: 我剛才說了，
+我不知道這是怎麼做的。
+Huang: Like I said,
+I don’t know how it’s done.
+
+20
+00:01:01,980 --> 00:01:05,540
+黃仁勳: 不過，顯然可以阻止。
+Huang: However, obviously it’s possible
+to stop.
+
+21
+00:01:05,840 --> 00:01:08,460
+金安迪: 您能確定輝達晶片
+Kim: Can you say for certain
+whether or not NVIDIA chips
+
+22
+00:01:08,460 --> 00:01:11,640
+金安迪: 是否曾被 DeepSeek 等
+中國模型採用，
+Kim: have been utilized by Chinese models
+like DeepSeek
+
+23
+00:01:11,640 --> 00:01:15,420
+金安迪: 用來進行蒸餾
+與模型訓練嗎？
+Kim: to engage in distillation campaigns
+and training of their models?
+
+24
+00:01:16,480 --> 00:01:19,130
+黃仁勳: 世界各地都在用
+輝達晶片，
+Huang: NVIDIA’s chips are used
+across the world,
+
+25
+00:01:19,130 --> 00:01:21,940
+黃仁勳: 其中一部分也由
+中國企業使用。
+Huang: and some of it is used
+by Chinese companies as well.

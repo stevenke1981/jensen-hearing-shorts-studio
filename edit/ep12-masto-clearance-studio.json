@@ -1,0 +1,283 @@
+{
+  "source_start": 6082.45,
+  "source_end": 6143.75,
+  "vertical_style": "fullscreen-news",
+  "caption_style": "sliding",
+  "fullscreen_split": {
+    "mode": "single-camera",
+    "single_center_x": 0.55
+  },
+  "title_lines": [
+    "「有安全許可為何不通報？」",
+    "黃仁勳未申報戀情推給律師"
+  ],
+  "english_title": "Sen. Cortez Masto Grills Jensen Huang on Security Clearance & Undisclosed Foreign Romantic Relationship",
+  "highlights": {},
+  "credit": "來源 美國參議院銀行委員會   |   當地時間 2026/12/03",
+  "progress_bar": true,
+  "audio_normalize": true,
+  "speaker_labels": {
+    "masto": "寇茲瑪斯托｜參議員 · Cortez Masto",
+    "huang": "黃仁勳｜輝達執行長 · Jensen Huang"
+  },
+  "speaker_colors": {
+    "masto": "#FFFFFF",
+    "huang": "#FFFFFF"
+  },
+  "caption_outline": "#666E7A",
+  "speaker_nameplates": {
+    "masto": {
+      "role": "美國參議員",
+      "name": "寇茲瑪斯托",
+      "side": "left",
+      "accent": "#FFE08A"
+    },
+    "huang": {
+      "role": "輝達執行長",
+      "name": "黃仁勳",
+      "side": "right",
+      "accent": "#76E5C5"
+    }
+  },
+  "nameplate_spans": [
+    {
+      "speaker": "huang",
+      "start": 0.15,
+      "end": 1.43
+    },
+    {
+      "speaker": "masto",
+      "start": 1.73,
+      "end": 8.73
+    },
+    {
+      "speaker": "huang",
+      "start": 9.03,
+      "end": 12.37
+    },
+    {
+      "speaker": "masto",
+      "start": 12.67,
+      "end": 38.97
+    },
+    {
+      "speaker": "huang",
+      "start": 39.27,
+      "end": 52.77
+    },
+    {
+      "speaker": "masto",
+      "start": 53.07,
+      "end": 59.43
+    },
+    {
+      "speaker": "huang",
+      "start": 59.73,
+      "end": 61.15
+    }
+  ],
+  "focus_cards": [
+    {
+      "start": 27.0,
+      "end": 38.5,
+      "text": "持有安全許可\n須通報外國戀情",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    },
+    {
+      "start": 47.0,
+      "end": 60.5,
+      "text": "未向聯邦申報\n黃：律師這樣建議",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 2.94,
+      "speaker": "masto",
+      "en": "There is a briefing that comes\nafter you receive that clearance",
+      "zh": "取得許可後\n會有一場簡報，"
+    },
+    {
+      "start": 2.94,
+      "end": 7.74,
+      "speaker": "masto",
+      "en": "on what you must do to comply\nto keep that clearance. Isn’t that correct?",
+      "zh": "說明要保有許可\n得遵守哪些規範，對嗎？"
+    },
+    {
+      "start": 8.78,
+      "end": 11.14,
+      "speaker": "huang",
+      "en": "I recall seeing a video,\nbut I don’t recall.",
+      "zh": "我記得看過一段影片，\n但我不記得了。"
+    },
+    {
+      "start": 11.14,
+      "end": 14.47,
+      "speaker": "masto",
+      "en": "All right, and in that briefing,\nyou were made aware that",
+      "zh": "好，那場簡報告訴您，"
+    },
+    {
+      "start": 14.47,
+      "end": 17.76,
+      "speaker": "masto",
+      "en": "violations of federal laws\nprotecting classified information",
+      "zh": "如果違反聯邦\n保護機密資訊的法律，"
+    },
+    {
+      "start": 17.76,
+      "end": 20.48,
+      "speaker": "masto",
+      "en": "can carry serious civil\nand criminal penalties,",
+      "zh": "可能面臨嚴重的\n民事與刑事處罰。"
+    },
+    {
+      "start": 20.48,
+      "end": 22.2,
+      "speaker": "masto",
+      "en": "and you were\nmade aware,",
+      "zh": "您也得知，"
+    },
+    {
+      "start": 22.2,
+      "end": 25.75,
+      "speaker": "masto",
+      "en": "to have that security clearance\nfrom the federal government,",
+      "zh": "若要持有聯邦政府的\n安全許可，"
+    },
+    {
+      "start": 25.75,
+      "end": 27.42,
+      "speaker": "masto",
+      "en": "that you were\nrequired to report",
+      "zh": "您就必須通報"
+    },
+    {
+      "start": 27.42,
+      "end": 29.92,
+      "speaker": "masto",
+      "en": "close and continuing contact\nwith foreign contacts,",
+      "zh": "與外國人士\n密切而持續的往來，"
+    },
+    {
+      "start": 30.92,
+      "end": 32.8,
+      "speaker": "masto",
+      "en": "especially\nromantic relationships.",
+      "zh": "尤其是\n感情關係。"
+    },
+    {
+      "start": 32.8,
+      "end": 34.75,
+      "speaker": "masto",
+      "en": "Did you ever report\nyour relationship",
+      "zh": "您曾向\n聯邦政府通報"
+    },
+    {
+      "start": 34.75,
+      "end": 36.98,
+      "speaker": "masto",
+      "en": "with Alice Huang\nto the federal government?",
+      "zh": "與 Alice Huang 的\n關係嗎？"
+    },
+    {
+      "start": 37.23,
+      "end": 38.72,
+      "speaker": "huang",
+      "en": "I did not.",
+      "zh": "我沒有。"
+    },
+    {
+      "start": 38.92,
+      "end": 41.92,
+      "speaker": "huang",
+      "en": "I did not put…",
+      "zh": "我沒有填……"
+    },
+    {
+      "start": 41.92,
+      "end": 47.2,
+      "speaker": "huang",
+      "en": "My understanding is that I did not\nhave to disclose Alice in the form.",
+      "zh": "據我了解，\n不必在表格上申報 Alice。"
+    },
+    {
+      "start": 47.98,
+      "end": 51.6,
+      "speaker": "huang",
+      "en": "I had a conversation with my attorneys,\nand they advised me so.",
+      "zh": "我跟律師談過，\n他們是這麼建議我的。"
+    },
+    {
+      "start": 52.2,
+      "end": 54.42,
+      "speaker": "masto",
+      "en": "So your attorneys are aware\nof your security clearance,",
+      "zh": "您的律師知道\n您持有安全許可，"
+    },
+    {
+      "start": 54.42,
+      "end": 56.34,
+      "speaker": "masto",
+      "en": "told you\nyou did not have to comply",
+      "zh": "卻告訴您\n不必遵守"
+    },
+    {
+      "start": 56.34,
+      "end": 58.66,
+      "speaker": "masto",
+      "en": "with the obligations of that\nsecurity clearance. Is that correct?",
+      "zh": "安全許可所附的義務。\n是這樣嗎？"
+    },
+    {
+      "start": 59.0,
+      "end": 61.3,
+      "speaker": "huang",
+      "en": "My attorneys gave me that advice,\nma’am.",
+      "zh": "律師是這樣建議我的，\n參議員。"
+    }
+  ],
+  "source_punch_ins": [],
+  "layout": {
+    "ticker_y_offset": 80,
+    "ticker_fs": 36,
+    "title_positions": [
+      {
+        "x": 540,
+        "y": 204
+      },
+      {
+        "x": 540,
+        "y": 86
+      }
+    ],
+    "title_sizes": [
+      74,
+      81
+    ],
+    "nameplate_y": 1178,
+    "nameplate_left_y": 1178,
+    "nameplate_left_x": 700,
+    "nameplate_h": 96,
+    "nameplate_role_fs": 30,
+    "nameplate_name_fs": 48,
+    "card_y": 1095,
+    "card_x": 340,
+    "card_fs": 60,
+    "credit_y": 1832,
+    "credit_x": 43,
+    "credit_fs": 34,
+    "caption_x": 46,
+    "caption_y": 1296,
+    "caption_w": 988,
+    "caption_h": 340,
+    "zh_top_offset": 46,
+    "en_top_offset": 214,
+    "zh_fs": 70,
+    "en_fs": 44,
+    "bar_y": 1650
+  },
+  "output_format": "youtube-vertical"
+}

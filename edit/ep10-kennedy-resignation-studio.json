@@ -1,0 +1,342 @@
+{
+  "source_start": 5639.25,
+  "source_end": 5718.05,
+  "vertical_style": "fullscreen-news",
+  "caption_style": "sliding",
+  "fullscreen_split": {
+    "mode": "single-camera",
+    "single_center_x": 0.55
+  },
+  "title_lines": [
+    "「#MeToo 適用所有人，唯獨輝達例外？」",
+    "甘迺迪直球追問 黃仁勳證實曾請辭"
+  ],
+  "english_title": "Sen. John Kennedy Grills Jensen Huang on Senior Employee Relationship & Fairness — Huang Confirms He Offered to Resign",
+  "highlights": {},
+  "credit": "來源 美國參議院銀行委員會   |   當地時間 2026/12/03",
+  "progress_bar": true,
+  "audio_normalize": true,
+  "speaker_labels": {
+    "kennedy": "甘迺迪｜參議員 · Kennedy",
+    "huang": "黃仁勳｜輝達執行長 · Jensen Huang"
+  },
+  "speaker_colors": {
+    "kennedy": "#FFFFFF",
+    "huang": "#FFFFFF"
+  },
+  "caption_outline": "#666E7A",
+  "speaker_nameplates": {
+    "kennedy": {
+      "role": "美國參議員",
+      "name": "甘迺迪",
+      "side": "left",
+      "accent": "#FFE08A"
+    },
+    "huang": {
+      "role": "輝達執行長",
+      "name": "黃仁勳",
+      "side": "right",
+      "accent": "#76E5C5"
+    }
+  },
+  "nameplate_spans": [
+    {
+      "speaker": "kennedy",
+      "start": 0.15,
+      "end": 7.27
+    },
+    {
+      "speaker": "huang",
+      "start": 7.57,
+      "end": 9.1
+    },
+    {
+      "speaker": "kennedy",
+      "start": 9.4,
+      "end": 21.6
+    },
+    {
+      "speaker": "huang",
+      "start": 21.9,
+      "end": 30.2
+    },
+    {
+      "speaker": "kennedy",
+      "start": 30.5,
+      "end": 38.8
+    },
+    {
+      "speaker": "huang",
+      "start": 39.1,
+      "end": 43.6
+    },
+    {
+      "speaker": "kennedy",
+      "start": 43.9,
+      "end": 71.13
+    },
+    {
+      "speaker": "huang",
+      "start": 71.43,
+      "end": 77.47
+    },
+    {
+      "speaker": "kennedy",
+      "start": 77.77,
+      "end": 78.65
+    }
+  ],
+  "focus_cards": [
+    {
+      "start": 0.4,
+      "end": 9.0,
+      "text": "甘迺迪直球提問\n黃仁勳當場承認",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 69.5,
+      "end": 78.4,
+      "text": "違反行為準則\n黃仁勳：我曾提出辭呈",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.46,
+      "end": 2.7,
+      "speaker": "kennedy",
+      "en": "Did you have\na sexual affair",
+      "zh": "您是否曾有過性關係，"
+    },
+    {
+      "start": 3.73,
+      "end": 6.11,
+      "speaker": "kennedy",
+      "en": "with a senior employee\nat your company?",
+      "zh": "對象是貴公司的\n一位高階員工？"
+    },
+    {
+      "start": 7.05,
+      "end": 8.46,
+      "speaker": "huang",
+      "en": "Yes, sir. I did.",
+      "zh": "是的，參議員，有過。"
+    },
+    {
+      "start": 9.3,
+      "end": 12.48,
+      "speaker": "kennedy",
+      "en": "Now, you’re still employed.",
+      "zh": "現在，您依然在職。"
+    },
+    {
+      "start": 12.68,
+      "end": 15.18,
+      "speaker": "kennedy",
+      "en": "In fact, you’re the CEO at NVIDIA.",
+      "zh": "而且，您還是\n輝達執行長。"
+    },
+    {
+      "start": 15.93,
+      "end": 18.12,
+      "speaker": "kennedy",
+      "en": "And she’s not with the company anymore.",
+      "zh": "但她已不在公司任職。"
+    },
+    {
+      "start": 18.73,
+      "end": 20.14,
+      "speaker": "kennedy",
+      "en": "Do you think that’s fair?",
+      "zh": "您覺得這樣公平嗎？"
+    },
+    {
+      "start": 24.48,
+      "end": 26.73,
+      "speaker": "huang",
+      "en": "Her status hasn’t changed, sir.",
+      "zh": "參議員，\n她的任職狀態沒有改變。"
+    },
+    {
+      "start": 27.86,
+      "end": 29.89,
+      "speaker": "huang",
+      "en": "But it doesn’t change the fact—",
+      "zh": "但這無法改變\n一個事實——"
+    },
+    {
+      "start": 29.94,
+      "end": 31.26,
+      "speaker": "kennedy",
+      "en": "She’s at work today?",
+      "zh": "她今天有上班嗎？"
+    },
+    {
+      "start": 31.63,
+      "end": 33.68,
+      "speaker": "huang",
+      "en": "I don’t know where she is today,",
+      "zh": "我不知道她今天在哪，"
+    },
+    {
+      "start": 34.01,
+      "end": 35.51,
+      "speaker": "huang",
+      "en": "but she is still employed.",
+      "zh": "但她仍在公司任職。"
+    },
+    {
+      "start": 35.78,
+      "end": 37.56,
+      "speaker": "huang",
+      "en": "I feel terribly about it.",
+      "zh": "我對此感到很難受。"
+    },
+    {
+      "start": 37.57,
+      "end": 39.66,
+      "speaker": "kennedy",
+      "en": "She’s taken leave, hasn’t she?",
+      "zh": "她請假了，對吧？"
+    },
+    {
+      "start": 40.13,
+      "end": 41.18,
+      "speaker": "huang",
+      "en": "I don’t know, sir.",
+      "zh": "我不知道，參議員。"
+    },
+    {
+      "start": 41.62,
+      "end": 45.44,
+      "speaker": "huang",
+      "en": "First of all, a comment that I made—",
+      "zh": "首先，我剛才\n提到了一點——"
+    },
+    {
+      "start": 45.44,
+      "end": 47.31,
+      "speaker": "huang",
+      "en": "I just want to make sure\nthat I made one comment.",
+      "zh": "我只想確定\n有把這點說清楚。"
+    },
+    {
+      "start": 47.72,
+      "end": 49.66,
+      "speaker": "huang",
+      "en": "I made a code of conduct violation.",
+      "zh": "我違反了行為準則。"
+    },
+    {
+      "start": 49.66,
+      "end": 51.7,
+      "speaker": "huang",
+      "en": "The reason why\nI submitted my resignation—",
+      "zh": "我提出辭呈的原因——"
+    },
+    {
+      "start": 51.7,
+      "end": 52.97,
+      "speaker": "kennedy",
+      "en": "You and I both know",
+      "zh": "您我都知道，"
+    },
+    {
+      "start": 52.97,
+      "end": 55.36,
+      "speaker": "kennedy",
+      "en": "that she’s no longer\nwith the company.",
+      "zh": "她已不在公司任職。"
+    },
+    {
+      "start": 55.66,
+      "end": 60.34,
+      "speaker": "kennedy",
+      "en": "And I’m just suggesting to you\nthat that’s not fair.",
+      "zh": "我只是想指出，\n這樣並不公平。"
+    },
+    {
+      "start": 60.86,
+      "end": 64.81,
+      "speaker": "kennedy",
+      "en": "And I don’t think NVIDIA\nwants to be known as",
+      "zh": "我也不認為輝達希望\n外界這樣看它："
+    },
+    {
+      "start": 64.81,
+      "end": 68.49,
+      "speaker": "kennedy",
+      "en": "“Me Too for everybody\nexcept for NVIDIA.”",
+      "zh": "「#MeToo 適用於所有人，\n唯獨輝達例外。」"
+    },
+    {
+      "start": 68.79,
+      "end": 69.46,
+      "speaker": "kennedy",
+      "en": "That’s all.",
+      "zh": "就是這樣。"
+    },
+    {
+      "start": 69.7,
+      "end": 71.26,
+      "speaker": "huang",
+      "en": "I violated the code of conduct.",
+      "zh": "我違反了行為準則。"
+    },
+    {
+      "start": 71.26,
+      "end": 72.4,
+      "speaker": "huang",
+      "en": "I took it very seriously.",
+      "zh": "我非常重視此事。"
+    },
+    {
+      "start": 72.4,
+      "end": 74.2,
+      "speaker": "huang",
+      "en": "I submitted my resignation.",
+      "zh": "我提出了辭呈。"
+    },
+    {
+      "start": 74.47,
+      "end": 76.13,
+      "speaker": "huang",
+      "en": "The board did not ask me to leave.",
+      "zh": "董事會沒要求我離職。"
+    },
+    {
+      "start": 76.16,
+      "end": 78.6,
+      "speaker": "huang",
+      "en": "I submitted my resignation\nbecause of that.",
+      "zh": "我是因此提出辭呈的。"
+    }
+  ],
+  "source_punch_ins": [],
+  "layout": {
+    "ticker_y_offset": 80,
+    "title_positions": [
+      {
+        "x": 523,
+        "y": 215
+      },
+      {
+        "x": 529,
+        "y": 96
+      }
+    ],
+    "nameplate_left_y": 1195,
+    "nameplate_left_x": 754,
+    "card_y": 1113,
+    "card_x": 291,
+    "credit_y": 1837,
+    "credit_x": 43,
+    "caption_y": 1316,
+    "caption_x": 79,
+    "title_sizes": [
+      null,
+      72
+    ]
+  },
+  "output_format": "youtube-vertical"
+}

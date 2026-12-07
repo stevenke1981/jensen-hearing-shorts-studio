@@ -1,0 +1,980 @@
+{
+  "source_start": 0.0,
+  "source_end": 302.357,
+  "credit": "影片來源　TMZ DC",
+  "openai_voices": {
+    "massie": "cedar",
+    "cotton": "ash"
+  },
+  "openai_tones": {
+    "massie": "Candid Taiwan Mandarin street-interview answer. Start matter of fact, using short natural pauses and deliberate stress on the point being argued. A firm response can sound brisk but must stay clear. Do not exaggerate the performance.",
+    "cotton": "Taiwan Mandarin news reporter in a street interview. Sound curious and alert; use a light upward inflection for real questions, and a calm, direct pace for follow-ups."
+  },
+  "openai_speed": 1.0,
+  "dub_tempo": 1.12,
+  "source_crop": {
+    "zoom": 1.1428571428571428,
+    "center_x": 0.525,
+    "center_y": 0.44583333,
+    "start": 3.25,
+    "end": 299.25
+  },
+  "cues": [
+    {
+      "start": 3.14,
+      "end": 3.72,
+      "speaker": "cotton",
+      "en": "Mate.",
+      "zh": "老兄！（mate）",
+      "dub": "Mate.",
+      "openai_speed": 1.18
+    },
+    {
+      "start": 5.06,
+      "end": 5.8,
+      "speaker": "massie",
+      "en": "Hey, how you doing?",
+      "zh": "嘿，最近好嗎？",
+      "dub": "你好。",
+      "openai_speed": 1.24
+    },
+    {
+      "start": 5.9,
+      "end": 6.9,
+      "speaker": "cotton",
+      "en": "TMZ, how are you?",
+      "zh": "我是 TMZ 的，你好嗎？",
+      "dub": "嗨，你好。",
+      "openai_speed": 1.24
+    },
+    {
+      "start": 6.94,
+      "end": 7.65,
+      "speaker": "massie",
+      "en": "I'm doing good.",
+      "zh": "我很好。",
+      "dub": "很好。",
+      "openai_speed": 1.19
+    },
+    {
+      "start": 7.72,
+      "end": 8.46,
+      "speaker": "cotton",
+      "en": "Good to see you.",
+      "zh": "很高興見到你。",
+      "dub": "你好。"
+    },
+    {
+      "start": 8.54,
+      "end": 8.92,
+      "speaker": "massie",
+      "en": "Mate.",
+      "zh": "老兄？（mate）",
+      "dub": "Mate.",
+      "openai_speed": 1.3
+    },
+    {
+      "start": 8.92,
+      "end": 10.06,
+      "speaker": "cotton",
+      "en": "Mike?",
+      "zh": "你說麥克（Mike）？",
+      "dub": "麥克？"
+    },
+    {
+      "start": 10.1,
+      "end": 10.63,
+      "speaker": "massie",
+      "en": "Mate.",
+      "zh": "是「老兄」（mate）。",
+      "dub": "Mate.",
+      "openai_speed": 1.18
+    },
+    {
+      "start": 10.67,
+      "end": 12.8,
+      "speaker": "cotton",
+      "en": "Mate. Mate, mate.",
+      "zh": "喔，是 mate，老兄、老兄。",
+      "dub": "喔，mate，mate。"
+    },
+    {
+      "start": 12.83,
+      "end": 14.7,
+      "speaker": "cotton",
+      "en": "I thought you thought my name was Mike.",
+      "zh": "我還以為你以為我叫麥克。",
+      "dub": "我以為你叫我麥克。"
+    },
+    {
+      "start": 14.73,
+      "end": 16.11,
+      "speaker": "massie",
+      "en": "No, no, no.",
+      "zh": "沒有啦，沒有。",
+      "dub": "沒有啦。"
+    },
+    {
+      "start": 16.22,
+      "end": 17.76,
+      "speaker": "cotton",
+      "en": "Hey, this Jensen thing—",
+      "zh": "嘿，黃仁勳這件事……",
+      "dub": "黃仁勳那件事。"
+    },
+    {
+      "start": 17.88,
+      "end": 18.66,
+      "speaker": "massie",
+      "en": "[Off mic] We gotta go.",
+      "zh": "（低聲）我們得走了。",
+      "dub": ""
+    },
+    {
+      "start": 18.9,
+      "end": 20.69,
+      "speaker": "cotton",
+      "en": "This Jensen thing, to me,",
+      "zh": "黃仁勳這件事，在我看來，",
+      "dub": "我看黃仁勳這件事，"
+    },
+    {
+      "start": 20.74,
+      "end": 24.64,
+      "speaker": "cotton",
+      "en": "feels like it could be the scandal of our times brewing.",
+      "zh": "可能正在演變成我們這個時代的大醜聞。",
+      "dub": "可能會成為這時代的大醜聞。"
+    },
+    {
+      "start": 24.66,
+      "end": 27.3,
+      "speaker": "cotton",
+      "en": "Because for years we've been told",
+      "zh": "因為這些年，我們一直被告知，",
+      "dub": "因為這些年都有人告訴我們，"
+    },
+    {
+      "start": 27.31,
+      "end": 29.59,
+      "speaker": "cotton",
+      "en": "we've got to keep this stuff out of China.",
+      "zh": "這些東西不能流到中國。"
+    },
+    {
+      "start": 29.6,
+      "end": 31.89,
+      "speaker": "cotton",
+      "en": "If China develops everything before us,",
+      "zh": "如果中國什麼都比我們早研發出來，",
+      "dub": "如果中國什麼都搶先研發，"
+    },
+    {
+      "start": 31.97,
+      "end": 33.03,
+      "speaker": "cotton",
+      "en": "we'll all die, maybe.",
+      "zh": "我們可能都會沒命。",
+      "dub": "可能完了。",
+      "openai_speed": 1.27
+    },
+    {
+      "start": 33.12,
+      "end": 38.56,
+      "speaker": "cotton",
+      "en": "And now it seems to me like Jensen was selling chips to China.",
+      "zh": "現在在我看來，黃仁勳似乎有把晶片賣給中國。",
+      "dub": "現在我看，黃仁勳似乎有賣晶片給中國。"
+    },
+    {
+      "start": 38.9,
+      "end": 41.4,
+      "speaker": "cotton",
+      "en": "Maybe he knew about it. Maybe it was willful blindness.",
+      "zh": "他也許知情，也可能故意裝作沒看見。",
+      "dub": "他也許知情，也可能故意不看。"
+    },
+    {
+      "start": 41.54,
+      "end": 44.5,
+      "speaker": "cotton",
+      "en": "But I don't know how he could not have known about that.",
+      "zh": "但我想不通，他怎麼可能會不知道。"
+    },
+    {
+      "start": 44.66,
+      "end": 45.95,
+      "speaker": "cotton",
+      "en": "He's like a genius guy.",
+      "zh": "他可是個天才耶。",
+      "dub": "他可是天才。"
+    },
+    {
+      "start": 46.02,
+      "end": 49.07,
+      "speaker": "cotton",
+      "en": "If it comes out that there was all of this knowledge,",
+      "zh": "如果後來證實，這些事早就有人知情，",
+      "dub": "如果證實早就有人知情，"
+    },
+    {
+      "start": 49.09,
+      "end": 52.6,
+      "speaker": "cotton",
+      "en": "what does that mean for the biggest company in the world?",
+      "zh": "那對全球最大的公司來說，代表什麼？",
+      "dub": "那對全球最大公司代表什麼？"
+    },
+    {
+      "start": 52.65,
+      "end": 56.02,
+      "speaker": "cotton",
+      "en": "And what does that mean for the biggest country in the world?",
+      "zh": "對全球最大的國家來說，又代表什麼？",
+      "dub": "對全球最大的國家又代表什麼？"
+    },
+    {
+      "start": 56.2,
+      "end": 57.51,
+      "speaker": "massie",
+      "en": "It's all overblown.",
+      "zh": "整件事被炒得太誇張了。",
+      "dub": "太誇張了。"
+    },
+    {
+      "start": 57.68,
+      "end": 58.12,
+      "speaker": "cotton",
+      "en": "What?",
+      "zh": "什麼？",
+      "dub": "啊？",
+      "openai_speed": 1.43
+    },
+    {
+      "start": 58.12,
+      "end": 62.1,
+      "speaker": "massie",
+      "en": "You can buy some of these chips at Best Buy for your gaming system.",
+      "zh": "有些這類晶片在 Best Buy 就買得到，可以裝在遊戲電腦上。",
+      "dub": "有些晶片在 Best Buy 就買得到，能裝在遊戲電腦上。"
+    },
+    {
+      "start": 62.18,
+      "end": 64.32,
+      "speaker": "massie",
+      "en": "This crap's going to be sold on eBay—",
+      "zh": "這些玩意到時會上 eBay 賣——",
+      "dub": "這些玩意會上 eBay 賣。"
+    },
+    {
+      "start": 64.51,
+      "end": 65.05,
+      "speaker": "cotton",
+      "en": "What?",
+      "zh": "什麼？",
+      "dub": "啥？",
+      "openai_speed": 1.18
+    },
+    {
+      "start": 65.08,
+      "end": 66.62,
+      "speaker": "massie",
+      "en": "—pennies on the dollar in two years.",
+      "zh": "兩年後只剩零頭價。",
+      "dub": "兩年後剩零頭。",
+      "openai_speed": 1.27
+    },
+    {
+      "start": 66.64,
+      "end": 68.8,
+      "speaker": "massie",
+      "en": "And they're making a big deal about it.",
+      "zh": "他們現在卻大驚小怪。"
+    },
+    {
+      "start": 68.99,
+      "end": 69.78,
+      "speaker": "cotton",
+      "en": "You're kidding me.",
+      "zh": "你在開玩笑吧。",
+      "dub": "真假？",
+      "openai_speed": 1.23
+    },
+    {
+      "start": 69.82,
+      "end": 72.56,
+      "speaker": "massie",
+      "en": "China's going to make this stuff on their own.",
+      "zh": "中國自己就能做出這些東西。",
+      "dub": "中國自己就做得出來。"
+    },
+    {
+      "start": 72.76,
+      "end": 75.17,
+      "speaker": "massie",
+      "en": "I think it's all about nothing.",
+      "zh": "我覺得這根本是在小題大作。",
+      "dub": "我看是在小題大作。"
+    },
+    {
+      "start": 75.35,
+      "end": 76.07,
+      "speaker": "cotton",
+      "en": "You're kidding me.",
+      "zh": "你一定在開玩笑。",
+      "dub": "不會吧。",
+      "openai_speed": 1.18
+    },
+    {
+      "start": 76.22,
+      "end": 77.57,
+      "speaker": "massie",
+      "en": "No, I'm not kidding you.",
+      "zh": "不，我沒在開玩笑。",
+      "dub": "我沒開玩笑。"
+    },
+    {
+      "start": 77.66,
+      "end": 79.05,
+      "speaker": "massie",
+      "en": "You can't ban math.",
+      "zh": "數學是禁不了的。",
+      "dub": "數學禁不了。"
+    },
+    {
+      "start": 79.2,
+      "end": 80.34,
+      "speaker": "massie",
+      "en": "This is basic math.",
+      "zh": "這是基本的數學。",
+      "dub": "基本數學。"
+    },
+    {
+      "start": 80.4,
+      "end": 83.34,
+      "speaker": "massie",
+      "en": "AI. Our best open models come from China.",
+      "zh": "說到 AI，最好的開放模型都來自中國。",
+      "dub": "AI 最好的開放模型來自中國。"
+    },
+    {
+      "start": 83.44,
+      "end": 87.6,
+      "speaker": "massie",
+      "en": "This is all a bunch of crap, man.",
+      "zh": "這整件事，老兄，根本就是一堆鬼話。",
+      "dub": "老兄，這根本是一堆鬼話。"
+    },
+    {
+      "start": 87.9,
+      "end": 90.7,
+      "speaker": "cotton",
+      "en": "No, no, bro. AI can kill us all, right? Yes or no?",
+      "zh": "不是吧，老兄。AI 可能害死我們所有人，對不對？",
+      "dub": "不，AI 會害死大家吧？"
+    },
+    {
+      "start": 90.8,
+      "end": 91.35,
+      "speaker": "massie",
+      "en": "No.",
+      "zh": "不會。",
+      "dub": "不。",
+      "openai_speed": 1.18
+    },
+    {
+      "start": 91.68,
+      "end": 94.28,
+      "speaker": "cotton",
+      "en": "You don't think AI is an extinction-level type thing,",
+      "zh": "你不覺得 AI 可能讓人類滅絕，",
+      "dub": "AI 可能讓人類滅絕吧？"
+    },
+    {
+      "start": 94.3,
+      "end": 96.36,
+      "speaker": "cotton",
+      "en": "if they get smarter than us?",
+      "zh": "如果它變得比人類還聰明的話？",
+      "dub": "如果它比人類還聰明。"
+    },
+    {
+      "start": 96.52,
+      "end": 101.75,
+      "speaker": "massie",
+      "en": "That's what some of the AI CEOs want you to think, so that you can't have it at your house.",
+      "zh": "有些 AI 公司執行長想讓你這樣以為，好讓你沒辦法在家用 AI。",
+      "dub": "有些 AI 公司執行長想讓你這樣想，讓你在家不能用 AI。"
+    },
+    {
+      "start": 101.84,
+      "end": 103.5,
+      "speaker": "massie",
+      "en": "They want to keep it on their servers.",
+      "zh": "他們想把 AI 留在自家的伺服器上。",
+      "dub": "只留在自家伺服器。",
+      "openai_speed": 1.25
+    },
+    {
+      "start": 103.86,
+      "end": 110.13,
+      "speaker": "massie",
+      "en": "This is all about trying to maintain power among a limited set of people.",
+      "zh": "這整件事就是想把權力維持在少數人手裡。"
+    },
+    {
+      "start": 110.13,
+      "end": 113.52,
+      "speaker": "massie",
+      "en": "This is not about some export scandal.",
+      "zh": "這跟什麼出口醜聞無關。"
+    },
+    {
+      "start": 113.98,
+      "end": 115.29,
+      "speaker": "cotton",
+      "en": "You don't care about the Jensen thing?",
+      "zh": "你不在意黃仁勳這件事？",
+      "dub": "你不在意黃仁勳？",
+      "openai_speed": 1.22
+    },
+    {
+      "start": 116.06,
+      "end": 117.08,
+      "speaker": "massie",
+      "en": "I think it's all… I care.",
+      "zh": "我覺得這全是……我在意。",
+      "dub": "我在意。"
+    },
+    {
+      "start": 117.14,
+      "end": 119.8,
+      "speaker": "massie",
+      "en": "I think people are wasting a lot of time on it.",
+      "zh": "我覺得大家在這上面浪費了太多時間。",
+      "dub": "大家在這上面浪費太多時間。"
+    },
+    {
+      "start": 119.82,
+      "end": 120.82,
+      "speaker": "cotton",
+      "en": "Wasting time?",
+      "zh": "浪費時間？",
+      "dub": "浪費時間？",
+      "openai_speed": 1.2
+    },
+    {
+      "start": 121.08,
+      "end": 122.06,
+      "speaker": "massie",
+      "en": "They're wasting time.",
+      "zh": "他們在浪費時間。",
+      "dub": "浪費時間。",
+      "openai_speed": 1.23
+    },
+    {
+      "start": 122.36,
+      "end": 125.58,
+      "speaker": "cotton",
+      "en": "No. I disagree with you, like, maybe 100 percent.",
+      "zh": "不，我幾乎百分之百不同意你。",
+      "dub": "不，我幾乎完全不同意。",
+      "openai_tone": "Disagree openly but conversationally, with firm emphasis on the last phrase."
+    },
+    {
+      "start": 125.58,
+      "end": 126.44,
+      "speaker": "massie",
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 126.68,
+      "end": 130.69,
+      "speaker": "cotton",
+      "en": "I think it's huge, and I think that AI is massive.",
+      "zh": "我覺得這件事很重大，AI 的影響也非常大。"
+    },
+    {
+      "start": 131.03,
+      "end": 132.42,
+      "speaker": "cotton",
+      "en": "I agree with you. No, actually…",
+      "zh": "我同意你。等等，其實……",
+      "dub": "我同意。等等。"
+    },
+    {
+      "start": 132.42,
+      "end": 135.36,
+      "speaker": "massie",
+      "en": "Do you know I spent six years at the MIT AI lab?",
+      "zh": "你知道我在麻省理工學院的 AI 實驗室待了六年嗎？",
+      "dub": "我在麻省理工的 AI 實驗室待了六年。",
+      "openai_speed": 1.17
+    },
+    {
+      "start": 135.44,
+      "end": 135.94,
+      "speaker": "cotton",
+      "en": "Oh, no.",
+      "zh": "喔，不知道。",
+      "dub": "不知道。",
+      "openai_speed": 1.18
+    },
+    {
+      "start": 136.76,
+      "end": 139.43,
+      "speaker": "cotton",
+      "en": "So you know AI, and you don't think it's a threat.",
+      "zh": "所以你懂 AI，也不覺得它是威脅。",
+      "dub": "你懂人工智慧，也不覺得有威脅。"
+    },
+    {
+      "start": 139.43,
+      "end": 141.22,
+      "speaker": "cotton",
+      "en": "Okay. Well, that is reassuring, I guess.",
+      "zh": "好吧，這樣大概讓人安心一點。",
+      "dub": "那我大概放心一點了。",
+      "openai_tone": "A wry aside with a mild, skeptical lift on the final phrase."
+    },
+    {
+      "start": 141.4,
+      "end": 143.24,
+      "speaker": "massie",
+      "en": "It's like this. Is fire a threat?",
+      "zh": "這麼說吧，火是威脅嗎？",
+      "dub": "火是威脅嗎？"
+    },
+    {
+      "start": 143.88,
+      "end": 144.16,
+      "speaker": "cotton",
+      "en": "Yeah.",
+      "zh": "是啊。",
+      "dub": ""
+    },
+    {
+      "start": 146.74,
+      "end": 152.56,
+      "speaker": "massie",
+      "en": "Because people are trying to treat AI like nuclear energy, okay?",
+      "zh": "因為人們試著把 AI 當作核能一樣看待。"
+    },
+    {
+      "start": 153.44,
+      "end": 157.56,
+      "speaker": "massie",
+      "en": "It's something that only governments should use, and it could kill us all, or…",
+      "zh": "他們說，AI 應該只有政府能用，可能害死所有人，"
+    },
+    {
+      "start": 157.56,
+      "end": 161.04,
+      "speaker": "massie",
+      "en": "it could do wonderful things for us all, but government's got to control it.",
+      "zh": "也能造福所有人，總之一定得由政府掌控。",
+      "dub": "也能造福大家，但一定要政府掌控。"
+    },
+    {
+      "start": 161.04,
+      "end": 164.0,
+      "speaker": "massie",
+      "en": "AI is more like fire or math.",
+      "zh": "AI 更像火，或者數學。",
+      "dub": "AI 更像火，或者數學。",
+      "openai_tone": "Analogy stated clearly with a small pause before \"或者數學\"."
+    },
+    {
+      "start": 164.82,
+      "end": 167.28,
+      "speaker": "massie",
+      "en": "Can fire burn your house down? Yeah.",
+      "zh": "火能燒掉你的房子嗎？能。",
+      "dub": "火能燒掉房子嗎？能。"
+    },
+    {
+      "start": 167.98,
+      "end": 170.84,
+      "speaker": "massie",
+      "en": "Should we keep people from putting it in their fireplaces?",
+      "zh": "那我們該禁止大家在壁爐裡生火嗎？",
+      "dub": "那該禁止大家在壁爐生火嗎？"
+    },
+    {
+      "start": 170.84,
+      "end": 171.62,
+      "speaker": "cotton",
+      "en": "I think AI…",
+      "zh": "我覺得 AI……",
+      "dub": ""
+    },
+    {
+      "start": 171.62,
+      "end": 172.18,
+      "speaker": "massie",
+      "en": "In their stoves?",
+      "zh": "爐子也不行嗎？",
+      "dub": "爐子呢？",
+      "openai_speed": 1.18
+    },
+    {
+      "start": 172.3,
+      "end": 174.32,
+      "speaker": "cotton",
+      "en": "AI is a bit more dangerous than a fireplace.",
+      "zh": "AI 比壁爐危險一點。",
+      "dub": "AI 比壁爐危險一點。"
+    },
+    {
+      "start": 174.66,
+      "end": 178.36,
+      "speaker": "cotton",
+      "en": "And I think that if we were helping China, our adversary…",
+      "zh": "而且如果我們是在幫助中國這個對手……",
+      "dub": "而且如果我們在幫中國這個對手……"
+    },
+    {
+      "start": 178.36,
+      "end": 182.09,
+      "speaker": "massie",
+      "en": "You sound like somebody who's like, “Books are dangerous.”",
+      "zh": "你聽起來像那些說「書很危險」的人。"
+    },
+    {
+      "start": 182.09,
+      "end": 185.18,
+      "speaker": "massie",
+      "en": "A few centuries ago there were people like that who said…",
+      "zh": "幾百年前也有這樣的人，他們說……"
+    },
+    {
+      "start": 185.18,
+      "end": 187.95,
+      "speaker": "massie",
+      "en": "“Books are dangerous. Knowledge is dangerous.”",
+      "zh": "「書很危險，知識也很危險。」"
+    },
+    {
+      "start": 187.95,
+      "end": 189.64,
+      "speaker": "massie",
+      "en": "“Oh, the Bible is dangerous.”",
+      "zh": "「喔，《聖經》也很危險。」",
+      "dub": "《聖經》也很危險。"
+    },
+    {
+      "start": 189.64,
+      "end": 194.3,
+      "speaker": "massie",
+      "en": "“We can't print copies of the Bible. That'll… That'll ruin society.”",
+      "zh": "「我們不能印《聖經》。那樣會毀了社會。」"
+    },
+    {
+      "start": 194.3,
+      "end": 196.2,
+      "speaker": "massie",
+      "en": "Really? “We gotta keep it with the Pope.”",
+      "zh": "真的嗎？「只能讓教宗保管。」",
+      "dub": "只能由教宗保管。",
+      "openai_speed": 1.23
+    },
+    {
+      "start": 196.38,
+      "end": 197.26,
+      "speaker": "cotton",
+      "en": "Is that what I'm like?",
+      "zh": "我像那樣嗎？",
+      "dub": "像嗎？",
+      "openai_speed": 1.18
+    },
+    {
+      "start": 197.26,
+      "end": 199.3,
+      "speaker": "massie",
+      "en": "“The books, the books. No, we can't have books.”",
+      "zh": "「書、書。我們才不能讓大家有書。」",
+      "dub": "書、書，不能有書。",
+      "openai_speed": 1.22
+    },
+    {
+      "start": 199.4,
+      "end": 200.86,
+      "speaker": "cotton",
+      "en": "Am I tinfoil hat?",
+      "zh": "我像個戴錫箔帽的陰謀論者嗎？",
+      "dub": "我像陰謀論者？",
+      "openai_tone": "Playful, self-deprecating question."
+    },
+    {
+      "start": 201.08,
+      "end": 207.14,
+      "speaker": "massie",
+      "en": "No, you’re just like this human element that’s always existed that’s afraid of progress.",
+      "zh": "不，你只是表現出人性中一直存在的那一面，害怕進步。",
+      "dub": "不，人性一直有怕進步的一面。"
+    },
+    {
+      "start": 207.94,
+      "end": 208.48,
+      "speaker": "cotton",
+      "en": "Okay.",
+      "zh": "喔。",
+      "dub": "喔。",
+      "openai_tone": "Quick, thoughtful acknowledgment.",
+      "openai_speed": 1.18
+    },
+    {
+      "start": 208.54,
+      "end": 214.42,
+      "speaker": "massie",
+      "en": "And, and, and, uh, susceptible to people who don’t have your best interests in mind,",
+      "zh": "也容易受那些不替你著想的人影響，",
+      "dub": "也容易受那些不替你著想的人影響。"
+    },
+    {
+      "start": 214.42,
+      "end": 218.86,
+      "speaker": "massie",
+      "en": "who say, “Hmm… This stuff’s too strong for you. This is too much knowledge.”",
+      "zh": "他們會說：「嗯，這東西對你太強了。你不該懂這麼多。」",
+      "dub": "他們會說，這東西太強，你不該懂這麼多。",
+      "openai_tone": "Matter-of-fact setup, then a slightly wry imitation of the quoted warning."
+    },
+    {
+      "start": 218.86,
+      "end": 222.46,
+      "speaker": "cotton",
+      "en": "But, but… AI aside, if the biggest company…",
+      "zh": "可是……先不談 AI，如果那家最大的公司……",
+      "dub": "先不談人工智慧，如果那家最大公司……",
+      "openai_tone": "Genuine follow-up with a trailing cadence."
+    },
+    {
+      "start": 222.46,
+      "end": 226.83,
+      "speaker": "massie",
+      "en": "It’s like… it’s such a joke to think you’re gonna keep China from",
+      "zh": "以為能擋住中國，這想法太可笑了。",
+      "dub": "以為能擋住中國，太可笑了。",
+      "openai_tone": "Emphatic skepticism, conversational volume."
+    },
+    {
+      "start": 226.83,
+      "end": 230.16,
+      "speaker": "massie",
+      "en": "developing AI as good as ours. It’s a joke.",
+      "zh": "想阻止他們做出跟我們一樣好的 AI？真是笑話。",
+      "dub": "阻止中國做出同水準的人工智慧？笑話。"
+    },
+    {
+      "start": 230.28,
+      "end": 232.3,
+      "speaker": "cotton",
+      "en": "Yeah, but if the biggest company in America…",
+      "zh": "對，但如果是美國最大的公司……",
+      "dub": "但如果那是美國最大的公司……"
+    },
+    {
+      "start": 232.3,
+      "end": 233.92,
+      "speaker": "massie",
+      "en": "Are their brains any smaller than ours?",
+      "zh": "他們的腦袋比我們小嗎？",
+      "dub": "他們腦袋比我們小嗎？",
+      "openai_tone": "Pointed rhetorical question."
+    },
+    {
+      "start": 234.02,
+      "end": 235.9,
+      "speaker": "cotton",
+      "en": "I’m not sure about the science. Probably not.",
+      "zh": "科學上我不清楚，應該沒有吧。",
+      "dub": "我不懂科學。大概沒吧。",
+      "openai_tone": "Dry humor with a short beat before the answer."
+    },
+    {
+      "start": 235.9,
+      "end": 239.08,
+      "speaker": "massie",
+      "en": "No, and there’s more of them. And they study math in school.",
+      "zh": "沒有。他們人更多，也在學校上數學課。"
+    },
+    {
+      "start": 239.46,
+      "end": 245.34,
+      "speaker": "cotton",
+      "en": "If the biggest company in America is secretly selling things,",
+      "zh": "如果美國最大的公司暗中賣東西，"
+    },
+    {
+      "start": 245.34,
+      "end": 249.42,
+      "speaker": "cotton",
+      "en": "let’s just take AI out of it, to our adversary that helps them in some way,",
+      "zh": "先不談 AI，賣給我們的對手，還讓對方受益，",
+      "dub": "先不談人工智慧。賣給對手，還讓對方受益。"
+    },
+    {
+      "start": 249.42,
+      "end": 254.0,
+      "speaker": "cotton",
+      "en": "and we don’t know about it as a society, is that not a bad thing?",
+      "zh": "而社會大眾毫不知情，這難道不是壞事嗎？",
+      "dub": "社會大眾卻毫不知情，這難道不是壞事嗎？",
+      "openai_tone": "Serious, rising question on the last clause."
+    },
+    {
+      "start": 254.46,
+      "end": 255.72,
+      "speaker": "cotton",
+      "en": "You don’t think that’s a bad thing?",
+      "zh": "你不覺得這樣不好嗎？",
+      "dub": "你不覺得不妥？",
+      "openai_tone": "Brief, incredulous question."
+    },
+    {
+      "start": 255.72,
+      "end": 259.92,
+      "speaker": "massie",
+      "en": "You sound totally brainwashed. Break out of it. Break out of it.",
+      "zh": "你聽起來像是被徹底洗腦了。醒醒吧，醒醒吧。",
+      "dub": "你像是被徹底洗腦了。醒醒吧，醒醒吧。",
+      "openai_tone": "Blunt and animated. Clearly separate the repeated phrase."
+    },
+    {
+      "start": 259.92,
+      "end": 263.34,
+      "speaker": "massie",
+      "en": "It’s the CEOs and it’s the government that’s playing you",
+      "zh": "企業執行長和政府在耍你，",
+      "dub": "企業執行長和政府在耍你。"
+    },
+    {
+      "start": 263.34,
+      "end": 266.72,
+      "speaker": "massie",
+      "en": "so that you won’t get the knowledge that they have.",
+      "zh": "好讓你接觸不到他們掌握的知識。"
+    },
+    {
+      "start": 267.0,
+      "end": 268.76,
+      "speaker": "massie",
+      "en": "They want to keep it for themselves.",
+      "zh": "他們想自己獨占。"
+    },
+    {
+      "start": 268.76,
+      "end": 272.48,
+      "speaker": "massie",
+      "en": "It’s not about keeping it from China, it’s about keeping it from you.",
+      "zh": "他們防的不是中國，而是你。",
+      "dub": "他們防的不是中國，是你。",
+      "openai_tone": "Firm, place a slight emphasis on the last word."
+    },
+    {
+      "start": 273.26,
+      "end": 277.35,
+      "speaker": "massie",
+      "en": "If they have the right to keep Jensen Huang from selling chips",
+      "zh": "要是他們有權不准黃仁勳賣晶片，"
+    },
+    {
+      "start": 277.35,
+      "end": 280.18,
+      "speaker": "massie",
+      "en": "to anybody they want, then they’re gonna keep…",
+      "zh": "想擋誰就擋誰，那他們接著就會……",
+      "dub": "想擋誰就擋誰，那接著……"
+    },
+    {
+      "start": 280.18,
+      "end": 283.79,
+      "speaker": "massie",
+      "en": "Eventually, they’re gonna try to keep it from you being able to use it",
+      "zh": "到最後，他們會想辦法限制你使用這項技術，",
+      "dub": "最後他們會限制你使用這項技術。"
+    },
+    {
+      "start": 283.79,
+      "end": 285.68,
+      "speaker": "massie",
+      "en": "anywhere but on their servers.",
+      "zh": "讓你只能在他們的伺服器上使用。",
+      "dub": "只能在他們的伺服器上用。"
+    },
+    {
+      "start": 285.98,
+      "end": 287.5,
+      "speaker": "cotton",
+      "en": "I agree with that power dynamic.",
+      "zh": "你說的權力關係，我同意。",
+      "dub": "權力那點，我同意。",
+      "openai_tone": "Sincere acknowledgment, a calmer pivot.",
+      "openai_speed": 1.25
+    },
+    {
+      "start": 287.5,
+      "end": 289.48,
+      "speaker": "cotton",
+      "en": "I think they’re keeping a lot from us. I think…",
+      "zh": "我覺得他們扣住了很多東西，不給我們。我想……",
+      "dub": "他們確實扣住了不少東西。"
+    },
+    {
+      "start": 289.48,
+      "end": 291.24,
+      "speaker": "massie",
+      "en": "I gotta do some other stuff.",
+      "zh": "我得先去處理點別的事。",
+      "dub": "我得先去處理點事。",
+      "openai_tone": "Polite hurry as the conversation closes."
+    },
+    {
+      "start": 291.36,
+      "end": 293.62,
+      "speaker": "cotton",
+      "en": "Yeah, you go. Hey, I appreciate your time, man.",
+      "zh": "好，你先忙。嘿，謝謝你抽空，老兄。",
+      "dub": "好，謝謝你抽空。",
+      "openai_tone": "Friendly, winding down."
+    },
+    {
+      "start": 293.62,
+      "end": 294.48,
+      "speaker": "massie",
+      "en": "Always.",
+      "zh": "隨時都可以。",
+      "dub": "隨時。",
+      "openai_tone": "Very short, friendly acknowledgment.",
+      "openai_speed": 1.38
+    },
+    {
+      "start": 294.48,
+      "end": 295.88,
+      "speaker": "cotton",
+      "en": "I’m gonna think about what you said.",
+      "zh": "我會想想你說的話。",
+      "dub": "我會想想你說的。"
+    },
+    {
+      "start": 295.98,
+      "end": 297.38,
+      "speaker": "cotton",
+      "en": "The left-handed handshake.",
+      "zh": "用左手握手啊。",
+      "dub": "左手握手啊。",
+      "openai_tone": "Light and amused."
+    },
+    {
+      "start": 297.74,
+      "end": 298.76,
+      "speaker": "cotton",
+      "en": "All right. See you, mate.",
+      "zh": "好，回頭見，老兄。",
+      "dub": "好，再見！",
+      "openai_tone": "Fast, easygoing goodbye."
+    }
+  ]
+}

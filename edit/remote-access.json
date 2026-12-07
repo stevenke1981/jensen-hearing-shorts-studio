@@ -1,0 +1,109 @@
+{
+  "source_start": 7377.15,
+  "source_end": 7419.86,
+  "title_lines": [
+    "遠端使用輝達晶片",
+    "和實際持有差在哪"
+  ],
+  "highlights": {
+    "遠端使用": "yellow",
+    "差在哪": "red"
+  },
+  "eyebrow": "美國參議院聽證｜2026.12.03",
+  "credit": "影片來源　C-SPAN",
+  "voices": {
+    "britt": "Microsoft Yating",
+    "huang": "Microsoft Zhiwei",
+    "chair": "Microsoft Zhiwei"
+  },
+  "cues": [
+    {
+      "start": 0.13,
+      "end": 1.89,
+      "speaker": "britt",
+      "en": "So let's talk about remote access.",
+      "zh": "那就談談遠端存取。"
+    },
+    {
+      "start": 2.59,
+      "end": 8.81,
+      "speaker": "britt",
+      "en": "If a Chinese company can remotely access advanced NVIDIA chips located in Singapore,",
+      "zh": "如果中國企業能遠端使用\n位於新加坡的輝達先進晶片，",
+      "dub": "如果中國企業能遠端使用位於新加坡的輝達先進晶片，"
+    },
+    {
+      "start": 9.17,
+      "end": 14.46,
+      "speaker": "britt",
+      "en": "is there a meaningful difference in AI capabilities that can develop",
+      "zh": "所能開發出的 AI 能力，",
+      "dub": "能發展出來的人工智慧能力，"
+    },
+    {
+      "start": 14.46,
+      "end": 17.13,
+      "speaker": "britt",
+      "en": "compared to physically possessing those chips?",
+      "zh": "與實際持有晶片會有明顯差異嗎？",
+      "dub": "跟實際持有有明顯差別嗎？"
+    },
+    {
+      "start": 17.25,
+      "end": 20.65,
+      "speaker": "britt",
+      "en": "So the remote access versus if they actually get them in their hand,",
+      "zh": "也就是說，遠端使用和實際拿到晶片，"
+    },
+    {
+      "start": 20.75,
+      "end": 23.91,
+      "speaker": "britt",
+      "en": "what is the difference that that would mean for an end user?",
+      "zh": "對終端使用者有什麼差別？"
+    },
+    {
+      "start": 25.25,
+      "end": 27.29,
+      "speaker": "huang",
+      "en": "There's largely no difference.",
+      "zh": "基本上沒有差別。"
+    },
+    {
+      "start": 27.59,
+      "end": 30.87,
+      "speaker": "huang",
+      "en": "Remote access is not a loophole of the last policy.",
+      "zh": "在上一套政策裡，\n遠端存取並非漏洞。",
+      "dub": "遠端存取並非舊政策的漏洞。"
+    },
+    {
+      "start": 30.97,
+      "end": 32.75,
+      "speaker": "huang",
+      "en": "It's a feature of the last policy.",
+      "zh": "那是先前政策原有的設計。",
+      "dub": "是原本的設計。"
+    },
+    {
+      "start": 33.17,
+      "end": 38.29,
+      "speaker": "huang",
+      "en": "The last policy is simply different than the current one, but the last policy had wisdom in it.",
+      "zh": "先前政策只是和現行不同，\n也有它的道理。",
+      "dub": "先前的政策只是和現行政策不同，也有它的道理。"
+    },
+    {
+      "start": 38.81,
+      "end": 42.47,
+      "speaker": "huang",
+      "en": "And so that's simply the last policy, and we complied with it fully.",
+      "zh": "先前政策就是這樣，我們完全遵守。"
+    }
+  ],
+  "openai_voices": {
+    "britt": "marin",
+    "huang": "cedar",
+    "chair": "ash"
+  }
+}

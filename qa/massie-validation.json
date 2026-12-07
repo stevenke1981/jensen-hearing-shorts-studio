@@ -1,0 +1,183 @@
+{
+  "technical_status": "PASS",
+  "environment": {
+    "platform": "Windows",
+    "python": "3.12.10",
+    "ffmpeg": "ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "source": {
+    "file": "source/massie/2026-12-02-tmz-thomas-massie-on-nvidia.mp4",
+    "sha256": "9a6e02533797cd20bd03a31ebd0f85bdcc191b31ccc8036c2fe8f0d26e30d5fb",
+    "publisher": "TMZ DC",
+    "watch": "https://www.tmz.com/watch/thomas-massie-blows-off-jensen-huang-controversey-12-02-2026/"
+  },
+  "transcription": {
+    "model": "gpt-transcribe",
+    "chunk_starts_seconds": [
+      0,
+      150.35
+    ],
+    "timing_reference": "OpenAI Whisper large-v3-turbo, Q5_0"
+  },
+  "subtitles": {
+    "same_grid_as_video": "PASS",
+    "bilingual_cues": {
+      "massie-tmz-interview": 116,
+      "massie-tmz-facebook": 13
+    },
+    "short_timestamps_match_source_offset": "PASS",
+    "09_original_keeps_existing_cues_and_timing": "PASS"
+  },
+  "audio_fit": {
+    "status": "PASS",
+    "backend": "OpenAI Realtime (zh-TW)",
+    "model": "gpt-realtime-2.1-mini",
+    "voices": {
+      "massie": "cedar",
+      "cotton": "ash"
+    },
+    "failed_cues": [],
+    "voiced_cues": 113,
+    "silent_cues": 3,
+    "cue_tone_overrides": 20,
+    "base_tempo": 1.12,
+    "cues_at_base_tempo": 86,
+    "max_tempo": 1.3,
+    "wav_sha256": "2debc4f8b9bd9fd02ba2c7f33d4d70690385e34a5b131f3f94c7a104c3dae20e"
+  },
+  "existing_hearing_graph_subtitles_and_voice_defaults": "PASS",
+  "outputs": [
+    {
+      "file": "delivery/07-massie-tmz-original.mp4",
+      "status": "PASS",
+      "source_start": 0.0,
+      "source_end": 302.357,
+      "video": "1280x720 H.264 yuv420p 30 fps",
+      "video_frames": 9071,
+      "video_duration_seconds": 302.366667,
+      "audio": "AAC 48 kHz, 2 ch",
+      "audio_duration_seconds": 302.357,
+      "loudness_lufs": -21.43,
+      "true_peak_dbtp": 0.07,
+      "faststart": true,
+      "full_decode": "PASS",
+      "full_decode_wall_seconds": 5.16,
+      "bytes": 103297693,
+      "sha256": "7dda83873879edbb19fce5b687b67bbfe97bdf276a0d65f16ae79824a6351563"
+    },
+    {
+      "file": "delivery/08-massie-tmz-mandarin.mp4",
+      "status": "PASS",
+      "source_start": 0.0,
+      "source_end": 302.357,
+      "video": "1280x720 H.264 yuv420p 30 fps",
+      "video_frames": 9071,
+      "video_duration_seconds": 302.366667,
+      "audio": "AAC 48 kHz, 1 ch",
+      "audio_duration_seconds": 302.357,
+      "loudness_lufs": -17.59,
+      "true_peak_dbtp": -1.8,
+      "faststart": true,
+      "full_decode": "PASS",
+      "full_decode_wall_seconds": 5.14,
+      "bytes": 101695168,
+      "sha256": "67b69a7af7d5a77f3706c9469cb5e6b2e033746ed8a011967520b002666f07d0"
+    },
+    {
+      "file": "delivery/09-massie-tmz-facebook-original.mp4",
+      "status": "PASS",
+      "source_start": 239.4,
+      "source_end": 285.85,
+      "video": "1080x1920 H.264 yuv420p 30 fps",
+      "video_frames": 1394,
+      "video_duration_seconds": 46.466667,
+      "audio": "AAC 48 kHz, 2 ch",
+      "audio_duration_seconds": 46.45,
+      "audio_source": "source/massie/2026-12-02-tmz-thomas-massie-on-nvidia.mp4",
+      "source_audio_correlation_at_zero_shift": 0.9999671045137867,
+      "compared_audio_samples_16khz_mono": 743200,
+      "loudness_lufs": -23.7,
+      "true_peak_dbtp": -3.83,
+      "faststart": true,
+      "full_decode": "PASS",
+      "full_decode_wall_seconds": 0.82,
+      "burned_subtitles_preserved_except_dub_label": "PASS",
+      "bytes": 15014361,
+      "sha256": "4430656dda655b02393a36593d4b23886f58e75363758d227b11e7a930fd63d5"
+    }
+  ],
+  "independent_review": {
+    "visual": {
+      "07": {
+        "score": 91,
+        "critical_defects": 0
+      },
+      "08": {
+        "score": 91,
+        "critical_defects": 0
+      },
+      "09": {
+        "score": 94,
+        "critical_defects": 0,
+        "phone_samples_seconds": [
+          3.2,
+          17.2,
+          35.8,
+          45.65
+        ],
+        "ai_dub_label_removed": "PASS"
+      }
+    },
+    "tempo_paired_samples": [
+      {
+        "cue": 1,
+        "voice": "cedar",
+        "api_speed": 1.0,
+        "before_sec": 2.74025,
+        "after_sec": 2.469875,
+        "effective_speed": 1.10947,
+        "pitch_before_hz": 123.08,
+        "pitch_after_hz": 125.0
+      },
+      {
+        "cue": 2,
+        "voice": "cedar",
+        "api_speed": 1.12,
+        "before_sec": 3.059188,
+        "after_sec": 2.748875,
+        "effective_speed": 1.11289,
+        "pitch_before_hz": 115.16,
+        "pitch_after_hz": 117.65
+      },
+      {
+        "cue": 3,
+        "voice": "cedar",
+        "api_speed": 1.12,
+        "before_sec": 3.2125,
+        "after_sec": 2.880375,
+        "effective_speed": 1.11531,
+        "pitch_before_hz": 111.11,
+        "pitch_after_hz": 114.29
+      },
+      {
+        "cue": 4,
+        "voice": "ash",
+        "api_speed": 1.12,
+        "before_sec": 2.493813,
+        "after_sec": 2.225188,
+        "effective_speed": 1.12072,
+        "pitch_before_hz": 93.02,
+        "pitch_after_hz": 96.39
+      }
+    ],
+    "voiced_windows": {
+      "08-massie-tmz-mandarin.mp4": {
+        "clipped_samples": 0,
+        "missed_windows": [],
+        "outside_timing_over_45ms_ms": 0.0
+      }
+    },
+    "facebook_app": "NOT_RUN",
+    "human_listen_through": "NOT_RUN"
+  }
+}

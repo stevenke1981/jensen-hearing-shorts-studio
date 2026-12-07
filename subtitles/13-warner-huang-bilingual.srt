@@ -1,0 +1,143 @@
+1
+00:00:00,080 --> 00:00:02,910
+華納: 您是執行長，
+最終責任在您，對吧？
+Warner: You would agree that, as CEO,
+the buck stops with you?
+
+2
+00:00:04,520 --> 00:00:08,070
+黃仁勳: 我會聽取建議，
+也仰賴很多人，但最終還是……
+Huang: I have the guidance, and I rely
+on many people, but ultimately—
+
+3
+00:00:08,340 --> 00:00:12,180
+華納: 是，我看過很多次您的簡報。
+Warner: Yes. And again, I've seen
+your presentations many times.
+
+4
+00:00:12,330 --> 00:00:14,200
+華納: 您是 AI 之王。
+Warner: You are the king of AI.
+
+5
+00:00:14,350 --> 00:00:19,210
+華納: 您曾說，有多達 60 人
+直接向您報告，這很不尋常。
+Warner: You made very clear you had
+an unusual 60 direct reports,
+
+6
+00:00:19,360 --> 00:00:25,330
+華納: 因為您希望隨時掌握
+輝達的所有情況。
+Warner: because you wanted to know
+everything going on at NVIDIA at all times.
+
+7
+00:00:25,380 --> 00:00:27,690
+華納: 這項紀錄
+相當了不起。
+Warner: There's a remarkable record,
+
+8
+00:00:27,690 --> 00:00:31,530
+華納: 但這也顯示，
+凡事最終都由您負責。
+Warner: but that all indicated
+that everything ends with you.
+
+9
+00:00:31,550 --> 00:00:36,590
+華納: 事實上，您被撤換時，
+市場反應也清楚反映了這一點。
+Warner: In fact, the market clearly
+reflected that when you were removed.
+
+10
+00:00:36,790 --> 00:00:40,340
+華納: 今早的陳述裡，
+有一點讓我注意到。
+Warner: One thing struck me
+in your statement this morning.
+
+11
+00:00:40,360 --> 00:00:45,800
+華納: 您今天的證詞省去了
+幾天前在眾議院說的一句話：
+Warner: You removed a line from your House
+testimony a couple of days earlier:
+
+12
+00:00:45,800 --> 00:00:48,890
+華納: 輝達遵守所有
+美國出口管制規定。
+Warner: that NVIDIA complied with
+all U.S. export controls.
+
+13
+00:00:48,910 --> 00:00:50,510
+華納: 您今天沒提到這句。
+Warner: You left that out today.
+
+14
+00:00:51,020 --> 00:00:55,400
+華納: 您現在願意承認，
+輝達曾違反這些規定嗎？
+Warner: Are you now willing to acknowledge
+that NVIDIA had violated those laws?
+
+15
+00:00:56,550 --> 00:00:57,560
+黃仁勳: 不，參議員。
+Huang: No, sir.
+
+16
+00:00:58,250 --> 00:01:00,020
+華納: 那您為什麼
+刪掉這句？
+Warner: Why did you take
+the sentence out then?
+
+17
+00:01:00,120 --> 00:01:04,330
+黃仁勳: 因為我有兩次機會
+發表開場陳述，
+Huang: Because I had two opportunities
+to give opening statements,
+
+18
+00:01:04,350 --> 00:01:08,430
+黃仁勳: 我想正好可以
+補充更多內容，所以……
+Huang: I thought it was a good opportunity
+to add more content. And so—
+
+19
+00:01:08,440 --> 00:01:12,460
+華納: 抱歉，我不會讓您用
+開場陳述來拖時間。
+Warner: Excuse me. I'm not going to let you
+filibuster your opening statement.
+
+20
+00:01:12,780 --> 00:01:18,270
+華納: 在眾議院，您明確說過，
+輝達遵守美國所有出口管制法規。
+Warner: In the House, you specifically said NVIDIA
+complied with all U.S. export control laws.
+
+21
+00:01:18,360 --> 00:01:23,140
+華納: 您今天省略這句話，
+這不是一件小事。
+Warner: It is more than a passing fancy
+that you omitted that today.
+
+22
+00:01:23,160 --> 00:01:24,730
+華納: 我們談下一題。
+Warner: Let's move on.

@@ -1,0 +1,868 @@
+{
+  "status": "PASS",
+  "source": {
+    "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+    "date": "2026-12-03",
+    "hearing": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+    "feed": "C-SPAN",
+    "feed_url": "https://www.youtube.com/watch?v=KHXsEA4Pg18",
+    "source_sha256": "1f7c192b104cb7f7c3345102478ad28399a2d8be89ee59c1fbaed14852d2abb3"
+  },
+  "source_range_seconds": [
+    9818.52,
+    9914.1
+  ],
+  "scope": "Cramer's continuous exchange on whether foreign sales would constrain U.S. supply and raise domestic prices, from his setup about Van Hollen's theory through his closing rebuttal and thanks.",
+  "attribution": "Van Hollen's explanation is introduced as a theory Cramer cites. Cramer's pricing question and Huang's economic and security arguments are attributed to their speakers.",
+  "public_transcript": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+  "senator_release": "https://www.cramer.senate.gov/news/press-releases/cramer-questions-reinstated-nvidia-ceo-huang-at-banking-hearing-on-national-security-us-export-controls",
+  "source_selection": {
+    "initial_candidate": "Dave McCormick question on Blackwell diversion",
+    "initial_candidate_visual_review": "FAIL: original feed macroblocking during the first cut and in both speakers' faces",
+    "download_retry": "Same C-SPAN YouTube original through Downloader 0.9.0, byte-identical to the existing 640×360 original",
+    "delivered_candidate": "Kevin Cramer question on overseas sales and domestic U.S. prices, from the same C-SPAN recording",
+    "visual_timeline_edit": "Continuous range of unretimed source frames with reframing only"
+  },
+  "transcription": {
+    "status": "PASS",
+    "source": {
+      "feed": "C-SPAN",
+      "file": "D:/jensenhuang/Nvidia CEO Jensen Huang Testifies before U.S. Senate.mp4",
+      "source_start_s": 9818.52,
+      "source_end_s": 9914.1,
+      "duration_s": 95.58
+    },
+    "recognition": {
+      "model": "OpenAI Whisper large-v3-turbo q5_0",
+      "runtime": "local whisper.cpp x64, CPU",
+      "threads": 8,
+      "external_speech_calls": 0,
+      "source_sample_rate_hz": 16000,
+      "original_pcm_frames": 1529280,
+      "elapsed_s": 34.31089,
+      "segments": 26,
+      "exact_cut_raw_files": [
+        "cramer-9818.52-9914.10.wav",
+        "cramer-9818.52-9914.10.json",
+        "cramer-9818.52-9914.10.srt",
+        "cramer-9818.52-9914.10.log"
+      ]
+    },
+    "boundary_review": {
+      "first_complete_utterance": "I do want to elaborate a little bit.",
+      "last_complete_utterance": "Thank you, Mr. Chairman.",
+      "preceding_silence_source_s": [
+        9818.2657,
+        9818.9432
+      ],
+      "handoff_silence_source_s": [
+        9913.991,
+        9914.1415
+      ],
+      "raw_silence_threshold_db": -43,
+      "timing_proof": "cramer-boundary-scan.log",
+      "cross_checks": [
+        "../visual/fallback-cramer-head.json",
+        "../visual/fallback-cramer-end.json",
+        "../visual/fallback-cramer-handoff.json",
+        "../visual/fallback-cramer-9778.json",
+        "../visual/fallback-cramer-9847.json"
+      ],
+      "method": "Exact-cut local recognition, overlapping source audio windows, FFmpeg silence thresholds and the published hearing transcript."
+    },
+    "cues": {
+      "file": "cramer-cues.json",
+      "sha256": "7ce1bc7cb153ca275667982d5d50239b666b53b09e4add0ac4f078f51c74e3b8",
+      "count": 34,
+      "speaker_counts": {
+        "cramer": 17,
+        "huang": 17
+      },
+      "first_display_s": 0.22,
+      "last_display_s": 95.56,
+      "nonoverlap": true,
+      "bold_news_920px": {
+        "zh": {
+          "font_sizes": [
+            61,
+            65
+          ],
+          "max_width_px": 917.44,
+          "max_lines": 2
+        },
+        "en": {
+          "font_sizes": [
+            37,
+            40
+          ],
+          "max_width_px": 918.84,
+          "max_lines": 2
+        }
+      },
+      "proof_ass": "cramer-layout-check.ass",
+      "focus_intervals": {
+        "cramer_shortage_price_question": [
+          26.53,
+          43.13
+        ],
+        "huang_initial_denial_and_us_first": [
+          43.28,
+          49.4
+        ],
+        "huang_cost_and_volume_argument": [
+          53.66,
+          66.44
+        ],
+        "cramer_china_competition_reply": [
+          90.36,
+          94.58
+        ]
+      }
+    },
+    "wording_checks": [
+      "Cramer attributes the relationship and priority-supply hypothesis to Senator Van Hollen, repeats whether it is true, and frames deliberate scarcity and higher prices as his own question.",
+      "Huang rejects that scenario and says U.S. companies receive products first. He links foreign sales, larger volume and lower amortized cost. His subsequent statements on technology, jobs, manufacturing and national security are captioned under his name.",
+      "Cramer’s closing statement claims technology sales to China strengthen Chinese ability to compete with the United States. The subtitle keeps I think and assigns this argument to Cramer.",
+      "The exact local decode shortens the Van Hollen theory/suggestion hesitation in one phrase. The independent 9778s window and both published transcripts support retaining both formulations.",
+      "The exact local decode writes Alice Wong. The published spelling is Alice Huang and the approved Chinese name is 黃樂."
+    ],
+    "sources": [
+      "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+      "https://longscribe.com/transcripts/jensen-huang-senate-banking-hearing-export-controls-december-3-2026",
+      "https://www.cramer.senate.gov/news/press-releases/cramer-questions-reinstated-nvidia-ceo-huang-at-banking-hearing-on-national-security-us-export-controls"
+    ]
+  },
+  "transcription_work_directory": ".work/senate-22/audio",
+  "transcription_model_sha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+  "speaker_colors": {
+    "cramer": "#FFE08A",
+    "huang": "#89F1DC"
+  },
+  "framing": {
+    "base": {
+      "zoom": 1.285,
+      "center_x": 0.53,
+      "center_y": 0.0
+    },
+    "punch_ins": [
+      {
+        "start": 43.2,
+        "end": 77.59,
+        "zoom": 2.04,
+        "center_x": 0.247,
+        "center_y": 0.308,
+        "push_in_seconds": 0.55
+      }
+    ],
+    "speaker_position": "Huang is on the left in the original two-person view; the source later cuts to a centered shot of him and then back to Cramer."
+  },
+  "focus_cards": [
+    {
+      "start": 27.3,
+      "end": 42.85,
+      "text": "海外賣更多晶片\n美國價格會升高？",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 46.0,
+      "end": 53.7,
+      "text": "黃仁勳稱\n優先供應美國企業"
+    },
+    {
+      "start": 57.75,
+      "end": 70.15,
+      "text": "他主張擴大銷量\n能降低分攤成本",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    },
+    {
+      "start": 78.95,
+      "end": 89.5,
+      "text": "黃仁勳稱出口\n有助美國就業與製造"
+    },
+    {
+      "start": 91.0,
+      "end": 95.38,
+      "text": "克雷默反駁\n對中出口讓中國更能競爭"
+    }
+  ],
+  "technical_checks": {
+    "status": "PASS",
+    "source_file_sha256_matches_metadata": "PASS",
+    "source_pcm_zero_shift_correlation": 0.9999336,
+    "pcm_samples_compared_16khz_mono": 1529280,
+    "audio_is_original_continuous_source": "PASS",
+    "full_decode": "PASS",
+    "faststart": "PASS",
+    "picture": "1080×1920 H.264 yuv420p 30fps",
+    "audio": "48 kHz stereo AAC",
+    "output_frames": 2867,
+    "source_duration_seconds": 95.58,
+    "video_duration_seconds": 95.566667,
+    "audio_duration_seconds": 95.58,
+    "audio_video_length_difference_seconds": -0.013333,
+    "bilingual_cues": 34,
+    "srt_matches_ass_text_grid_and_speaker_style": "PASS",
+    "speaker_color_pixel_evidence": {
+      "Cramer asks about domestic prices": {
+        "seconds": 37.2,
+        "speaker": "cramer",
+        "zh": {
+          "cramer": 1803,
+          "huang": 0
+        },
+        "en": {
+          "cramer": 1098,
+          "huang": 0
+        }
+      },
+      "Huang on supplying American firms": {
+        "seconds": 48.2,
+        "speaker": "huang",
+        "zh": {
+          "cramer": 0,
+          "huang": 1518
+        },
+        "en": {
+          "cramer": 0,
+          "huang": 961
+        }
+      },
+      "Huang on lowering amortized cost": {
+        "seconds": 66.0,
+        "speaker": "huang",
+        "zh": {
+          "cramer": 0,
+          "huang": 1850
+        },
+        "en": {
+          "cramer": 0,
+          "huang": 1037
+        }
+      },
+      "The original cuts to Huang alone": {
+        "seconds": 80.5,
+        "speaker": "huang",
+        "zh": {
+          "cramer": 0,
+          "huang": 1439
+        },
+        "en": {
+          "cramer": 0,
+          "huang": 1006
+        }
+      },
+      "Cramer closes with a rebuttal": {
+        "seconds": 93.4,
+        "speaker": "cramer",
+        "zh": {
+          "cramer": 2457,
+          "huang": 0
+        },
+        "en": {
+          "cramer": 952,
+          "huang": 0
+        }
+      }
+    },
+    "animated_focus_cards": 5,
+    "all_cards_have_ass_animation": "PASS",
+    "pure_text_credit": "PASS",
+    "no_orange_header_panel": "PASS",
+    "strong_orange_fraction_maximum_in_header": 0.0,
+    "preview_frame_times_seconds": [
+      37.2,
+      43.47,
+      48.2,
+      66.0,
+      80.5,
+      93.4
+    ],
+    "mp4_sha256": "09191dbd432ea8507bb5fe64da749e26707cf3e5985b08f8e0b1a0cd7eaad458",
+    "mp4_bytes": 18781056
+  },
+  "motion_checks": {
+    "status": "PASS",
+    "checked_mp4_sha256": "09191dbd432ea8507bb5fe64da749e26707cf3e5985b08f8e0b1a0cd7eaad458",
+    "samples": [
+      {
+        "push": 1,
+        "stage": "before",
+        "at_seconds": 43.133,
+        "correlation": {
+          "expected": 0.9972,
+          "base": 0.9972,
+          "close": -0.0114
+        }
+      },
+      {
+        "push": 1,
+        "stage": "during",
+        "at_seconds": 43.467,
+        "correlation": {
+          "expected": 0.9859,
+          "base": 0.0667,
+          "close": 0.1076
+        }
+      },
+      {
+        "push": 1,
+        "stage": "settled",
+        "at_seconds": 44.1,
+        "correlation": {
+          "expected": 0.9693,
+          "base": -0.0242,
+          "close": 0.9693
+        }
+      },
+      {
+        "push": 1,
+        "stage": "returned",
+        "at_seconds": 77.633,
+        "correlation": {
+          "expected": 0.9968,
+          "base": 0.9968,
+          "close": 0.0016
+        }
+      },
+      {
+        "push": 1,
+        "stage": "ending_wide",
+        "at_seconds": 95.533,
+        "correlation": {
+          "expected": 0.9976,
+          "base": 0.9976,
+          "close": 0.0324
+        }
+      }
+    ]
+  },
+  "independent_mobile_review": {
+    "status": "PASS",
+    "checked_mp4_sha256": "09191dbd432ea8507bb5fe64da749e26707cf3e5985b08f8e0b1a0cd7eaad458",
+    "cut_seconds": 95.58,
+    "mp4_duration_seconds": 95.58,
+    "source_range_seconds": [
+      9818.52,
+      9914.1
+    ],
+    "native_source_cuts_seconds": [
+      9896.133333333,
+      9909.633333333
+    ],
+    "sample_frame_count": 99,
+    "sample_groups": {
+      "opening-tail": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/opening-tail.jpg",
+        "frame_indices": [
+          0,
+          23,
+          38,
+          1335,
+          2853,
+          2866
+        ],
+        "times_seconds": [
+          0.0,
+          0.767,
+          1.267,
+          44.5,
+          95.1,
+          95.533
+        ]
+      },
+      "long-captions": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/long-captions.jpg",
+        "frame_indices": [
+          1794,
+          1064,
+          1212,
+          124,
+          2799
+        ],
+        "times_seconds": [
+          59.8,
+          35.467,
+          40.4,
+          4.133,
+          93.3
+        ]
+      },
+      "targeted-review": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/targeted-review.jpg",
+        "frame_indices": [
+          315,
+          641,
+          1035,
+          2328,
+          2718,
+          2866
+        ],
+        "times_seconds": [
+          10.5,
+          21.367,
+          34.5,
+          77.6,
+          90.6,
+          95.533
+        ]
+      },
+      "card-1": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/card-1.jpg",
+        "frame_indices": [
+          817,
+          821,
+          1053,
+          1284,
+          1286
+        ],
+        "times_seconds": [
+          27.233,
+          27.367,
+          35.1,
+          42.8,
+          42.867
+        ]
+      },
+      "card-2": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/card-2.jpg",
+        "frame_indices": [
+          1378,
+          1382,
+          1496,
+          1610,
+          1611
+        ],
+        "times_seconds": [
+          45.933,
+          46.067,
+          49.867,
+          53.667,
+          53.7
+        ]
+      },
+      "card-3": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/card-3.jpg",
+        "frame_indices": [
+          1731,
+          1735,
+          1919,
+          2103,
+          2105
+        ],
+        "times_seconds": [
+          57.7,
+          57.833,
+          63.967,
+          70.1,
+          70.167
+        ]
+      },
+      "card-4": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/card-4.jpg",
+        "frame_indices": [
+          2367,
+          2371,
+          2527,
+          2684,
+          2685
+        ],
+        "times_seconds": [
+          78.9,
+          79.033,
+          84.233,
+          89.467,
+          89.5
+        ]
+      },
+      "card-5": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/card-5.jpg",
+        "frame_indices": [
+          2728,
+          2732,
+          2796,
+          2860,
+          2862
+        ],
+        "times_seconds": [
+          90.933,
+          91.067,
+          93.2,
+          95.333,
+          95.4
+        ]
+      },
+      "push-1": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/push-1.jpg",
+        "frame_indices": [
+          1295,
+          1301,
+          1307,
+          1314,
+          2327,
+          2328
+        ],
+        "times_seconds": [
+          43.167,
+          43.367,
+          43.567,
+          43.8,
+          77.567,
+          77.6
+        ]
+      },
+      "native-huang-single": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/native-huang-single.jpg",
+        "frame_indices": [
+          2324,
+          2326,
+          2327,
+          2328,
+          2329,
+          2333
+        ],
+        "times_seconds": [
+          77.467,
+          77.533,
+          77.567,
+          77.6,
+          77.633,
+          77.767
+        ]
+      },
+      "native-cramer-single": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/native-cramer-single.jpg",
+        "frame_indices": [
+          2729,
+          2731,
+          2732,
+          2733,
+          2734,
+          2738
+        ],
+        "times_seconds": [
+          90.967,
+          91.033,
+          91.067,
+          91.1,
+          91.133,
+          91.267
+        ]
+      },
+      "hypothesis": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/hypothesis.jpg",
+        "frame_indices": [
+          124,
+          468,
+          948,
+          1064,
+          1212
+        ],
+        "times_seconds": [
+          4.133,
+          15.6,
+          31.6,
+          35.467,
+          40.4
+        ]
+      },
+      "economics": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/economics.jpg",
+        "frame_indices": [
+          1335,
+          1445,
+          1548,
+          1933,
+          2498,
+          2630
+        ],
+        "times_seconds": [
+          44.5,
+          48.167,
+          51.6,
+          64.433,
+          83.267,
+          87.667
+        ]
+      },
+      "close-positions": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/close-positions.jpg",
+        "frame_indices": [
+          2630,
+          2683,
+          2735,
+          2799,
+          2853,
+          2866
+        ],
+        "times_seconds": [
+          87.667,
+          89.433,
+          91.167,
+          93.3,
+          95.1,
+          95.533
+        ]
+      },
+      "distribution": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/distribution.jpg",
+        "frame_indices": [
+          158,
+          387,
+          731,
+          1333,
+          1949,
+          2566
+        ],
+        "times_seconds": [
+          5.267,
+          12.9,
+          24.367,
+          44.433,
+          64.967,
+          85.533
+        ]
+      },
+      "answer-hold": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/answer-hold.jpg",
+        "frame_indices": [
+          1451,
+          1596,
+          1771,
+          1936,
+          2081,
+          2256
+        ],
+        "times_seconds": [
+          48.367,
+          53.2,
+          59.033,
+          64.533,
+          69.367,
+          75.2
+        ]
+      },
+      "source-anchors-1": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/source-anchors-1.jpg",
+        "frame_indices": [
+          1116,
+          1305,
+          1446,
+          1980,
+          2415,
+          2802
+        ],
+        "times_seconds": [
+          37.2,
+          43.5,
+          48.2,
+          66.0,
+          80.5,
+          93.4
+        ]
+      },
+      "source-anchors-2": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/source-anchors-2.jpg",
+        "frame_indices": [
+          2866
+        ],
+        "times_seconds": [
+          95.533
+        ]
+      },
+      "grid-flags-1": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/grid-flags-1.jpg",
+        "frame_indices": [
+          2810,
+          1159,
+          2845,
+          2733,
+          2752,
+          2828
+        ],
+        "times_seconds": [
+          93.667,
+          38.633,
+          94.833,
+          91.1,
+          91.733,
+          94.267
+        ]
+      },
+      "grid-flags-2": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/grid-flags-2.jpg",
+        "frame_indices": [
+          141,
+          452,
+          11,
+          2772,
+          100,
+          709
+        ],
+        "times_seconds": [
+          4.7,
+          15.067,
+          0.367,
+          92.4,
+          3.333,
+          23.633
+        ]
+      },
+      "grid-flags-3": {
+        "evidence": ".work/senate-22/review/mobile-22-cramer-09191dbd/grid-flags-3.jpg",
+        "frame_indices": [
+          788,
+          2672,
+          1158,
+          1160,
+          2809,
+          2811
+        ],
+        "times_seconds": [
+          26.267,
+          89.067,
+          38.6,
+          38.667,
+          93.633,
+          93.7
+        ]
+      }
+    },
+    "method": "從受驗實檔獨立解碼並實看 99 張 360 × 640 手機畫格。",
+    "source_punch_in_windows_seconds": [
+      [
+        43.2,
+        77.59
+      ]
+    ],
+    "card_windows_seconds": [
+      [
+        27.3,
+        42.85
+      ],
+      [
+        46.0,
+        53.7
+      ],
+      [
+        57.75,
+        70.15
+      ],
+      [
+        78.95,
+        89.5
+      ],
+      [
+        91.0,
+        95.38
+      ]
+    ],
+    "criteria": [
+      {
+        "dimension": "構圖、視覺層級與取景",
+        "weight": 20,
+        "rating": 5,
+        "observation": "0.000 秒從左黃右克的原帶雙人畫面開場，近景與兩個原生單人鏡頭皆保留當前講者的髮頂、下巴和視線。深色底上兩行白／黃問句與人物畫面層級分明。",
+        "evidence": [
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/opening-tail.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/push-1.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/native-huang-single.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/native-cramer-single.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "字體、可讀性與資訊清楚度",
+        "weight": 15,
+        "rating": 4,
+        "observation": "四至近尾段的長繁中與英文都有辨識度，保留人名與冒號，文字無出界。59.800、35.467、40.400、4.133、93.300 秒涵蓋較長雙語段，84.233 秒『製／造業』的換行不夠自然，英文與片源字在手機尺寸較小。",
+        "evidence": [
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/long-captions.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/card-4.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/close-positions.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "配色、對比與影像",
+        "weight": 20,
+        "rating": 4,
+        "observation": "克雷默中英皆淡金，黃仁勳中英皆薄荷青。標題和黃／青題卡與深底明度區分清楚。640×360 原帶放大後面部細節仍偏軟，抽查未見影響臉部的異常區塊、破格或大面積色彩錯亂。",
+        "evidence": [
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/opening-tail.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/push-1.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/answer-hold.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/grid-flags-1.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/grid-flags-2.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/grid-flags-3.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "間距、一致性與細節",
+        "weight": 15,
+        "rating": 5,
+        "observation": "五張題卡及個別圖示在人物下方各自進出，完整繁中、英文與底部純文字來源有固定間距。首尾、29–42 秒追問及切單人的畫窗未見原播下標露出，右上角舊時鐘於推鏡期間自然離開畫面。",
+        "evidence": [
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/card-1.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/card-2.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/card-3.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/card-4.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/card-5.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/targeted-review.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "運鏡與畫面連續性",
+        "weight": 15,
+        "rating": 5,
+        "observation": "43.167、43.367、43.567、43.800 秒見雙人漸近至左側黃仁勳。77.567→77.600 秒正好接上原生黃單人，沒有夾一格雙人；91.067→91.100 秒回到原生克雷默單人。字卡淡入淡出與兩種字幕位置都穩定，取樣無花格或閃跳。",
+        "evidence": [
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/push-1.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/native-huang-single.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/native-cramer-single.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/answer-hold.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/grid-flags-3.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "版型參考、風格與用途",
+        "weight": 15,
+        "rating": 5,
+        "observation": "4.133 和 15.600 秒看得到克雷默先轉述范霍倫推測及『先不論是不是真的』。35.467、40.400 秒的價格爭點維持問句；64.433 秒的分攤成本與 93.300 秒的對中出口反駁由各講者清楚表述；95.533 秒的尾幀仍保留謝主席。",
+        "evidence": [
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/hypothesis.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/economics.jpg",
+          ".work/senate-22/review/mobile-22-cramer-09191dbd/close-positions.jpg"
+        ],
+        "status": "PASS"
+      }
+    ],
+    "weighted_score": 93.0,
+    "critical_defects": 0,
+    "minor_findings": [
+      "原始畫面 640×360，放大時面部細節偏軟。",
+      "英文及純文字片源標示字級較小。",
+      "84.233 秒繁中「製造業」跨行，語意仍可讀。"
+    ],
+    "facebook_app_playback": "NOT_RUN",
+    "scope": "本機手機尺寸畫格與動態抽查，音軌與逐字時間另有技術驗收。",
+    "revision_check": {
+      "source_probe": "先從 D: 的指定 C-SPAN 原帶實看開頭、交接和兩個原生鏡位切點。比對原帶 9818.52–9914.10 秒的亮度網格邊緣異常候選，回頭目視成片對應的 18 幀；高指標時刻有原鏡切換與自然移動，未見前案類型之畫窗或臉部破格。",
+      "raw_transition_contact": ".work/senate-22/review/cramer-source/native-cuts.jpg",
+      "source_artifact_candidates": ".work/senate-22/review/cramer-source/frame-grid-candidates.json",
+      "previously_rejected_edit": ".work/senate-22/review/mccormick-visual-review.json",
+      "limitations": "手機尺寸為本機逐格抽樣。逐幀指標僅供擷取可疑候選，未將全片所有畫格宣告為人工目視覆蓋。"
+    }
+  },
+  "render_wall_seconds": 77.34,
+  "output": {
+    "file": "delivery/22-cramer-huang-original.mp4",
+    "subtitles": "subtitles/22-cramer-huang-bilingual.srt",
+    "preview": "qa/22-cramer-huang-preview.jpg",
+    "edit": "edit/22-cramer-huang.json",
+    "sha256": "09191dbd432ea8507bb5fe64da749e26707cf3e5985b08f8e0b1a0cd7eaad458"
+  },
+  "facebook_app_playback": "NOT_RUN"
+}

@@ -1,0 +1,248 @@
+{
+  "source_start": 6744.24,
+  "source_end": 6826.18,
+  "vertical_style": "bold-news",
+  "source_crop": {
+    "zoom": 1.29,
+    "center_x": 0.545,
+    "center_y": 0.0
+  },
+  "eyebrow": "美國參議院聽證　2026.12.03",
+  "title_lines": [
+    "金安迪質詢 AI 蒸餾",
+    "從 Claude 問到 DeepSeek"
+  ],
+  "highlights": {},
+  "credit": "影片來源　C-SPAN",
+  "focus_cards": [
+    {
+      "start": 4.34,
+      "end": 10.06,
+      "text": "中國是否大規模\n蒸餾美國模型？",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 25.64,
+      "end": 34.86,
+      "text": "金安迪追問\nClaude 帳號問題"
+    },
+    {
+      "start": 37.62,
+      "end": 41.75,
+      "text": "黃仁勳說不熟悉\n建議詢問 Anthropic"
+    },
+    {
+      "start": 69.53,
+      "end": 75.36,
+      "text": "DeepSeek 是否用了\n輝達晶片？",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.16,
+      "end": 2.95,
+      "speaker": "kim",
+      "en": "Kim: Thank you, Chairman.\nMr. Huang, I wanted to ask,",
+      "zh": "金安迪: 謝謝主席。黃先生，\n我想請問，"
+    },
+    {
+      "start": 2.95,
+      "end": 7.47,
+      "speaker": "kim",
+      "en": "Kim: do you believe that China is engaged\nin industrial-scale AI distillation",
+      "zh": "金安迪: 您認為中國正在\n大規模進行 AI 模型蒸餾，"
+    },
+    {
+      "start": 7.47,
+      "end": 10.2,
+      "speaker": "kim",
+      "en": "Kim: of American AI models\nand companies?",
+      "zh": "金安迪: 對象是美國的 AI 模型\n及其開發商嗎？"
+    },
+    {
+      "start": 13.22,
+      "end": 15.54,
+      "speaker": "huang",
+      "en": "Huang: I believe that almost every\nmodel company",
+      "zh": "黃仁勳: 我認為，幾乎每家\n開發模型的公司"
+    },
+    {
+      "start": 15.54,
+      "end": 20.28,
+      "speaker": "huang",
+      "en": "Huang: does some form of distillation.",
+      "zh": "黃仁勳: 都會以某種方式\n進行模型蒸餾。"
+    },
+    {
+      "start": 20.78,
+      "end": 22.12,
+      "speaker": "kim",
+      "en": "Kim: Is there a limit here? I mean,",
+      "zh": "金安迪: 這樣有界線嗎？"
+    },
+    {
+      "start": 22.12,
+      "end": 25.04,
+      "speaker": "kim",
+      "en": "Kim: when we’re talking about,\nfor instance, with Claude,",
+      "zh": "金安迪: 我是說，以 Claude 為例，"
+    },
+    {
+      "start": 25.04,
+      "end": 28.46,
+      "speaker": "kim",
+      "en": "Kim: over 160 million exchanges\nwith Claude",
+      "zh": "金安迪: 與 Claude 的互動\n超過 1.6 億次，"
+    },
+    {
+      "start": 28.46,
+      "end": 31.54,
+      "speaker": "kim",
+      "en": "Kim: from 24,000 fraudulent accounts,",
+      "zh": "金安迪: 來自 24,000 個\n不實帳號。"
+    },
+    {
+      "start": 31.54,
+      "end": 35.82,
+      "speaker": "kim",
+      "en": "Kim: does that sound like good behavior\non behalf of Chinese companies?",
+      "zh": "金安迪: 您覺得中國企業\n這樣做合適嗎？"
+    },
+    {
+      "start": 35.84,
+      "end": 39.44,
+      "speaker": "huang",
+      "en": "Huang: You’re reporting on something\nthat I am not intimate with.",
+      "zh": "黃仁勳: 您提到的是\n我不熟悉的情況。"
+    },
+    {
+      "start": 39.44,
+      "end": 41.65,
+      "speaker": "huang",
+      "en": "Huang: These are questions\nprobably for Anthropic.",
+      "zh": "黃仁勳: 這些問題或許\n該去問 Anthropic。"
+    },
+    {
+      "start": 42.18,
+      "end": 44.45,
+      "speaker": "kim",
+      "en": "Kim: Well, you’re not intimate with it,",
+      "zh": "金安迪: 您說您不熟悉，"
+    },
+    {
+      "start": 44.45,
+      "end": 46.22,
+      "speaker": "kim",
+      "en": "Kim: but yet you’ve said in the past",
+      "zh": "金安迪: 但您以前說過，"
+    },
+    {
+      "start": 46.22,
+      "end": 49.43,
+      "speaker": "kim",
+      "en": "Kim: that this is just competition.\nIt’s not theft.",
+      "zh": "金安迪: 這只是競爭，\n不是竊取。"
+    },
+    {
+      "start": 50.48,
+      "end": 53.4,
+      "speaker": "huang",
+      "en": "Huang: Studying a competitor’s product",
+      "zh": "黃仁勳: 研究對手的產品，"
+    },
+    {
+      "start": 53.49,
+      "end": 55.42,
+      "speaker": "huang",
+      "en": "Huang: and learning from it.",
+      "zh": "黃仁勳: 再從中學習。"
+    },
+    {
+      "start": 56.47,
+      "end": 58.99,
+      "speaker": "kim",
+      "en": "Kim: With 24,000 fraudulent accounts?",
+      "zh": "金安迪: 用 24,000 個\n不實帳號？"
+    },
+    {
+      "start": 60.02,
+      "end": 61.98,
+      "speaker": "huang",
+      "en": "Huang: Like I said,\nI don’t know how it’s done.",
+      "zh": "黃仁勳: 我剛才說了，\n我不知道這是怎麼做的。"
+    },
+    {
+      "start": 61.98,
+      "end": 65.54,
+      "speaker": "huang",
+      "en": "Huang: However, obviously it’s possible\nto stop.",
+      "zh": "黃仁勳: 不過，顯然可以阻止。"
+    },
+    {
+      "start": 65.84,
+      "end": 68.46,
+      "speaker": "kim",
+      "en": "Kim: Can you say for certain\nwhether or not NVIDIA chips",
+      "zh": "金安迪: 您能確定輝達晶片"
+    },
+    {
+      "start": 68.46,
+      "end": 71.64,
+      "speaker": "kim",
+      "en": "Kim: have been utilized by Chinese models\nlike DeepSeek",
+      "zh": "金安迪: 是否曾被 DeepSeek 等\n中國模型採用，"
+    },
+    {
+      "start": 71.64,
+      "end": 75.42,
+      "speaker": "kim",
+      "en": "Kim: to engage in distillation campaigns\nand training of their models?",
+      "zh": "金安迪: 用來進行蒸餾\n與模型訓練嗎？"
+    },
+    {
+      "start": 76.48,
+      "end": 79.13,
+      "speaker": "huang",
+      "en": "Huang: NVIDIA’s chips are used\nacross the world,",
+      "zh": "黃仁勳: 世界各地都在用\n輝達晶片，"
+    },
+    {
+      "start": 79.13,
+      "end": 81.94,
+      "speaker": "huang",
+      "en": "Huang: and some of it is used\nby Chinese companies as well.",
+      "zh": "黃仁勳: 其中一部分也由\n中國企業使用。"
+    }
+  ],
+  "speaker_colors": {
+    "kim": "#FFE08A",
+    "huang": "#89F1DC"
+  },
+  "source_punch_ins": [
+    {
+      "start": 37.66,
+      "end": 41.75,
+      "zoom": 2.04,
+      "center_x": 0.752,
+      "center_y": 0.286,
+      "push_in_seconds": 0.55
+    },
+    {
+      "start": 59.88,
+      "end": 65.54,
+      "zoom": 2.04,
+      "center_x": 0.752,
+      "center_y": 0.286,
+      "push_in_seconds": 0.55
+    },
+    {
+      "start": 76.36,
+      "end": 81.94,
+      "zoom": 2.04,
+      "center_x": 0.752,
+      "center_y": 0.286,
+      "push_in_seconds": 0.55
+    }
+  ]
+}

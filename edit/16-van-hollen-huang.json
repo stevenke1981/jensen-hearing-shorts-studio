@@ -1,0 +1,287 @@
+{
+  "source_start": 4265.43,
+  "source_end": 4364.68,
+  "eyebrow": "美國參議院聽證　2026.12.03",
+  "title_lines": [
+    "黃仁勳談與黃樂的性關係",
+    "范霍倫追問關係起訖"
+  ],
+  "highlights": {
+    "性關係": "yellow"
+  },
+  "credit": "影片來源　C-SPAN",
+  "focus_cards": [
+    {
+      "start": 0.45,
+      "end": 6.39,
+      "text": "性關係何時開始？\n又何時結束？",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 12.7,
+      "end": 16.59,
+      "text": "約在 2024 年\n下半年開始"
+    },
+    {
+      "start": 19.93,
+      "end": 22.61,
+      "text": "約在 2025 年底\n或 2026 年初結束"
+    },
+    {
+      "start": 89.95,
+      "end": 94.9,
+      "text": "商務往來\n由團隊處理",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.12,
+      "end": 5,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: Mr. Huang, when did your\nsexual relationship with Alice Huang begin,",
+      "zh": "范霍倫: 黃先生，您與黃樂的\n性關係何時開始，"
+    },
+    {
+      "start": 5,
+      "end": 6.39,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: and when did it end?",
+      "zh": "范霍倫: 又是在何時結束？"
+    },
+    {
+      "start": 10,
+      "end": 16.33,
+      "speaker": "huang",
+      "en": "Huang: In late… second half of ’24,\nlate ’24.",
+      "zh": "黃仁勳: 在 2024 年後期……\n下半年，2024 年底。"
+    },
+    {
+      "start": 16.64,
+      "end": 18.97,
+      "speaker": "huang",
+      "en": "Huang: And I believe late ’25\nor early ’25—",
+      "zh": "黃仁勳: 我想是 2025 年底，\n或 2025 年初——"
+    },
+    {
+      "start": 18.97,
+      "end": 22.41,
+      "speaker": "huang",
+      "en": "Huang: excuse me, early ’26,\nsomething like that.",
+      "zh": "黃仁勳: 抱歉，應是 2026 年初。\n大概是這樣。"
+    },
+    {
+      "start": 22.63,
+      "end": 26.6,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: Are you aware of the fact\nthat Alice Huang has attributed",
+      "zh": "范霍倫: 您是否知道，\n黃樂表示她"
+    },
+    {
+      "start": 26.6,
+      "end": 30.85,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: her access to NVIDIA chips\nto her relationships at the company?",
+      "zh": "范霍倫: 能拿到輝達晶片，\n是靠她在公司內的關係？"
+    },
+    {
+      "start": 31.03,
+      "end": 35.24,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: According to a tech publication,\nThe Information,",
+      "zh": "范霍倫: 據科技媒體\n《The Information》報導，"
+    },
+    {
+      "start": 35.24,
+      "end": 37.98,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: she told colleagues\nand customers",
+      "zh": "范霍倫: 她告訴同事\n和客戶，"
+    },
+    {
+      "start": 37.98,
+      "end": 40.86,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: that she could always get\nsupplies of your chips,",
+      "zh": "范霍倫: 她一直都能拿到\n你們的晶片，"
+    },
+    {
+      "start": 40.95,
+      "end": 44.05,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: citing her close relationship\nwith folks at NVIDIA.",
+      "zh": "范霍倫: 因為她與輝達內部\n人員關係密切。"
+    },
+    {
+      "start": 44.05,
+      "end": 45.6,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: Are you aware of that?",
+      "zh": "范霍倫: 您知道這件事嗎？"
+    },
+    {
+      "start": 45.8,
+      "end": 47.17,
+      "speaker": "huang",
+      "en": "Huang: I’ve heard of it,",
+      "zh": "黃仁勳: 我聽說過，"
+    },
+    {
+      "start": 47.32,
+      "end": 50.14,
+      "speaker": "huang",
+      "en": "Huang: but obviously it’s her boasting,\nand it’s just not true.",
+      "zh": "黃仁勳: 但那顯然是她在吹噓，\n根本不是事實。"
+    },
+    {
+      "start": 51,
+      "end": 54.48,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: Well, she did clearly have a close\nrelationship with you, did she not?",
+      "zh": "范霍倫: 可是，她顯然跟您\n關係密切，不是嗎？"
+    },
+    {
+      "start": 54.48,
+      "end": 56.44,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: I mean, that’s true, is it not?",
+      "zh": "范霍倫: 我的意思是，這是真的，對嗎？"
+    },
+    {
+      "start": 56.73,
+      "end": 60,
+      "speaker": "huang",
+      "en": "Huang: At the time… at the time\nshe made those comments,",
+      "zh": "黃仁勳: 當時……\n她說這些話時，"
+    },
+    {
+      "start": 60.7,
+      "end": 62.54,
+      "speaker": "huang",
+      "en": "Huang: I believe we were not.",
+      "zh": "黃仁勳: 我想當時\n我們並不親近。"
+    },
+    {
+      "start": 62.65,
+      "end": 66.54,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: Okay. Mr. Huang, you said\nin October this year that",
+      "zh": "范霍倫: 好。黃先生，\n您今年 10 月曾說，"
+    },
+    {
+      "start": 66.54,
+      "end": 69.34,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: your interactions\nwith Ms. Huang were,",
+      "zh": "范霍倫: 您與黃女士的往來"
+    },
+    {
+      "start": 69.34,
+      "end": 71.79,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: “normal and not unusual.”",
+      "zh": "范霍倫: 「正常，\n沒有不尋常之處」。"
+    },
+    {
+      "start": 72.03,
+      "end": 74.21,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: Is that\nyour testimony today?",
+      "zh": "范霍倫: 您今天的證詞\n也是這樣嗎？"
+    },
+    {
+      "start": 75.23,
+      "end": 79.66,
+      "speaker": "huang",
+      "en": "Huang: I did not share I had sexual—\nI had sex with Alice.",
+      "zh": "黃仁勳: 我當時沒有透露\n我曾與黃樂發生性關係。"
+    },
+    {
+      "start": 79.69,
+      "end": 83.87,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: You would agree that\na sexual relationship",
+      "zh": "范霍倫: 您應該同意，如果對方"
+    },
+    {
+      "start": 84.53,
+      "end": 88.4,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: with a big recipient of NVIDIA chips\nis not normal.",
+      "zh": "范霍倫: 大量取得輝達晶片，\n與對方有性關係並不尋常。"
+    },
+    {
+      "start": 88.4,
+      "end": 89.79,
+      "speaker": "van-hollen",
+      "en": "Van Hollen: Would you agree with that?",
+      "zh": "范霍倫: 您同意嗎？"
+    },
+    {
+      "start": 89.95,
+      "end": 94.9,
+      "speaker": "huang",
+      "en": "Huang: The business relationship\nwas managed by my business team.",
+      "zh": "黃仁勳: 這段商業往來，\n由我的業務團隊負責。"
+    },
+    {
+      "start": 95.25,
+      "end": 99.25,
+      "speaker": "huang",
+      "en": "Huang: I can assure you that was clearly\nthe case the entire time.",
+      "zh": "黃仁勳: 我可以向您保證，\n一直以來確實都是如此。"
+    }
+  ],
+  "vertical_style": "bold-news",
+  "speaker_colors": {
+    "van-hollen": "#FFE08A",
+    "huang": "#89F1DC"
+  },
+  "source_crop": {
+    "zoom": 1.29,
+    "center_x": 0.543,
+    "center_y": 0
+  },
+  "source_punch_ins": [
+    {
+      "start": 9.93,
+      "end": 22.6,
+      "zoom": 2.01,
+      "center_x": 0.752,
+      "center_y": 0.27,
+      "push_in_seconds": 0.55
+    },
+    {
+      "start": 45.77,
+      "end": 50.46,
+      "zoom": 2.01,
+      "center_x": 0.752,
+      "center_y": 0.27,
+      "push_in_seconds": 0.55
+    },
+    {
+      "start": 56.67,
+      "end": 62.62,
+      "zoom": 2.01,
+      "center_x": 0.752,
+      "center_y": 0.27,
+      "push_in_seconds": 0.55
+    },
+    {
+      "start": 75.17,
+      "end": 79.69,
+      "zoom": 2.01,
+      "center_x": 0.752,
+      "center_y": 0.27,
+      "push_in_seconds": 0.55
+    },
+    {
+      "start": 89.91,
+      "end": 99.25,
+      "zoom": 2.01,
+      "center_x": 0.752,
+      "center_y": 0.27,
+      "push_in_seconds": 0.55
+    }
+  ]
+}

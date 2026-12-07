@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>版型設定工作室</title>
+  <link rel="stylesheet" href="layout-studio/studio.css">
+  <script defer src="layout-studio/model.js"></script>
+  <script defer src="layout-studio/demo.js"></script>
+  <script defer src="layout-studio/preview.js"></script>
+  <script defer src="layout-studio/studio.js"></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <div>
+        <h1>版型設定工作室</h1>
+        <p id="projectLabel"></p>
+      </div>
+    </div>
+    <div class="actions">
+      <button type="button" id="openEdit">開啟剪輯</button>
+      <button type="button" id="openMedia">開啟素材</button>
+      <button type="button" class="accent" id="saveEdit">儲存剪輯副本</button>
+    </div>
+    <input hidden type="file" id="editFile" accept=".json,application/json">
+    <input hidden type="file" id="mediaFile" accept="video/*,image/*,.mkv,.mp4">
+    <input hidden type="file" id="profileFile" accept=".json,application/json">
+  </header>
+  <p class="mobile-notice" id="mobileNotice" hidden aria-hidden="true"></p>
+
+  <main class="workbench">
+    <section class="preview" aria-labelledby="previewTitle">
+      <header class="preview-header">
+        <div>
+          <h2 id="previewTitle">直式預覽</h2>
+          <p id="previewMeta"></p>
+        </div>
+        <button type="button" id="toggleGuides" class="quiet" aria-pressed="false">安全區</button>
+      </header>
+      <div class="stage" id="stage">
+        <div class="frame" id="frame">
+          <div class="artboard" id="artboard" aria-label="新聞畫布">
+            <canvas id="footage" width="540" height="960" aria-hidden="true"></canvas>
+            <button type="button" id="videoHit" class="layer-hit" data-layer="video" aria-label="選取影像畫窗"></button>
+            <div id="eyebrow" class="eyebrow" aria-hidden="true"></div>
+            <div id="titleLayer" class="title-layer"></div>
+            <div id="tickerLayer" class="layer ticker-layer" data-layer="ticker"><span id="tickerText"></span></div>
+            <div id="cardLayer" class="layer card-layer" data-layer="card">
+              <img id="cardIcon" alt="" hidden><span id="cardText"></span>
+            </div>
+            <div id="nameplate" class="layer nameplate" data-layer="nameplate">
+              <span id="nameplateRole"></span><strong id="nameplateName"></strong>
+            </div>
+            <div id="captionLayer" class="layer caption-layer" data-layer="caption">
+              <div id="ghostText" class="ghost"></div>
+              <div id="zhCaption" class="zh-caption"></div>
+              <div id="enCaption" class="en-caption"></div>
+            </div>
+            <div id="creditLayer" class="layer credit-layer" data-layer="credit"></div>
+            <div id="barLayer" class="layer progress-layer" data-layer="bar"><span></span></div>
+            <div id="guides" class="guides" hidden>
+              <div class="guide-right"></div><div class="guide-bottom"></div><div class="guide-frame"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <footer class="timeline">
+        <div class="timeline-labels">
+          <span id="playheadLabel">00:00.00</span>
+          <span id="cueLabel"></span>
+          <span id="durationLabel"></span>
+        </div>
+        <div class="timeline-controls">
+          <div class="player-actions">
+            <button type="button" id="playback" aria-label="播放預覽">播放</button>
+            <button type="button" id="toggleAudio" class="quiet" aria-pressed="false" hidden>開啟聲音</button>
+          </div>
+          <input type="range" id="playhead" min="0" max="0" step="0.01" value="0" aria-label="預覽時間">
+          <button type="button" id="prevCue" class="quiet">上一句</button>
+          <button type="button" id="nextCue" class="quiet">下一句</button>
+        </div>
+      </footer>
+    </section>
+
+    <aside class="inspector" aria-labelledby="inspectorTitle">
+      <header class="inspector-header">
+        <div class="inspector-heading">
+          <h2 id="inspectorTitle">版型設定</h2>
+          <div class="history">
+            <button type="button" id="undo" class="quiet" title="復原設定">復原</button>
+            <button type="button" id="redo" class="quiet" title="重做設定">重做</button>
+          </div>
+        </div>
+        <div class="setup-fields">
+          <label class="style-field">影片格式
+            <select id="outputFormat">
+              <option value="youtube-shorts">YouTube Shorts · 9:16</option>
+              <option value="reels">Reels · 9:16</option>
+              <option value="youtube-vertical">YouTube · 9:16</option>
+              <option value="youtube-landscape">YouTube · 16:9</option>
+            </select>
+          </label>
+          <label class="style-field">樣式
+            <select id="style">
+              <option value="fullscreen-news">滿版新聞</option>
+              <option value="bold-news">深色畫框</option>
+            </select>
+          </label>
+        </div>
+        <div class="preset-actions">
+          <button type="button" id="openProfile">匯入版型</button>
+          <button type="button" id="saveProfile">匯出版型</button>
+          <button type="button" class="quiet" id="resetStyle">還原樣式設定</button>
+        </div>
+      </header>
+      <div class="tabs" role="tablist" aria-label="版型設定類別">
+        <button type="button" id="tab-camera" role="tab" aria-controls="settings" data-tab="camera">影像</button>
+        <button type="button" id="tab-header" role="tab" aria-controls="settings" data-tab="header">標題與來源</button>
+        <button type="button" id="tab-cards" role="tab" aria-controls="settings" data-tab="cards">字卡與名牌</button>
+        <button type="button" id="tab-captions" role="tab" aria-controls="settings" data-tab="captions">中英字幕</button>
+      </div>
+      <div id="settings" class="settings" role="tabpanel" aria-labelledby="tab-camera" tabindex="0"></div>
+      <footer class="inspector-footer">
+        <button type="button" id="showCommand" class="quiet">渲染指令</button>
+        <p id="status" role="status" aria-live="polite"></p>
+      </footer>
+    </aside>
+  </main>
+
+  <dialog id="commandDialog" aria-labelledby="commandTitle">
+    <form method="dialog" class="dialog-title">
+      <h2 id="commandTitle">渲染指令</h2>
+      <button type="submit">關閉</button>
+    </form>
+    <p>將剪輯副本存到專案的 <code>edit/</code>，在 worktree 根目錄執行。</p>
+    <label>原始影片路徑 <input type="text" id="inputPath" placeholder="選填完整路徑"></label>
+    <label>PowerShell <textarea id="commandText" readonly rows="5"></textarea></label>
+    <button type="button" class="accent" id="copyCommand">複製指令</button>
+    <p id="commandStatus" role="status"></p>
+  </dialog>
+</body>
+</html>

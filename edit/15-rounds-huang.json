@@ -1,0 +1,234 @@
+{
+  "source_start": 3180.05,
+  "source_end": 3285.86,
+  "eyebrow": "美國參議院聽證　2026.12.03",
+  "title_lines": [
+    "朗茲追問輝達",
+    "為何停供 Megaspeed？",
+    "黃仁勳說明查核經過"
+  ],
+  "highlights": {
+    "停供": "red",
+    "查核": "yellow"
+  },
+  "credit": "影片來源　C-SPAN",
+  "cues": [
+    {
+      "start": 0.11,
+      "end": 4.77,
+      "speaker": "rounds",
+      "en": "Rounds: Do you recall why Megaspeed was put on the no-sell list then?",
+      "zh": "朗茲: 您記得為何把 Megaspeed\n列入停售名單嗎？"
+    },
+    {
+      "start": 5.9,
+      "end": 6.77,
+      "speaker": "rounds",
+      "en": "Rounds: What was the explanation?",
+      "zh": "朗茲: 當時是怎麼解釋的？"
+    },
+    {
+      "start": 6.77,
+      "end": 12.47,
+      "speaker": "huang",
+      "en": "Huang: It was my understanding that we sent people to their data centers,",
+      "zh": "黃仁勳: 據我瞭解，我們派人\n到他們的資料中心查看，"
+    },
+    {
+      "start": 12.47,
+      "end": 18.47,
+      "speaker": "huang",
+      "en": "Huang: and in one particular case, they did not want us to investigate the boxes.",
+      "zh": "黃仁勳: 其中有一次，\n他們不希望我們檢查那些箱子。"
+    },
+    {
+      "start": 18.47,
+      "end": 23.03,
+      "speaker": "huang",
+      "en": "Huang: We don’t really know still\nwhy the reason,",
+      "zh": "黃仁勳: 我們至今\n還不清楚原因，"
+    },
+    {
+      "start": 23.03,
+      "end": 26.63,
+      "speaker": "huang",
+      "en": "Huang: but whatever the reason, Tim put them on no-sell.",
+      "zh": "黃仁勳: 但無論理由是什麼，\n提姆把他們列入停售名單。"
+    },
+    {
+      "start": 26.63,
+      "end": 31.1,
+      "speaker": "huang",
+      "en": "Huang: Now, there are many reasons we put customers on no-sell,",
+      "zh": "黃仁勳: 我們對客戶停止銷售，\n原因有很多種。"
+    },
+    {
+      "start": 31.1,
+      "end": 36.89,
+      "speaker": "huang",
+      "en": "Huang: and there are customers on no-sell, no-ship at some point inside the company.",
+      "zh": "黃仁勳: 公司內部也有客戶\n曾被列為停售、停止出貨的對象。"
+    },
+    {
+      "start": 36.89,
+      "end": 38.93,
+      "speaker": "rounds",
+      "en": "Rounds: Here’s the reason\nfor my question.",
+      "zh": "朗茲: 我這麼問，\n是有原因的。"
+    },
+    {
+      "start": 38.93,
+      "end": 42.28,
+      "speaker": "rounds",
+      "en": "Rounds: You’re familiar with the Bureau of Industry and Securities,",
+      "zh": "朗茲: 您應該熟悉美國商務部\n工業與安全局，"
+    },
+    {
+      "start": 42.28,
+      "end": 44.62,
+      "speaker": "rounds",
+      "en": "Rounds: or BIS’s Know Your\nCustomer Guidance.",
+      "zh": "朗茲: 也就是 BIS 發布的\n「瞭解你的客戶」指引。"
+    },
+    {
+      "start": 44.62,
+      "end": 48.92,
+      "speaker": "rounds",
+      "en": "Rounds: I have a copy of it for the record, if I could, Mr. Chairman.",
+      "zh": "朗茲: 主席，我想提交一份\n指引副本列入紀錄。"
+    },
+    {
+      "start": 48.92,
+      "end": 51.55,
+      "speaker": "rounds",
+      "en": "Rounds: It’s a series of things. It’s Know Your Customer.",
+      "zh": "朗茲: 這一系列指引是要\n瞭解你的客戶。"
+    },
+    {
+      "start": 51.55,
+      "end": 54.22,
+      "speaker": "rounds",
+      "en": "Rounds: It’s a whole series of items, and they update it regularly",
+      "zh": "朗茲: 裡面列出多項注意事項，\n而且定期更新，"
+    },
+    {
+      "start": 54.22,
+      "end": 57.27,
+      "speaker": "rounds",
+      "en": "Rounds: about what each company has to know or what they should be aware of",
+      "zh": "朗茲: 說明每家公司該掌握什麼、\n又該留意什麼。"
+    },
+    {
+      "start": 57.27,
+      "end": 62.27,
+      "speaker": "rounds",
+      "en": "Rounds: in terms of how their products are being used and whether they’ve been diverted.",
+      "zh": "朗茲: 例如產品拿去做什麼，\n是否被轉往其他用途或地點。"
+    },
+    {
+      "start": 62.3,
+      "end": 67.91,
+      "speaker": "rounds",
+      "en": "Rounds: Clearly, Tim, as your counsel, had been working on this.",
+      "zh": "朗茲: 顯然你們的法律顧問提姆\n一直在處理這件事。"
+    },
+    {
+      "start": 67.91,
+      "end": 73.37,
+      "speaker": "rounds",
+      "en": "Rounds: So I’m presuming that it was perhaps because of an attempt to comply",
+      "zh": "朗茲: 所以我推測，\n你們可能是為了遵循規範，"
+    },
+    {
+      "start": 73.37,
+      "end": 75.2,
+      "speaker": "rounds",
+      "en": "Rounds: with the Know\nYour Customer portion",
+      "zh": "朗茲: 也就是\n客戶審查這部分，"
+    },
+    {
+      "start": 75.2,
+      "end": 78.3,
+      "speaker": "rounds",
+      "en": "Rounds: that you would have done this investigation at that time.",
+      "zh": "朗茲: 才會在當時\n展開調查。"
+    },
+    {
+      "start": 78.3,
+      "end": 79.91,
+      "speaker": "rounds",
+      "en": "Rounds: Is that a fair statement?",
+      "zh": "朗茲: 這樣理解對嗎？"
+    },
+    {
+      "start": 79.91,
+      "end": 81.63,
+      "speaker": "huang",
+      "en": "Huang: It may be, sir.",
+      "zh": "黃仁勳: 有可能。"
+    },
+    {
+      "start": 81.63,
+      "end": 85.17,
+      "speaker": "huang",
+      "en": "Huang: First of all, I just want to clarify that",
+      "zh": "黃仁勳: 首先，我想先澄清一點，"
+    },
+    {
+      "start": 85.17,
+      "end": 89.21,
+      "speaker": "huang",
+      "en": "Huang: Tim supervises, along with other leaders in the company,",
+      "zh": "黃仁勳: 提姆和公司其他主管共同負責，"
+    },
+    {
+      "start": 89.21,
+      "end": 91.58,
+      "speaker": "huang",
+      "en": "Huang: a fairly large team in compliance.",
+      "zh": "黃仁勳: 管理一支規模不小的法遵團隊。"
+    },
+    {
+      "start": 91.58,
+      "end": 94.08,
+      "speaker": "huang",
+      "en": "Huang: In the area of export control,",
+      "zh": "黃仁勳: 在出口管制\n這個領域，"
+    },
+    {
+      "start": 94.08,
+      "end": 95.75,
+      "speaker": "huang",
+      "en": "Huang: he is my direct contact.",
+      "zh": "黃仁勳: 他是我\n直接聯繫的對象。"
+    },
+    {
+      "start": 95.75,
+      "end": 102.41,
+      "speaker": "huang",
+      "en": "Huang: In this particular case, my only recollection is that",
+      "zh": "黃仁勳: 至於這個案子，\n我唯一記得的是，"
+    },
+    {
+      "start": 102.41,
+      "end": 105.76,
+      "speaker": "huang",
+      "en": "Huang: Megaspeed was unwilling to let us investigate the boxes.",
+      "zh": "黃仁勳: Megaspeed 不願讓我們\n檢查那些箱子。"
+    }
+  ],
+  "focus_cards": [
+    {
+      "start": 14.4,
+      "end": 19.15,
+      "text": "黃仁勳稱對方不讓查箱",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    },
+    {
+      "start": 42.08,
+      "end": 48.25,
+      "text": "BIS 客戶審查指引",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    }
+  ]
+}

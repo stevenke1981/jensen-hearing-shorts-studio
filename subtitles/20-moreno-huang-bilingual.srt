@@ -1,0 +1,265 @@
+1
+00:00:00,200 --> 00:00:02,030
+莫雷諾: 我想趁最後這幾秒，
+Moreno: But let me just,
+in my last few seconds,
+
+2
+00:00:02,030 --> 00:00:05,110
+莫雷諾: 問您一個有點離題的問題。
+Moreno: ask you a question
+that is a tiny bit off topic.
+
+3
+00:00:05,600 --> 00:00:09,920
+莫雷諾: 您顯然是這場
+人工智慧競賽的領導者。
+Moreno: You’re clearly a leader
+in this artificial intelligence race.
+
+4
+00:00:10,540 --> 00:00:13,540
+莫雷諾: 您是在宣誓後作證，
+能不能承諾，
+Moreno: Can you commit,
+you’re under oath,
+
+5
+00:00:13,540 --> 00:00:15,920
+莫雷諾: 輝達的任何客戶，
+Moreno: that no customer of NVIDIA
+
+6
+00:00:15,920 --> 00:00:19,660
+莫雷諾: 都絕不會拿美國納稅人
+負擔的稅賦優惠，
+Moreno: will ever take a tax incentive
+for the American people
+
+7
+00:00:19,660 --> 00:00:22,290
+莫雷諾: 在美國興建
+資料中心的時候？
+Moreno: when building a data center
+in the United States of America,
+
+8
+00:00:22,290 --> 00:00:25,430
+莫雷諾: 您也能確保，在替這些
+案子提供融資，
+Moreno: and that you will ensure that you,
+when you finance these deals
+
+9
+00:00:25,430 --> 00:00:28,680
+莫雷諾: 協助融資或促成交易時，
+Moreno: or help finance these deals
+or help put these deals together,
+
+10
+00:00:28,810 --> 00:00:30,350
+莫雷諾: 第一個問題就是問，
+Moreno: the first question you ask is,
+
+11
+00:00:30,350 --> 00:00:32,890
+莫雷諾: 「你們有沒有動用
+納稅人一分錢？」
+Moreno: “Are you taking a cent
+of taxpayer dollar?”
+
+12
+00:00:32,940 --> 00:00:35,360
+莫雷諾: 對方若拿了，您就把他們
+列入停售名單，
+Moreno: And if you are, you put them
+on a no-sale list
+
+13
+00:00:35,360 --> 00:00:38,000
+莫雷諾: 因為您不會參與
+這樣的騙局，
+Moreno: because you will not
+participate in a scam
+
+14
+00:00:38,000 --> 00:00:42,650
+莫雷諾: 讓大型科技公司
+榨乾社區的稅金。
+Moreno: in which these big tech companies
+are bleeding communities dry of tax money.
+
+15
+00:00:43,340 --> 00:00:44,500
+莫雷諾: 請回答願不願意。
+Moreno: That’s a yes or no.
+
+16
+00:00:44,850 --> 00:00:46,880
+黃仁勳: 照您的描述，
+Huang: The way you described it,
+
+17
+00:00:46,880 --> 00:00:49,540
+黃仁勳: 我會明確回答「願意」。
+Huang: I would clearly say yes.
+
+18
+00:00:49,540 --> 00:00:53,620
+黃仁勳: 不過，其中的細節
+我還沒有完全了解。
+Huang: However, I don’t understand
+all the nuances of it.
+
+19
+00:00:53,620 --> 00:00:55,040
+莫雷諾: 很簡單。到社區設點，
+Moreno: Simple. You come into a community,
+
+20
+00:00:55,040 --> 00:00:57,080
+莫雷諾: 任何稅金都別拿。
+一點都不要拿。
+Moreno: you don’t take any tax dollars.
+No tax dollars.
+
+21
+00:00:57,120 --> 00:00:59,400
+莫雷諾: 自己籌措資金。
+Moreno: You ride on your own.
+
+22
+00:00:59,400 --> 00:01:00,980
+黃仁勳: 您知道，我們不建
+資料中心。
+Huang: We don’t build data centers,
+as you know.
+
+23
+00:01:00,980 --> 00:01:01,670
+莫雷諾: 我知道，但您有客戶。
+Moreno: I know, but you have a customer.
+
+24
+00:01:01,670 --> 00:01:05,350
+黃仁勳: 我們賣晶片給電腦公司，
+由他們賣電腦給資料中心。
+Huang: We sell chips to computer companies
+who sell computers to data centers.
+
+25
+00:01:05,450 --> 00:01:06,780
+莫雷諾: 不拿稅賦優惠，對嗎？
+Moreno: No tax incentives, correct?
+
+26
+00:01:06,780 --> 00:01:08,830
+黃仁勳: 我沒辦法去要求對方……
+Huang: I’m not in a place
+to tell somebody—
+
+27
+00:01:08,830 --> 00:01:09,330
+莫雷諾: 您可以。
+Moreno: Yes, you are.
+
+28
+00:01:09,330 --> 00:01:10,440
+黃仁勳: ……隔了兩層的下游……
+Huang: …two layers down…
+
+29
+00:01:10,440 --> 00:01:11,230
+莫雷諾: 對，您可以。
+Moreno: Oh, yeah, you are.
+
+30
+00:01:11,230 --> 00:01:11,580
+黃仁勳: 真的嗎？
+Huang: Really?
+
+31
+00:01:11,580 --> 00:01:13,900
+莫雷諾: 對，當然可以。
+您可以不賣給他們。
+Moreno: You are. Oh, yeah, absolutely.
+You can just not sell it to them.
+
+32
+00:01:13,920 --> 00:01:15,820
+黃仁勳: 您知道嗎，我能做的是……
+Huang: You know what I could do is I could…
+
+33
+00:01:15,820 --> 00:01:16,510
+黃仁勳: 那些電腦公司……
+Huang: Well, the computer companies—
+
+34
+00:01:16,510 --> 00:01:19,390
+莫雷諾: 您可以不提供融資，
+也不籌劃這筆交易。
+Moreno: And you cannot finance it.
+You cannot structure the deal.
+
+35
+00:01:19,440 --> 00:01:20,740
+莫雷諾: 也別承銷債務。
+Moreno: You can’t underwrite the debt.
+
+36
+00:01:20,790 --> 00:01:23,190
+莫雷諾: 也別提供任何形式的擔保。
+Moreno: You can’t offer some sort
+of back guarantee.
+
+37
+00:01:23,240 --> 00:01:24,460
+莫雷諾: 也別替租約作保。
+Moreno: You can’t guarantee a lease.
+
+38
+00:01:24,520 --> 00:01:26,220
+莫雷諾: 有很多事您可以不做。
+Moreno: There’s lots of things you can’t do.
+
+39
+00:01:26,770 --> 00:01:28,650
+莫雷諾: 直接表明不用稅金。
+Moreno: And just say no tax money.
+
+40
+00:01:28,650 --> 00:01:30,800
+莫雷諾: 我不想占用
+同僚的時間。
+Moreno: I don’t want to take the time
+from my colleague.
+
+41
+00:01:31,640 --> 00:01:32,840
+黃仁勳: 我很樂意考慮。
+Huang: I’m delighted to consider it.
+
+42
+00:01:32,840 --> 00:01:34,100
+黃仁勳: 我也很樂意與您合作，
+Huang: I’m delighted to partner with you
+
+43
+00:01:34,100 --> 00:01:36,940
+黃仁勳: 確保資料中心能受到
+當地社區歡迎，
+Huang: to make sure that data centers
+and communities are welcome
+
+44
+00:01:36,940 --> 00:01:38,180
+黃仁勳: 也能對社區有所助益。
+Huang: and helpful to communities.
+
+45
+00:01:38,460 --> 00:01:40,830
+黃仁勳: 參議員，我會很樂意
+與您合作。
+Huang: I would be very delighted
+to partner with you, sir.

@@ -1,0 +1,204 @@
+1
+00:00:00,100 --> 00:00:01,160
+寇茲瑪斯托: 我再請教您。
+Cortez Masto: Let me ask you this.
+
+2
+00:00:01,160 --> 00:00:04,120
+寇茲瑪斯托: 在您擔任
+輝達執行長期間，
+Cortez Masto: Isn’t it true that during
+your time as NVIDIA’s CEO,
+
+3
+00:00:04,120 --> 00:00:07,720
+寇茲瑪斯托: 您確實曾獲美國政府
+核發安全許可，對嗎？
+Cortez Masto: that you received a
+security clearance from the U.S. government?
+
+4
+00:00:10,040 --> 00:00:12,620
+黃仁勳: 是，我過去
+曾獲得安全許可。
+Huang: Yes, I have received
+security clearance in the past.
+
+5
+00:00:12,620 --> 00:00:14,620
+寇茲瑪斯托: 您在獲得
+安全許可後，
+Cortez Masto: And when you’ve received
+that security clearance,
+
+6
+00:00:14,620 --> 00:00:16,940
+寇茲瑪斯托: 會接受
+安全簡報，
+Cortez Masto: it comes with
+a security briefing
+
+7
+00:00:16,940 --> 00:00:20,020
+寇茲瑪斯托: 簡報會說明您有
+保護機密資訊的義務，對嗎？
+Cortez Masto: on your obligations to protect
+classified information, correct?
+
+8
+00:00:20,540 --> 00:00:22,400
+黃仁勳: 我沒有填……
+Huang: I did not fill out…
+
+9
+00:00:22,400 --> 00:00:24,720
+黃仁勳: 我不記得
+填過那張表。
+Huang: I don’t recall filling out the form.
+
+10
+00:00:24,720 --> 00:00:26,020
+黃仁勳: 我想是
+公司其他人填的。
+Huang: I believe somebody in the company
+filled out the form.
+
+11
+00:00:26,020 --> 00:00:28,960
+寇茲瑪斯托: 取得許可後
+會有一場簡報，
+Cortez Masto: There is a briefing that comes
+after you receive that clearance
+
+12
+00:00:28,960 --> 00:00:33,760
+寇茲瑪斯托: 說明要保有許可
+得遵守哪些規範，對嗎？
+Cortez Masto: on what you must do to comply
+to keep that clearance. Isn’t that correct?
+
+13
+00:00:34,800 --> 00:00:37,160
+黃仁勳: 我記得看過一段影片，
+但我不記得了。
+Huang: I recall seeing a video,
+but I don’t recall.
+
+14
+00:00:37,160 --> 00:00:40,490
+寇茲瑪斯托: 好，那場簡報告訴您，
+Cortez Masto: All right, and in that briefing,
+you were made aware that
+
+15
+00:00:40,490 --> 00:00:43,780
+寇茲瑪斯托: 如果違反聯邦
+保護機密資訊的法律，
+Cortez Masto: violations of federal laws
+protecting classified information
+
+16
+00:00:43,780 --> 00:00:46,500
+寇茲瑪斯托: 可能面臨嚴重的
+民事與刑事處罰。
+Cortez Masto: can carry serious civil
+and criminal penalties,
+
+17
+00:00:46,500 --> 00:00:48,220
+寇茲瑪斯托: 您也得知，
+Cortez Masto: and you were
+made aware,
+
+18
+00:00:48,220 --> 00:00:51,770
+寇茲瑪斯托: 若要持有聯邦政府的
+安全許可，
+Cortez Masto: to have that security clearance
+from the federal government,
+
+19
+00:00:51,770 --> 00:00:53,440
+寇茲瑪斯托: 您就必須通報
+Cortez Masto: that you were
+required to report
+
+20
+00:00:53,440 --> 00:00:55,940
+寇茲瑪斯托: 與外國人士
+密切而持續的往來，
+Cortez Masto: close and continuing contact
+with foreign contacts,
+
+21
+00:00:56,940 --> 00:00:58,820
+寇茲瑪斯托: 尤其是
+感情關係。
+Cortez Masto: especially
+romantic relationships.
+
+22
+00:00:58,820 --> 00:01:00,770
+寇茲瑪斯托: 您曾向
+聯邦政府通報
+Cortez Masto: Did you ever report
+your relationship
+
+23
+00:01:00,770 --> 00:01:03,000
+寇茲瑪斯托: 與 Alice Huang 的
+關係嗎？
+Cortez Masto: with Alice Huang
+to the federal government?
+
+24
+00:01:03,250 --> 00:01:04,740
+黃仁勳: 我沒有。
+Huang: I did not.
+
+25
+00:01:04,940 --> 00:01:07,940
+黃仁勳: 我沒有填……
+Huang: I did not put…
+
+26
+00:01:07,940 --> 00:01:13,220
+黃仁勳: 據我了解，
+不必在表格上申報 Alice。
+Huang: My understanding is that I did not
+have to disclose Alice in the form.
+
+27
+00:01:14,000 --> 00:01:17,620
+黃仁勳: 我跟律師談過，
+他們是這麼建議我的。
+Huang: I had a conversation with my attorneys,
+and they advised me so.
+
+28
+00:01:18,220 --> 00:01:20,440
+寇茲瑪斯托: 您的律師知道
+您持有安全許可，
+Cortez Masto: So your attorneys are aware
+of your security clearance,
+
+29
+00:01:20,440 --> 00:01:22,360
+寇茲瑪斯托: 卻告訴您
+不必遵守
+Cortez Masto: told you
+you did not have to comply
+
+30
+00:01:22,360 --> 00:01:24,680
+寇茲瑪斯托: 安全許可所附的義務。
+是這樣嗎？
+Cortez Masto: with the obligations of that
+security clearance. Is that correct?
+
+31
+00:01:25,020 --> 00:01:27,320
+黃仁勳: 律師是這樣建議我的，
+參議員。
+Huang: My attorneys gave me that advice,
+ma’am.

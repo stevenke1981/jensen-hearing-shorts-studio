@@ -1,0 +1,539 @@
+1
+00:00:00,000 --> 00:00:09,160
+ Senator Britt? Thank you, Mr. Chairman. Appreciate the opportunity to be here. I've
+
+2
+00:00:09,160 --> 00:00:15,920
+ listened to you over the last hour or so. I want to clarify something. Do you
+
+3
+00:00:15,920 --> 00:00:21,900
+ believe that the Chinese Communist Party, China in general, pose a national
+
+4
+00:00:21,900 --> 00:00:27,280
+ security risk to our nation and its citizens? Yes, I do.
+
+5
+00:00:27,280 --> 00:00:37,070
+ Okay. Do you believe that your company produces one of the most powerful and
+
+6
+00:00:37,070 --> 00:00:42,940
+ transformational products that there is?
+
+7
+00:00:43,940 --> 00:00:48,720
+ I appreciate you characterizing it that way, and I believe NVIDIA builds the world's
+
+8
+00:00:48,720 --> 00:00:50,680
+ most advanced computing technologies.
+
+9
+00:00:50,680 --> 00:00:57,530
+ And with those technologies, you could strengthen your military, you could use it
+
+10
+00:00:57,530 --> 00:01:05,290
+ for intelligence gathering, for surveillance, and also opportunity for prosperity.
+
+11
+00:01:05,290 --> 00:01:11,400
+ So both prosperity for a nation and national security, the product that you make is
+
+12
+00:01:11,400 --> 00:01:14,780
+ instrumental in that. Is that correct?
+
+13
+00:01:14,780 --> 00:01:18,160
+ Yes, Senator, because computing technology is general purpose.
+
+14
+00:01:18,560 --> 00:01:26,090
+ So do you believe that your company should be permitted to sell your product to
+
+15
+00:01:26,090 --> 00:01:27,140
+ China?
+
+16
+00:01:28,740 --> 00:01:33,220
+ Only if the U.S. government determined that it is policy to do so.
+
+17
+00:01:33,360 --> 00:01:37,220
+ My question is, what do you believe, though? Have you been advocating that you be
+
+18
+00:01:37,220 --> 00:01:39,280
+ able to sell your product to China?
+
+19
+00:01:39,440 --> 00:01:42,940
+ I've been very clear about what I've been advocating, and I advocated it again
+
+20
+00:01:42,940 --> 00:01:46,920
+ today, that, first of all, America should have the most advanced first.
+
+21
+00:01:46,920 --> 00:01:51,710
+ Yeah, but just real quick, I only have a few minutes, but do you believe that your
+
+22
+00:01:51,710 --> 00:01:56,760
+ product should be able to be sold to China or those affiliated with China?
+
+23
+00:01:56,900 --> 00:02:03,110
+ I believe that previous generation technologies should be able to compete around
+
+24
+00:02:03,110 --> 00:02:06,060
+ the world so that American technology-
+
+25
+00:02:06,060 --> 00:02:07,680
+ So that's a yes?
+
+26
+00:02:09,860 --> 00:02:14,120
+ Only if the United States government determines to be policy.
+
+27
+00:02:14,120 --> 00:02:19,160
+ Yeah, but when you speak with the leaders of this nation and in the administration,
+
+28
+00:02:19,160 --> 00:02:23,460
+ do you advocate for us being able to do what I-
+
+29
+00:02:23,460 --> 00:02:26,120
+ Selling it to China or a Chinese-affiliated company?
+
+30
+00:02:26,360 --> 00:02:27,080
+ I advocate-
+
+31
+00:02:27,080 --> 00:02:27,560
+ Yes or no?
+
+32
+00:02:27,560 --> 00:02:31,410
+ I advocate that previous generation technologies should be able to compete around
+
+33
+00:02:31,410 --> 00:02:32,060
+ the world.
+
+34
+00:02:32,440 --> 00:02:32,700
+ Okay.
+
+35
+00:02:32,900 --> 00:02:34,920
+ And that's very important to differentiate.
+
+36
+00:02:34,920 --> 00:02:35,840
+ Explain to me, so that's a yes.
+
+37
+00:02:36,060 --> 00:02:36,720
+ So that's a yes.
+
+38
+00:02:36,980 --> 00:02:38,020
+ So I am really struggling-
+
+39
+00:02:38,020 --> 00:02:39,420
+ It is more nuanced than that, ma'am.
+
+40
+00:02:39,700 --> 00:02:44,360
+ I'm struggling, though, if you believe that China and the CCP possess a national
+
+41
+00:02:44,360 --> 00:02:47,980
+ security risk for America and for American citizens,
+
+42
+00:02:47,980 --> 00:02:53,130
+ and if you believe that you produce the most powerful and transformational product,
+
+43
+00:02:53,130 --> 00:02:55,000
+ or one of the, we can qualify that,
+
+44
+00:02:55,640 --> 00:02:59,630
+ if you believe that your product can determine prosperity or national security for
+
+45
+00:02:59,630 --> 00:03:01,240
+ a nation and its citizens,
+
+46
+00:03:01,480 --> 00:03:06,140
+ but yet you still believe that it should find a way into our adversary's hands,
+
+47
+00:03:06,140 --> 00:03:08,960
+ qualified or not, it's totally unacceptable.
+
+48
+00:03:09,340 --> 00:03:12,200
+ And let's talk about them getting into our adversary's hands.
+
+49
+00:03:12,280 --> 00:03:15,360
+ What we have seen under your leadership is completely and totally unacceptable.
+
+50
+00:03:16,100 --> 00:03:21,220
+ Look, I want to know, when you find out Megaspeed, let's take this for example.
+
+51
+00:03:21,660 --> 00:03:22,700
+ Let's talk about affiliates.
+
+52
+00:03:22,760 --> 00:03:25,540
+ We know one way we have intermediaries, one, we have remote access.
+
+53
+00:03:25,640 --> 00:03:27,980
+ Let's quickly go down one path.
+
+54
+00:03:27,980 --> 00:03:30,700
+ So you stop selling to Megaspeed.
+
+55
+00:03:30,860 --> 00:03:36,750
+ Tell me, what steps did NVIDIA take in order to ensure that nothing, no company
+
+56
+00:03:36,750 --> 00:03:39,740
+ affiliated with Megaspeed would get those either?
+
+57
+00:03:40,620 --> 00:03:45,060
+ At the time that we learned of Megaspeed, we don't believe there were affiliates.
+
+58
+00:03:45,920 --> 00:03:52,930
+ In the last several weeks, just as you're learning, we're learning about these
+
+59
+00:03:52,930 --> 00:03:55,680
+ affiliates, and we are chasing it to the ground.
+
+60
+00:03:56,060 --> 00:03:59,910
+ Okay, so you're saying there's no, let's just say, if there's a company that's on
+
+61
+00:03:59,910 --> 00:04:02,080
+ the no-sale list, let's just do that.
+
+62
+00:04:02,740 --> 00:04:06,380
+ Then what steps do you take to ensure that any company affiliated with the company
+
+63
+00:04:06,380 --> 00:04:08,820
+ on no-sale list doesn't get these chips?
+
+64
+00:04:09,900 --> 00:04:12,540
+ First of all, we have to go study what is happening.
+
+65
+00:04:13,100 --> 00:04:13,840
+ I don't know yet.
+
+66
+00:04:13,840 --> 00:04:15,700
+ So right now, you don't have a process.
+
+67
+00:04:16,300 --> 00:04:17,360
+ No, we do have a process.
+
+68
+00:04:17,540 --> 00:04:20,000
+ We have a large team of people chasing this to the ground.
+
+69
+00:04:20,140 --> 00:04:22,860
+ As soon as we chase it to the ground, we'll get all the information, we'll bring it
+
+70
+00:04:22,860 --> 00:04:23,400
+ back to you.
+
+71
+00:04:23,440 --> 00:04:25,360
+ Right, right, but there has to be something right now.
+
+72
+00:04:25,580 --> 00:04:26,560
+ I'm so sorry, Sarah.
+
+73
+00:04:26,560 --> 00:04:28,940
+ I have a minute and 30 seconds left.
+
+74
+00:04:29,280 --> 00:04:31,040
+ So let's talk about the remote access.
+
+75
+00:04:31,740 --> 00:04:37,960
+ If a Chinese company can remotely access advanced NVIDIA chips located in Singapore,
+
+76
+00:04:38,320 --> 00:04:44,260
+ is there a meaningful difference in AI capabilities that can develop compared to
+
+77
+00:04:44,260 --> 00:04:46,280
+ physically possessing those chips?
+
+78
+00:04:46,400 --> 00:04:49,800
+ So the remote access versus if they actually get them in their hand,
+
+79
+00:04:49,900 --> 00:04:53,060
+ what is the difference that that would mean for an end user?
+
+80
+00:04:54,400 --> 00:04:56,440
+ There's largely no difference.
+
+81
+00:04:56,740 --> 00:05:00,020
+ Remote access is not a loophole of the last policy.
+
+82
+00:05:00,120 --> 00:05:01,900
+ It's a feature of the last policy.
+
+83
+00:05:02,320 --> 00:05:06,390
+ The last policy is simply different than the current one, but the last policy had
+
+84
+00:05:06,390 --> 00:05:07,440
+ wisdom in it.
+
+85
+00:05:07,960 --> 00:05:11,620
+ And so that's simply the last policy, and we complied with it fully.
+
+86
+00:05:12,180 --> 00:05:14,820
+ If the policy were to change, if the United States government would...
+
+87
+00:05:14,820 --> 00:05:15,880
+ Do you think that it should change?
+
+88
+00:05:16,960 --> 00:05:21,180
+ Changing that policy will have some benefits and some disbenefits.
+
+89
+00:05:21,260 --> 00:05:21,440
+ Okay.
+
+90
+00:05:21,500 --> 00:05:25,690
+ Can you very quickly tell me what the benefit and disbenefit would be in a very
+
+91
+00:05:25,690 --> 00:05:27,700
+ tight 20-second timeline?
+
+92
+00:05:28,020 --> 00:05:32,110
+ It is beneficial to the United States for the American technology stack to be the
+
+93
+00:05:32,110 --> 00:05:32,820
+ foundation
+
+94
+00:05:32,820 --> 00:05:36,640
+ by which the world builds its industry upon wherever it is.
+
+95
+00:05:37,740 --> 00:05:40,480
+ And then the opposite of that would be?
+
+96
+00:05:40,620 --> 00:05:42,600
+ The opposite of that would be decoupling.
+
+97
+00:05:42,980 --> 00:05:50,420
+ When you decouple against a country like China, we immediately concede 40, 50, 60
+
+98
+00:05:50,420 --> 00:05:52,620
+ percent of the world to China.
+
+99
+00:05:53,120 --> 00:05:57,460
+ Conceding half of the world to China will never allow you to win it back.
+
+100
+00:05:57,720 --> 00:05:59,280
+ Well, I appreciate you being here.
+
+101
+00:05:59,420 --> 00:06:00,860
+ I am running out of time.
+
+102
+00:06:00,860 --> 00:06:04,920
+ I do want to say it's clear you're a brilliant man.
+
+103
+00:06:05,280 --> 00:06:09,020
+ You would not have had the success or been able to build what you had without being
+
+104
+00:06:09,020 --> 00:06:09,360
+ so.
+
+105
+00:06:09,860 --> 00:06:14,600
+ Today, there has been an element of you saying that the mistakes that led you here
+
+106
+00:06:14,600 --> 00:06:16,040
+ were that of you being naive.
+
+107
+00:06:16,640 --> 00:06:19,060
+ It seems that they were really that of arrogance.
+
+108
+00:06:19,600 --> 00:06:23,640
+ And I hope that you or whoever comes after you understands the role that you play.
+
+109
+00:06:24,000 --> 00:06:27,330
+ The role you play not only for our national security and our potential for
+
+110
+00:06:27,330 --> 00:06:28,020
+ prosperity,
+
+111
+00:06:28,020 --> 00:06:32,240
+ but how many Americans who will never have the opportunity to meet or speak to you
+
+112
+00:06:32,240 --> 00:06:33,820
+ who are depending on you.
+
+113
+00:06:34,220 --> 00:06:36,660
+ Senator, and I deeply internalize that.
+
+114
+00:06:36,800 --> 00:06:38,100
+ I'm taking actions to do that.
+
+115
+00:06:38,300 --> 00:06:39,040
+ And I look forward to you.
+
+116
+00:06:39,360 --> 00:06:40,380
+ Ms. Wong, let me back to you.
+
+117
+00:06:40,380 --> 00:06:40,920
+ Ms. Wong, stop.
+
+118
+00:06:41,300 --> 00:06:41,620
+ Yes, sir.
+
+119
+00:06:41,760 --> 00:06:42,280
+ Let it finish.
+
+120
+00:06:42,980 --> 00:06:44,700
+ Senator Britt, are you finished?
+
+121
+00:06:45,040 --> 00:06:45,320
+ Yes, sir.
+
+122
+00:06:45,820 --> 00:06:46,360
+ Thank you.
+
+123
+00:06:46,360 --> 00:06:46,540
+ Yes, sir.
+
+124
+00:06:47,200 --> 00:06:47,740
+ Thank you.
+
+125
+00:06:47,980 --> 00:06:48,580
+ Senator Gallego.
+
+126
+00:06:49,860 --> 00:06:50,320
+ Thank you.
+
+127
+00:06:50,860 --> 00:06:53,060
+ In your testimony, you stated, I quote,
+
+128
+00:06:53,140 --> 00:06:56,200
+ I never provided sensitive or confidential information to Alice Wong.
+
+129
+00:06:57,120 --> 00:06:58,400
+ And the quote said also,
+
+130
+00:06:58,480 --> 00:07:01,000
+ I did not believe she was a Chinese intelligence asset.
+
+131
+00:07:01,680 --> 00:07:03,400
+ But spies also work two ways.
+
+132
+00:07:03,800 --> 00:07:04,640
+ They gather information.
+
+133
+00:07:05,160 --> 00:07:06,580
+ They also influence their targets.
+
+134
+00:07:07,740 --> 00:07:11,600
+ You're clearly seeing Alice Wong while you're lobbying Congress for looser export
+
+135
+00:07:11,600 --> 00:07:12,000
+ control.

@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "entry_point": "tools/layout-studio.html",
+  "reference": "https://github.com/stevenke1981/scene-workshop/blob/04f75236e364ead91105b3033a18ae7fd605027c/editor/app.js",
+  "environment": {
+    "browser": "Windows Chrome 158.0.8127.108",
+    "playwright": "1.65.1",
+    "python": "3.12.10",
+    "ffmpeg": "9.1",
+    "new_dependencies_installed": false
+  },
+  "browser": {
+    "status": "PASS",
+    "viewport_sizes": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "imported_edits": [
+      "20-moreno-huang",
+      "23-alsobrooks-huang"
+    ],
+    "drag_numeric_timeline_media_save_reload_and_invalid_file": "PASS",
+    "mobile_feedback_visible": "PASS",
+    "source_crop_precision": {
+      "center_x": 0.553,
+      "center_y": 0.001,
+      "zoom": 1.301
+    },
+    "test_browser_cleanup": "Owned headless context closed. No processes found with its profile marker in command line."
+  },
+  "visual": {
+    "status": "PASS",
+    "independent_score": 94.0,
+    "dimensions": {
+      "構圖與層級": 5,
+      "字體可讀與資訊": 4,
+      "色彩、對比與影像": 5,
+      "間距、細節和一致": 5,
+      "操作、回饋與動態": 5,
+      "參考適配與目的": 4
+    },
+    "minimum_dimension_rating": 4,
+    "unresolved_major_defects": 0
+  },
+  "contract": {
+    "status": "PASS",
+    "numeric_fields": 39,
+    "style_round_trips": 2,
+    "command": "py -3.12 tools/layout-studio/check_contract.py"
+  },
+  "preview_performance": {
+    "method": "Thirty-two alternating 420/440 pixel viewport Y updates per surface. Latency to the second rAF from dispatch, including visual plane result assertion.",
+    "browser": "158.0.8127.108",
+    "viewport": [
+      1440,
+      900
+    ],
+    "samples": {
+      "baseline": {
+        "count": 32,
+        "p50_ms": 33.3,
+        "p95_ms": 33.9,
+        "max_ms": 34.8
+      },
+      "studio": {
+        "count": 32,
+        "p50_ms": 33.3,
+        "p95_ms": 33.5,
+        "max_ms": 35.3
+      }
+    },
+    "status": "PASS"
+  },
+  "renderer_regression": {
+    "status": "PASS",
+    "legacy_cases": 37,
+    "inherited_fit_errors": 1,
+    "invalid_cases": 26,
+    "mp4_hashes": {
+      "legacy-bold-final.mp4": "caee3dd8821694560bb66aded2cb817aba22579cd029c55fab8064cafbb3f11c",
+      "configured-bold-final.mp4": "9fb33bd13afee71d42d0c5cc901e7f97dd7a00ac61c7f8703a8ac0c43d7eebdf",
+      "configured-split-positions.mp4": "12993be80a8e84f6b6603a387e9fda8e4f5d32d871f29f77011182ea4feca7ec",
+      "configured-full-single-final.mp4": "83be50948f424d6dd4868a5323fb27adec975aea80ee80e696bbc39bd4478b9d",
+      "configured-bold-empty-sliding.mp4": "1702209658ea8bc04cfa4988b213506f439b42a22dce7ff7f8e345a08c531c25"
+    },
+    "render_wall_seconds_with_at_most_two_parallel_jobs": {
+      "legacy-bold-final.mp4": 1.524,
+      "configured-bold-final.mp4": null,
+      "configured-split-positions.mp4": 8.532,
+      "configured-full-single-final.mp4": null,
+      "configured-bold-empty-sliding.mp4": 2.537
+    }
+  },
+  "browser_export_to_ffmpeg_samples": {
+    "browser-export-sample.mp4": {
+      "sha256": "6f6c99221277c61ae6a24bbfef5f31adfe6d4e78ebc6ecfcdc2fdd3ade3fe774",
+      "duration_seconds": 4,
+      "video": "1080x1920 H.264 30 fps",
+      "audio": "AAC",
+      "full_decode": "PASS"
+    },
+    "profile-output-sample.mp4": {
+      "sha256": "47c06d17ad8e1daf68d2b2b4a219f183c152c78c9f8638060d1bc9d6ecbb83a7",
+      "duration_seconds": 4,
+      "video": "1080x1920 H.264 30 fps",
+      "audio": "AAC",
+      "full_decode": "PASS"
+    }
+  },
+  "local_evidence": {
+    "independent_review": ".work/layout-studio/review/candidate/final-acceptance.json",
+    "desktop_preview": ".work/layout-studio/root/final-1440.png",
+    "mobile_file_feedback": ".work/layout-studio/review/candidate/final-390x844-error-visible.png",
+    "browser_edit_render_frame": ".work/layout-studio/root/browser-export-sample.jpg",
+    "browser_profile_render_frame": ".work/layout-studio/root/profile-output-sample.jpg"
+  },
+  "limitations": [
+    "Browsers draw a live layout approximation. The final text wrapping and motion come from FFmpeg and libass.",
+    "The small preview reduces the legibility of fine source and English ticker text.",
+    "Long-duration browser endurance testing was not run."
+  ]
+}

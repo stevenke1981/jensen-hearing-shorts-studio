@@ -1,0 +1,126 @@
+{
+  "source_start": 1713.12,
+  "source_end": 1770.05,
+  "eyebrow": "美國參議院聽證｜2026.12.03",
+  "title_lines": [
+    "華倫追問晶片流向",
+    "黃仁勳說明調查範圍"
+  ],
+  "highlights": {
+    "晶片流向": "yellow",
+    "調查範圍": "red"
+  },
+  "credit": "影片來源　C-SPAN",
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 1.12,
+      "speaker": "warren",
+      "en": "Warren: Thank you, Mr. Chairman.",
+      "zh": "華倫｜謝謝主席。"
+    },
+    {
+      "start": 1.54,
+      "end": 3.76,
+      "speaker": "warren",
+      "en": "Mr. Huang, last year you told the public",
+      "zh": "黃先生，去年您對大眾表示，"
+    },
+    {
+      "start": 3.76,
+      "end": 7.6,
+      "speaker": "warren",
+      "en": "that NVIDIA chips are not being smuggled to China.",
+      "zh": "輝達晶片沒有被走私到中國。"
+    },
+    {
+      "start": 7.6,
+      "end": 13.02,
+      "speaker": "warren",
+      "en": "In a Bloomberg interview in November 2025, you said that you, quote,",
+      "zh": "您在 2025 年 11 月接受彭博訪問，\n當時您說，"
+    },
+    {
+      "start": 13.44,
+      "end": 17.09,
+      "speaker": "warren",
+      "en": "“chased down every single concern,” close quote,",
+      "zh": "「逐一追查了每一項疑慮」。"
+    },
+    {
+      "start": 17.09,
+      "end": 21.24,
+      "speaker": "warren",
+      "en": "and you told reporters in May 2025 that, quote,",
+      "zh": "您也在 2025 年 5 月對記者說，"
+    },
+    {
+      "start": 21.66,
+      "end": 25.82,
+      "speaker": "warren",
+      "en": "“there’s no evidence of any chip diversion.”",
+      "zh": "「沒有任何晶片遭轉運的證據。」"
+    },
+    {
+      "start": 26.36,
+      "end": 29.47,
+      "speaker": "warren",
+      "en": "You’re under oath now, so tell me,",
+      "zh": "您已宣誓作證，請您告訴我，"
+    },
+    {
+      "start": 29.47,
+      "end": 34.88,
+      "speaker": "warren",
+      "en": "were NVIDIA’s chips in fact being diverted to China when you made those statements?",
+      "zh": "您發表這些說法時，\n輝達晶片是否確實被轉運到中國？"
+    },
+    {
+      "start": 38.78,
+      "end": 44.46,
+      "speaker": "huang",
+      "en": "Huang: At the time, the reports, the investigations that I knew of,",
+      "zh": "黃仁勳｜當時我所知道的報告與調查，"
+    },
+    {
+      "start": 44.46,
+      "end": 46.9,
+      "speaker": "huang",
+      "en": "largely were related to Megaspeed.",
+      "zh": "大多與 Megaspeed 有關。"
+    },
+    {
+      "start": 47.52,
+      "end": 50.18,
+      "speaker": "huang",
+      "en": "And as I’ve said before, and I still believe now,",
+      "zh": "如我先前所言，我現在仍這麼認為。"
+    },
+    {
+      "start": 50.18,
+      "end": 52.5,
+      "speaker": "huang",
+      "en": "the investigations we did at the time,",
+      "zh": "根據我們當時做的調查，"
+    },
+    {
+      "start": 52.9,
+      "end": 56.62,
+      "speaker": "huang",
+      "en": "we did not believe Megaspeed diverted chips to China.",
+      "zh": "我們不認為 Megaspeed\n曾把晶片轉運到中國。"
+    }
+  ],
+  "focus_cards": [
+    {
+      "start": 29.47,
+      "end": 34.88,
+      "text": "當時晶片是否轉運到中國？"
+    },
+    {
+      "start": 52.9,
+      "end": 56.62,
+      "text": "當時不認為該客戶曾轉運"
+    }
+  ]
+}

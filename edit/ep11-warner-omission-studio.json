@@ -1,0 +1,259 @@
+{
+  "source_start": 4321.5,
+  "source_end": 4393.9,
+  "vertical_style": "fullscreen-news",
+  "caption_style": "sliding",
+  "fullscreen_split": {
+    "mode": "single-camera",
+    "single_center_x": 0.55
+  },
+  "title_lines": [
+    "「為何刪掉遵守出口管制？」",
+    "華納狠抓黃仁勳證詞少一句"
+  ],
+  "english_title": "Sen. Mark Warner Presses Jensen Huang on Omitting Export Control Compliance Line from Senate Testimony",
+  "highlights": {},
+  "credit": "來源 美國參議院銀行委員會   |   當地時間 2026/12/03",
+  "progress_bar": true,
+  "audio_normalize": true,
+  "speaker_labels": {
+    "warner": "華納｜參議員 · Warner",
+    "huang": "黃仁勳｜輝達執行長 · Jensen Huang"
+  },
+  "speaker_colors": {
+    "warner": "#FFFFFF",
+    "huang": "#FFFFFF"
+  },
+  "caption_outline": "#666E7A",
+  "speaker_nameplates": {
+    "warner": {
+      "role": "美國參議員",
+      "name": "華納",
+      "side": "left",
+      "accent": "#FFE08A"
+    },
+    "huang": {
+      "role": "輝達執行長",
+      "name": "黃仁勳",
+      "side": "right",
+      "accent": "#76E5C5"
+    }
+  },
+  "nameplate_spans": [
+    {
+      "speaker": "warner",
+      "start": 0.15,
+      "end": 43.52
+    },
+    {
+      "speaker": "huang",
+      "start": 43.82,
+      "end": 47.15
+    },
+    {
+      "speaker": "warner",
+      "start": 47.45,
+      "end": 48.75
+    },
+    {
+      "speaker": "huang",
+      "start": 49.05,
+      "end": 56.88
+    },
+    {
+      "speaker": "warner",
+      "start": 57.18,
+      "end": 72.25
+    }
+  ],
+  "focus_cards": [
+    {
+      "start": 28.0,
+      "end": 43.0,
+      "text": "證詞刪掉關鍵句\n是否曾違法？",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 57.5,
+      "end": 71.5,
+      "text": "參議員打斷：\n別用開場白拖延",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 1.87,
+      "speaker": "warner",
+      "en": "You are the king of AI.",
+      "zh": "您是 AI 之王。"
+    },
+    {
+      "start": 2.02,
+      "end": 6.88,
+      "speaker": "warner",
+      "en": "You made very clear you had\nan unusual 60 direct reports,",
+      "zh": "您曾說，有多達 60 人\n直接向您報告，這很不尋常。"
+    },
+    {
+      "start": 7.03,
+      "end": 13.0,
+      "speaker": "warner",
+      "en": "because you wanted to know\neverything going on at NVIDIA at all times.",
+      "zh": "因為您希望隨時掌握\n輝達的所有情況。"
+    },
+    {
+      "start": 13.05,
+      "end": 15.36,
+      "speaker": "warner",
+      "en": "There's a remarkable record,",
+      "zh": "這項紀錄\n相當了不起。"
+    },
+    {
+      "start": 15.36,
+      "end": 19.2,
+      "speaker": "warner",
+      "en": "but that all indicated\nthat everything ends with you.",
+      "zh": "但這也顯示，\n凡事最終都由您負責。"
+    },
+    {
+      "start": 19.22,
+      "end": 24.26,
+      "speaker": "warner",
+      "en": "In fact, the market clearly\nreflected that when you were removed.",
+      "zh": "事實上，您被撤換時，\n市場反應也清楚反映了這一點。"
+    },
+    {
+      "start": 24.46,
+      "end": 28.01,
+      "speaker": "warner",
+      "en": "One thing struck me\nin your statement this morning.",
+      "zh": "今早的陳述裡，\n有一點讓我注意到。"
+    },
+    {
+      "start": 28.03,
+      "end": 33.47,
+      "speaker": "warner",
+      "en": "You removed a line from your House\ntestimony a couple of days earlier:",
+      "zh": "您今天的證詞省去了\n幾天前在眾議院說的一句話："
+    },
+    {
+      "start": 33.47,
+      "end": 36.56,
+      "speaker": "warner",
+      "en": "that NVIDIA complied with\nall U.S. export controls.",
+      "zh": "輝達遵守所有\n美國出口管制規定。"
+    },
+    {
+      "start": 36.58,
+      "end": 38.18,
+      "speaker": "warner",
+      "en": "You left that out today.",
+      "zh": "您今天沒提到這句。"
+    },
+    {
+      "start": 38.69,
+      "end": 43.07,
+      "speaker": "warner",
+      "en": "Are you now willing to acknowledge\nthat NVIDIA had violated those laws?",
+      "zh": "您現在願意承認，\n輝達曾違反這些規定嗎？"
+    },
+    {
+      "start": 44.22,
+      "end": 45.23,
+      "speaker": "huang",
+      "en": "No, sir.",
+      "zh": "不，參議員。"
+    },
+    {
+      "start": 45.92,
+      "end": 47.69,
+      "speaker": "warner",
+      "en": "Why did you take\nthe sentence out then?",
+      "zh": "那您為什麼\n刪掉這句？"
+    },
+    {
+      "start": 47.79,
+      "end": 52.0,
+      "speaker": "huang",
+      "en": "Because I had two opportunities\nto give opening statements,",
+      "zh": "因為我有兩次機會\n發表開場陳述，"
+    },
+    {
+      "start": 52.02,
+      "end": 56.1,
+      "speaker": "huang",
+      "en": "I thought it was a good opportunity\nto add more content. And so—",
+      "zh": "我想正好可以\n補充更多內容，所以……"
+    },
+    {
+      "start": 56.11,
+      "end": 60.13,
+      "speaker": "warner",
+      "en": "Excuse me. I'm not going to let you\nfilibuster your opening statement.",
+      "zh": "抱歉，我不會讓您用\n開場陳述來拖時間。"
+    },
+    {
+      "start": 60.45,
+      "end": 65.94,
+      "speaker": "warner",
+      "en": "In the House, you specifically said NVIDIA\ncomplied with all U.S. export control laws.",
+      "zh": "在眾議院，您明確說過，\n輝達遵守美國所有出口管制法規。"
+    },
+    {
+      "start": 66.03,
+      "end": 70.81,
+      "speaker": "warner",
+      "en": "It is more than a passing fancy\nthat you omitted that today.",
+      "zh": "您今天省略這句話，\n這不是一件小事。"
+    },
+    {
+      "start": 70.83,
+      "end": 72.4,
+      "speaker": "warner",
+      "en": "Let's move on.",
+      "zh": "我們談下一題。"
+    }
+  ],
+  "source_punch_ins": [],
+  "layout": {
+    "ticker_y_offset": 80,
+    "ticker_fs": 36,
+    "title_positions": [
+      {
+        "x": 540,
+        "y": 204
+      },
+      {
+        "x": 540,
+        "y": 86
+      }
+    ],
+    "title_sizes": [
+      74,
+      81
+    ],
+    "nameplate_y": 1178,
+    "nameplate_left_y": 1178,
+    "nameplate_left_x": 700,
+    "nameplate_h": 96,
+    "nameplate_role_fs": 30,
+    "nameplate_name_fs": 48,
+    "card_y": 1095,
+    "card_x": 340,
+    "card_fs": 60,
+    "credit_y": 1832,
+    "credit_x": 43,
+    "credit_fs": 34,
+    "caption_x": 46,
+    "caption_y": 1296,
+    "caption_w": 988,
+    "caption_h": 340,
+    "zh_top_offset": 46,
+    "en_top_offset": 214,
+    "zh_fs": 70,
+    "en_fs": 44,
+    "bar_y": 1650
+  },
+  "output_format": "youtube-vertical"
+}

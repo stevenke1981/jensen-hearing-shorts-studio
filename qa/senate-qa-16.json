@@ -1,0 +1,902 @@
+{
+  "status": "PASS",
+  "source": {
+    "feed": "C-SPAN",
+    "feed_url": "https://www.youtube.com/watch?v=KHXsEA4Pg18",
+    "hearing": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+    "source_sha256": "1f7c192b104cb7f7c3345102478ad28399a2d8be89ee59c1fbaed14852d2abb3"
+  },
+  "scope": "One continuous Van Hollen exchange. The first question asks when the relationship with Alice Huang started and ended. The cut includes Huang correcting the year aloud and the follow-up on business dealings, up to his answer that his business team managed them.",
+  "transcription": "OpenAI Whisper large-v3-turbo Q5_0 in local whisper.cpp",
+  "date_check": {
+    "source_pcm_window_seconds": [
+      4263,
+      4295
+    ],
+    "start_as_described": "Second half of 2024, late 2024",
+    "end_as_corrected": "Late 2025 or early 2026, approximate",
+    "edited_audio_preserves_spoken_correction": true
+  },
+  "technical_checks": {
+    "status": "PASS",
+    "source_file_sha256_matches_metadata": "PASS",
+    "source_pcm_zero_shift_correlation": 0.999938,
+    "pcm_samples_compared_16khz_mono": 1588000,
+    "audio_is_original_continuous_source": "PASS",
+    "full_decode": "PASS",
+    "original_aac_packet_hash": "SHA256=1a0c17defa3b83c4eaab780e850b1e93f431b3e2dc7814a8360aa6fea3c09bc2",
+    "revised_aac_packet_hash": "SHA256=1a0c17defa3b83c4eaab780e850b1e93f431b3e2dc7814a8360aa6fea3c09bc2",
+    "aac_packet_payload_matches_prior": "PASS",
+    "prior_srt_file_sha256": "ca02a7b17d5cd8fedd71559411b8297e6bc20f67081929818f30ae69f8b6ac50",
+    "revised_srt_file_sha256": "ca02a7b17d5cd8fedd71559411b8297e6bc20f67081929818f30ae69f8b6ac50",
+    "srt_identical_to_prior": "PASS",
+    "timeline_and_all_subtitle_cues_identical_to_prior": "PASS",
+    "faststart": "PASS",
+    "picture": "1080×1920 H.264 yuv420p 30fps",
+    "audio": "48 kHz stereo AAC",
+    "output_frames": 2978,
+    "source_duration_seconds": 99.25,
+    "video_duration_seconds": 99.266667,
+    "audio_duration_seconds": 99.25,
+    "audio_video_length_difference_seconds": 0.016667,
+    "bilingual_cues": 28,
+    "srt_matches_ass_text_grid_and_speaker_style": "PASS",
+    "speaker_color_pixel_evidence": {
+      "Opening question": {
+        "seconds": 2.57,
+        "speaker": "van-hollen",
+        "zh": {
+          "van-hollen": 2200,
+          "huang": 0
+        },
+        "en": {
+          "van-hollen": 1180,
+          "huang": 0
+        }
+      },
+      "Middle of push": {
+        "seconds": 10.2,
+        "speaker": "huang",
+        "zh": {
+          "van-hollen": 0,
+          "huang": 1590
+        },
+        "en": {
+          "van-hollen": 0,
+          "huang": 616
+        }
+      },
+      "Closing of push": {
+        "seconds": 10.6,
+        "speaker": "huang",
+        "zh": {
+          "van-hollen": 0,
+          "huang": 1594
+        },
+        "en": {
+          "van-hollen": 0,
+          "huang": 621
+        }
+      },
+      "Start date": {
+        "seconds": 14.63,
+        "speaker": "huang",
+        "zh": {
+          "van-hollen": 0,
+          "huang": 1594
+        },
+        "en": {
+          "van-hollen": 0,
+          "huang": 625
+        }
+      },
+      "Corrected end date": {
+        "seconds": 21.27,
+        "speaker": "huang",
+        "zh": {
+          "van-hollen": 0,
+          "huang": 1575
+        },
+        "en": {
+          "van-hollen": 0,
+          "huang": 732
+        }
+      },
+      "Next question": {
+        "seconds": 24.1,
+        "speaker": "van-hollen",
+        "zh": {
+          "van-hollen": 1540,
+          "huang": 0
+        },
+        "en": {
+          "van-hollen": 1000,
+          "huang": 0
+        }
+      },
+      "Second answer": {
+        "seconds": 48.1,
+        "speaker": "huang",
+        "zh": {
+          "van-hollen": 0,
+          "huang": 1975
+        },
+        "en": {
+          "van-hollen": 0,
+          "huang": 840
+        }
+      },
+      "Third answer": {
+        "seconds": 61.37,
+        "speaker": "huang",
+        "zh": {
+          "van-hollen": 0,
+          "huang": 1376
+        },
+        "en": {
+          "van-hollen": 0,
+          "huang": 432
+        }
+      },
+      "Fourth answer": {
+        "seconds": 77.6,
+        "speaker": "huang",
+        "zh": {
+          "van-hollen": 0,
+          "huang": 2232
+        },
+        "en": {
+          "van-hollen": 0,
+          "huang": 840
+        }
+      },
+      "Business dealings": {
+        "seconds": 92.4,
+        "speaker": "huang",
+        "zh": {
+          "van-hollen": 0,
+          "huang": 2028
+        },
+        "en": {
+          "van-hollen": 0,
+          "huang": 1067
+        }
+      },
+      "Final words": {
+        "seconds": 98.97,
+        "speaker": "huang",
+        "zh": {
+          "van-hollen": 0,
+          "huang": 2006
+        },
+        "en": {
+          "van-hollen": 0,
+          "huang": 962
+        }
+      }
+    },
+    "animated_focus_cards": 4,
+    "all_cards_have_ass_animation": "PASS",
+    "pure_text_credit": "PASS",
+    "no_orange_header_panel": "PASS",
+    "strong_orange_fraction_maximum_in_header": 3.3e-05,
+    "preview_frame_times_seconds": [
+      2.57,
+      10.2,
+      14.63,
+      21.27,
+      24.1,
+      92.4
+    ],
+    "mp4_sha256": "5ce0dc170406861322582585dc8f6b178aa38ea7358fc1a4ff13c6e0041a338d",
+    "mp4_bytes": 14890540
+  },
+  "motion_checks": {
+    "status": "PASS",
+    "checked_mp4_sha256": "5ce0dc170406861322582585dc8f6b178aa38ea7358fc1a4ff13c6e0041a338d",
+    "samples": [
+      {
+        "push": 1,
+        "stage": "before",
+        "at_seconds": 9.833,
+        "correlation": {
+          "expected": 0.9942,
+          "base": 0.9942,
+          "close": -0.1148
+        }
+      },
+      {
+        "push": 1,
+        "stage": "during",
+        "at_seconds": 10.2,
+        "correlation": {
+          "expected": 0.9555,
+          "base": 0.1378,
+          "close": 0.116
+        }
+      },
+      {
+        "push": 1,
+        "stage": "settled",
+        "at_seconds": 10.833,
+        "correlation": {
+          "expected": 0.927,
+          "base": -0.1349,
+          "close": 0.927
+        }
+      },
+      {
+        "push": 1,
+        "stage": "returned",
+        "at_seconds": 22.633,
+        "correlation": {
+          "expected": 0.9943,
+          "base": 0.9943,
+          "close": -0.078
+        }
+      },
+      {
+        "push": 2,
+        "stage": "before",
+        "at_seconds": 45.7,
+        "correlation": {
+          "expected": 0.9944,
+          "base": 0.9944,
+          "close": -0.1581
+        }
+      },
+      {
+        "push": 2,
+        "stage": "during",
+        "at_seconds": 46.033,
+        "correlation": {
+          "expected": 0.9754,
+          "base": 0.1036,
+          "close": 0.097
+        }
+      },
+      {
+        "push": 2,
+        "stage": "settled",
+        "at_seconds": 46.667,
+        "correlation": {
+          "expected": 0.9322,
+          "base": -0.1255,
+          "close": 0.9322
+        }
+      },
+      {
+        "push": 2,
+        "stage": "returned",
+        "at_seconds": 50.5,
+        "correlation": {
+          "expected": 0.9941,
+          "base": 0.9941,
+          "close": -0.0978
+        }
+      },
+      {
+        "push": 3,
+        "stage": "before",
+        "at_seconds": 56.6,
+        "correlation": {
+          "expected": 0.9944,
+          "base": 0.9944,
+          "close": -0.1429
+        }
+      },
+      {
+        "push": 3,
+        "stage": "during",
+        "at_seconds": 56.933,
+        "correlation": {
+          "expected": 0.9751,
+          "base": 0.1368,
+          "close": 0.0713
+        }
+      },
+      {
+        "push": 3,
+        "stage": "settled",
+        "at_seconds": 57.567,
+        "correlation": {
+          "expected": 0.9301,
+          "base": -0.0966,
+          "close": 0.9301
+        }
+      },
+      {
+        "push": 3,
+        "stage": "returned",
+        "at_seconds": 62.667,
+        "correlation": {
+          "expected": 0.9944,
+          "base": 0.9944,
+          "close": -0.11
+        }
+      },
+      {
+        "push": 4,
+        "stage": "before",
+        "at_seconds": 75.1,
+        "correlation": {
+          "expected": 0.9943,
+          "base": 0.9943,
+          "close": -0.1311
+        }
+      },
+      {
+        "push": 4,
+        "stage": "during",
+        "at_seconds": 75.433,
+        "correlation": {
+          "expected": 0.9742,
+          "base": 0.0924,
+          "close": 0.025
+        }
+      },
+      {
+        "push": 4,
+        "stage": "settled",
+        "at_seconds": 76.067,
+        "correlation": {
+          "expected": 0.9314,
+          "base": -0.1241,
+          "close": 0.9314
+        }
+      },
+      {
+        "push": 4,
+        "stage": "returned",
+        "at_seconds": 79.733,
+        "correlation": {
+          "expected": 0.9943,
+          "base": 0.9943,
+          "close": -0.0868
+        }
+      },
+      {
+        "push": 5,
+        "stage": "before",
+        "at_seconds": 89.833,
+        "correlation": {
+          "expected": 0.9944,
+          "base": 0.9944,
+          "close": -0.1246
+        }
+      },
+      {
+        "push": 5,
+        "stage": "during",
+        "at_seconds": 90.167,
+        "correlation": {
+          "expected": 0.96,
+          "base": 0.0847,
+          "close": 0.018
+        }
+      },
+      {
+        "push": 5,
+        "stage": "settled",
+        "at_seconds": 90.8,
+        "correlation": {
+          "expected": 0.9343,
+          "base": -0.102,
+          "close": 0.9343
+        }
+      },
+      {
+        "push": 5,
+        "stage": "final_frame",
+        "at_seconds": 99.233,
+        "correlation": {
+          "expected": 0.9321,
+          "base": -0.1684,
+          "close": 0.9321
+        }
+      }
+    ]
+  },
+  "style": {
+    "vertical_style": "bold-news",
+    "speaker_colors": {
+      "van-hollen": "#FFE08A",
+      "huang": "#89F1DC"
+    },
+    "source_crop": {
+      "zoom": 1.29,
+      "center_x": 0.543,
+      "center_y": 0
+    },
+    "source_punch_ins": [
+      {
+        "start": 9.93,
+        "end": 22.6,
+        "zoom": 2.01,
+        "center_x": 0.752,
+        "center_y": 0.27,
+        "push_in_seconds": 0.55
+      },
+      {
+        "start": 45.77,
+        "end": 50.46,
+        "zoom": 2.01,
+        "center_x": 0.752,
+        "center_y": 0.27,
+        "push_in_seconds": 0.55
+      },
+      {
+        "start": 56.67,
+        "end": 62.62,
+        "zoom": 2.01,
+        "center_x": 0.752,
+        "center_y": 0.27,
+        "push_in_seconds": 0.55
+      },
+      {
+        "start": 75.17,
+        "end": 79.69,
+        "zoom": 2.01,
+        "center_x": 0.752,
+        "center_y": 0.27,
+        "push_in_seconds": 0.55
+      },
+      {
+        "start": 89.91,
+        "end": 99.25,
+        "zoom": 2.01,
+        "center_x": 0.752,
+        "center_y": 0.27,
+        "push_in_seconds": 0.55
+      }
+    ]
+  },
+  "self_review": {
+    "status": "PASS",
+    "viewport": [
+      360,
+      640
+    ],
+    "initial_issue": "At two first-answer sampling points the chin sat on the bottom edge.",
+    "refinement": "Move the close-up down by about eight source pixels and leave additional room with a 2.01x scale.",
+    "representative_frames_seconds": [
+      2.57,
+      14.63,
+      21.27,
+      48.1,
+      61.37,
+      77.6,
+      92.4,
+      98.97
+    ],
+    "after_image": ".work/senate-redo-16/mobile-answer-check.jpg",
+    "before_after_image": ".work/senate-redo-16/remake-comparison.jpg",
+    "lower_third_remnants_review": "PASS",
+    "lower_third_neutral_light_strip_samples": [
+      {
+        "seconds": 2.57,
+        "max_neutral_light_row_fraction": 0.0857
+      },
+      {
+        "seconds": 14.63,
+        "max_neutral_light_row_fraction": 0.0095
+      },
+      {
+        "seconds": 21.27,
+        "max_neutral_light_row_fraction": 0.0127
+      },
+      {
+        "seconds": 24.1,
+        "max_neutral_light_row_fraction": 0.0889
+      },
+      {
+        "seconds": 48.1,
+        "max_neutral_light_row_fraction": 0.0
+      },
+      {
+        "seconds": 61.37,
+        "max_neutral_light_row_fraction": 0.0127
+      },
+      {
+        "seconds": 77.6,
+        "max_neutral_light_row_fraction": 0.0095
+      },
+      {
+        "seconds": 92.4,
+        "max_neutral_light_row_fraction": 0.0095
+      },
+      {
+        "seconds": 98.97,
+        "max_neutral_light_row_fraction": 0.0127
+      }
+    ],
+    "visual_caveat": "The 640 by 360 source softens in the close-up."
+  },
+  "initial_render_wall_seconds": 51.099,
+  "final_render_wall_seconds": 54.078,
+  "independent_review": {
+    "status": "PASS",
+    "checked_mp4_sha256": "5ce0dc170406861322582585dc8f6b178aa38ea7358fc1a4ff13c6e0041a338d",
+    "cut_seconds": 99.25,
+    "mp4_duration_seconds": 99.266667,
+    "source_range_seconds": [
+      4265.43,
+      4364.68
+    ],
+    "sample_frame_count": 68,
+    "sample_groups": {
+      "opening-tail": {
+        "evidence": ".work/senate-20/review/mobile-16-5ce0dc17/opening-tail.jpg",
+        "frame_indices": [
+          0,
+          23,
+          77,
+          395,
+          2918,
+          2977
+        ],
+        "times_seconds": [
+          0.0,
+          0.767,
+          2.567,
+          13.167,
+          97.267,
+          99.233
+        ]
+      },
+      "long-captions": {
+        "evidence": ".work/senate-20/review/mobile-16-5ce0dc17/long-captions.jpg",
+        "frame_indices": [
+          1583,
+          77,
+          862,
+          995,
+          395,
+          535
+        ],
+        "times_seconds": [
+          52.767,
+          2.567,
+          28.733,
+          33.167,
+          13.167,
+          17.833
+        ]
+      },
+      "card-1": {
+        "evidence": ".work/senate-20/review/mobile-16-5ce0dc17/card-1.jpg",
+        "frame_indices": [
+          12,
+          16,
+          103,
+          190,
+          192
+        ],
+        "times_seconds": [
+          0.4,
+          0.533,
+          3.433,
+          6.333,
+          6.4
+        ]
+      },
+      "card-2": {
+        "evidence": ".work/senate-20/review/mobile-16-5ce0dc17/card-2.jpg",
+        "frame_indices": [
+          379,
+          383,
+          440,
+          496,
+          498
+        ],
+        "times_seconds": [
+          12.633,
+          12.767,
+          14.667,
+          16.533,
+          16.6
+        ]
+      },
+      "card-3": {
+        "evidence": ".work/senate-20/review/mobile-16-5ce0dc17/card-3.jpg",
+        "frame_indices": [
+          596,
+          600,
+          639,
+          677,
+          679
+        ],
+        "times_seconds": [
+          19.867,
+          20.0,
+          21.3,
+          22.567,
+          22.633
+        ]
+      },
+      "card-4": {
+        "evidence": ".work/senate-20/review/mobile-16-5ce0dc17/card-4.jpg",
+        "frame_indices": [
+          2697,
+          2701,
+          2773,
+          2846,
+          2847
+        ],
+        "times_seconds": [
+          89.9,
+          90.033,
+          92.433,
+          94.867,
+          94.9
+        ]
+      },
+      "push-1": {
+        "evidence": ".work/senate-20/review/mobile-16-5ce0dc17/push-1.jpg",
+        "frame_indices": [
+          297,
+          303,
+          309,
+          316,
+          677,
+          678
+        ],
+        "times_seconds": [
+          9.9,
+          10.1,
+          10.3,
+          10.533,
+          22.567,
+          22.6
+        ]
+      },
+      "push-2": {
+        "evidence": ".work/senate-20/review/mobile-16-5ce0dc17/push-2.jpg",
+        "frame_indices": [
+          1373,
+          1379,
+          1384,
+          1391,
+          1513,
+          1514
+        ],
+        "times_seconds": [
+          45.767,
+          45.967,
+          46.133,
+          46.367,
+          50.433,
+          50.467
+        ]
+      },
+      "push-3": {
+        "evidence": ".work/senate-20/review/mobile-16-5ce0dc17/push-3.jpg",
+        "frame_indices": [
+          1700,
+          1706,
+          1711,
+          1718,
+          1878,
+          1879
+        ],
+        "times_seconds": [
+          56.667,
+          56.867,
+          57.033,
+          57.267,
+          62.6,
+          62.633
+        ]
+      },
+      "push-4": {
+        "evidence": ".work/senate-20/review/mobile-16-5ce0dc17/push-4.jpg",
+        "frame_indices": [
+          2255,
+          2261,
+          2266,
+          2273,
+          2390,
+          2391
+        ],
+        "times_seconds": [
+          75.167,
+          75.367,
+          75.533,
+          75.767,
+          79.667,
+          79.7
+        ]
+      },
+      "push-5": {
+        "evidence": ".work/senate-20/review/mobile-16-5ce0dc17/push-5.jpg",
+        "frame_indices": [
+          2697,
+          2703,
+          2708,
+          2715,
+          2976,
+          2977
+        ],
+        "times_seconds": [
+          89.9,
+          90.1,
+          90.267,
+          90.5,
+          99.2,
+          99.233
+        ]
+      },
+      "source-anchors-1": {
+        "evidence": ".work/senate-20/review/mobile-16-5ce0dc17/source-anchors-1.jpg",
+        "frame_indices": [
+          78,
+          300,
+          306,
+          318,
+          439,
+          639
+        ],
+        "times_seconds": [
+          2.6,
+          10.0,
+          10.2,
+          10.6,
+          14.633,
+          21.3
+        ]
+      },
+      "source-anchors-2": {
+        "evidence": ".work/senate-20/review/mobile-16-5ce0dc17/source-anchors-2.jpg",
+        "frame_indices": [
+          723,
+          1443,
+          1842,
+          2328,
+          2772,
+          2970
+        ],
+        "times_seconds": [
+          24.1,
+          48.1,
+          61.4,
+          77.6,
+          92.4,
+          99.0
+        ]
+      }
+    },
+    "method": "從受驗實檔獨立解碼並實看 68 張 360 × 640 手機畫格。",
+    "source_punch_in_windows_seconds": [
+      [
+        9.93,
+        22.6
+      ],
+      [
+        45.77,
+        50.46
+      ],
+      [
+        56.67,
+        62.62
+      ],
+      [
+        75.17,
+        79.69
+      ],
+      [
+        89.91,
+        99.25
+      ]
+    ],
+    "card_windows_seconds": [
+      [
+        0.45,
+        6.39
+      ],
+      [
+        12.7,
+        16.59
+      ],
+      [
+        19.93,
+        22.61
+      ],
+      [
+        89.95,
+        94.9
+      ]
+    ],
+    "criteria": [
+      {
+        "dimension": "構圖、視覺層級與取景",
+        "weight": 20,
+        "rating": 5,
+        "observation": "雙人原構圖交代范霍倫提問，五段聚焦右側黃仁勳。受驗近景保留髮頂與下巴。",
+        "evidence": [
+          ".work/senate-20/review/mobile-16-5ce0dc17/opening-tail.jpg",
+          ".work/senate-20/review/mobile-16-5ce0dc17/source-anchors-2.jpg",
+          ".work/senate-20/review/mobile-16-5ce0dc17/push-5.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "字體、可讀性與資訊清楚度",
+        "weight": 15,
+        "rating": 4,
+        "observation": "長句分成兩行，范霍倫淡金及黃仁勳薄荷青的繁中和英文一致。底部來源文字在 360 寬度稍小，仍可辨。",
+        "evidence": [
+          ".work/senate-20/review/mobile-16-5ce0dc17/long-captions.jpg",
+          ".work/senate-20/review/mobile-16-5ce0dc17/card-1.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "配色、對比與影像",
+        "weight": 20,
+        "rating": 4,
+        "observation": "白黃標題直接置於深底。近景放大令原影像稍柔，表情與字色仍清楚。",
+        "evidence": [
+          ".work/senate-20/review/mobile-16-5ce0dc17/opening-tail.jpg",
+          ".work/senate-20/review/mobile-16-5ce0dc17/card-2.jpg",
+          ".work/senate-20/review/mobile-16-5ce0dc17/push-5.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "間距、一致性與細節",
+        "weight": 15,
+        "rating": 5,
+        "observation": "四張字卡及圖示未碰到人物、等高雙語區與純文字 C-SPAN 來源。",
+        "evidence": [
+          ".work/senate-20/review/mobile-16-5ce0dc17/card-1.jpg",
+          ".work/senate-20/review/mobile-16-5ce0dc17/card-2.jpg",
+          ".work/senate-20/review/mobile-16-5ce0dc17/card-3.jpg",
+          ".work/senate-20/review/mobile-16-5ce0dc17/card-4.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "運鏡與畫面連續性",
+        "weight": 15,
+        "rating": 5,
+        "observation": "五次推近皆查前、中、到位。第 1 至 4 窗各於 22.600、50.467、62.633、79.700 秒切回雙人。最末近景維持至 99.233 秒，雙語末句仍完整。",
+        "evidence": [
+          ".work/senate-20/review/mobile-16-5ce0dc17/push-1.jpg",
+          ".work/senate-20/review/mobile-16-5ce0dc17/push-2.jpg",
+          ".work/senate-20/review/mobile-16-5ce0dc17/push-3.jpg",
+          ".work/senate-20/review/mobile-16-5ce0dc17/push-4.jpg",
+          ".work/senate-20/review/mobile-16-5ce0dc17/push-5.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "版型參考、風格與用途",
+        "weight": 15,
+        "rating": 5,
+        "observation": "人物焦點版保住原機位脈絡與提問、回答層級。開頭問關係起訖，字卡與黃仁勳更正的 2026 年初相符。",
+        "evidence": [
+          ".work/senate-20/review/mobile-16-5ce0dc17/source-anchors-1.jpg",
+          ".work/senate-20/review/mobile-16-5ce0dc17/card-3.jpg",
+          ".work/senate-20/review/mobile-16-5ce0dc17/card-4.jpg"
+        ],
+        "status": "PASS"
+      }
+    ],
+    "weighted_score": 93.0,
+    "critical_defects": 0,
+    "minor_findings": [
+      "近景的 48.10、61.40 秒等畫格下巴留白較窄，仍可見完整臉。",
+      "部分近景左邊緣留有細線，來自原片分割畫面。"
+    ],
+    "facebook_app_playback": "NOT_RUN",
+    "scope": "本機手機尺寸畫格與動態抽查，音軌與逐字時間另有技術驗收。"
+  },
+  "facebook_app_playback": "NOT_RUN",
+  "output": {
+    "file": "delivery/16-van-hollen-huang-original.mp4",
+    "subtitles": "subtitles/16-van-hollen-huang-bilingual.srt",
+    "preview": "qa/16-van-hollen-huang-preview.jpg",
+    "edit": "edit/16-van-hollen-huang.json",
+    "sha256": "5ce0dc170406861322582585dc8f6b178aa38ea7358fc1a4ff13c6e0041a338d"
+  }
+}

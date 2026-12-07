@@ -1,0 +1,137 @@
+{
+  "source_start": 239.4,
+  "source_end": 285.85,
+  "credit": "影片來源　TMZ DC",
+  "openai_voices": {
+    "massie": "cedar",
+    "cotton": "ash"
+  },
+  "openai_tones": {
+    "massie": "Candid Taiwan Mandarin street-interview answer. Start matter of fact, using short natural pauses and deliberate stress on the point being argued. A firm response can sound brisk but must stay clear. Do not exaggerate the performance.",
+    "cotton": "Taiwan Mandarin news reporter in a street interview. Sound curious and alert; use a light upward inflection for real questions, and a calm, direct pace for follow-ups."
+  },
+  "openai_speed": 1.0,
+  "dub_tempo": 1.12,
+  "source_crop": {
+    "zoom": 1.2121212121212122,
+    "center_x": 0.5625,
+    "center_y": 0.44027778
+  },
+  "cues": [
+    {
+      "start": 0.06,
+      "end": 5.94,
+      "speaker": "cotton",
+      "en": "Cotton: If the biggest company in America is secretly selling things,",
+      "zh": "記者｜假如美國最大的公司\n背地裡在賣東西，",
+      "dub": "如果美國最大的公司暗中賣東西，"
+    },
+    {
+      "start": 5.94,
+      "end": 10.02,
+      "speaker": "cotton",
+      "en": "let’s just take AI out of it, to our adversary that helps them in some way,",
+      "zh": "先不談 AI，賣給我們的對手，還讓對方受益，",
+      "dub": "先不談人工智慧。賣給對手，還讓對方受益。"
+    },
+    {
+      "start": 10.02,
+      "end": 14.6,
+      "speaker": "cotton",
+      "en": "and we don’t know about it as a society, is that not a bad thing?",
+      "zh": "而社會大眾毫不知情，這難道不是壞事嗎？",
+      "dub": "社會大眾卻毫不知情，這難道不是壞事嗎？",
+      "openai_tone": "Serious, rising question on the last clause."
+    },
+    {
+      "start": 15.06,
+      "end": 16.32,
+      "speaker": "cotton",
+      "en": "You don’t think that’s a bad thing?",
+      "zh": "你不覺得這樣不好嗎？",
+      "dub": "你不覺得不妥？",
+      "openai_tone": "Brief, incredulous question."
+    },
+    {
+      "start": 16.32,
+      "end": 20.52,
+      "speaker": "massie",
+      "en": "Massie: You sound totally brainwashed. Break out of it. Break out of it.",
+      "zh": "馬西｜你像是被徹底洗腦了。\n醒醒吧，醒醒吧。",
+      "dub": "你像是被徹底洗腦了。醒醒吧，醒醒吧。",
+      "openai_tone": "Blunt and animated. Clearly separate the repeated phrase."
+    },
+    {
+      "start": 20.52,
+      "end": 23.94,
+      "speaker": "massie",
+      "en": "It’s the CEOs and it’s the government that’s playing you",
+      "zh": "企業執行長和政府在耍你，",
+      "dub": "企業執行長和政府在耍你。"
+    },
+    {
+      "start": 23.94,
+      "end": 27.32,
+      "speaker": "massie",
+      "en": "so that you won’t get the knowledge that they have.",
+      "zh": "好讓你接觸不到他們掌握的知識。"
+    },
+    {
+      "start": 27.6,
+      "end": 29.36,
+      "speaker": "massie",
+      "en": "They want to keep it for themselves.",
+      "zh": "他們想自己獨占。"
+    },
+    {
+      "start": 29.36,
+      "end": 33.08,
+      "speaker": "massie",
+      "en": "It’s not about keeping it from China, it’s about keeping it from you.",
+      "zh": "他們防的不是中國，而是你。",
+      "dub": "他們防的不是中國，是你。",
+      "openai_tone": "Firm, place a slight emphasis on the last word."
+    },
+    {
+      "start": 33.86,
+      "end": 37.95,
+      "speaker": "massie",
+      "en": "If they have the right to keep Jensen Huang from selling chips",
+      "zh": "要是他們有權\n不准黃仁勳賣晶片，"
+    },
+    {
+      "start": 37.95,
+      "end": 40.78,
+      "speaker": "massie",
+      "en": "to anybody they want, then they’re gonna keep…",
+      "zh": "想擋誰就擋誰，那他們接著就會……",
+      "dub": "想擋誰就擋誰，那接著……"
+    },
+    {
+      "start": 40.78,
+      "end": 44.39,
+      "speaker": "massie",
+      "en": "Eventually, they’re gonna try to keep it from you being able to use it",
+      "zh": "到最後，他們會想辦法限制你使用這項技術，",
+      "dub": "最後他們會限制你使用這項技術。"
+    },
+    {
+      "start": 44.39,
+      "end": 46.28,
+      "speaker": "massie",
+      "en": "anywhere but on their servers.",
+      "zh": "讓你只能在他們的伺服器上使用。",
+      "dub": "只能在他們的伺服器上用。"
+    }
+  ],
+  "title_lines": [
+    "馬西談輝達晶片",
+    "憂民眾只能在",
+    "企業伺服器上用 AI"
+  ],
+  "highlights": {
+    "只能": "red",
+    "企業伺服器": "yellow"
+  },
+  "eyebrow": "美國眾議員受訪｜2026.12.02"
+}

@@ -1,0 +1,451 @@
+1
+00:00:01,080 --> 00:00:02,080
+Senator Britt.
+
+2
+00:00:02,130 --> 00:00:07,810
+Thank you, Mr. Chairman. I appreciate the opportunity to be here.
+
+3
+00:00:07,890 --> 00:00:12,440
+I've listened to you over the last hour or so.
+
+4
+00:00:12,810 --> 00:00:15,340
+I want to clarify something.
+
+5
+00:00:15,380 --> 00:00:20,640
+Do you believe that the Chinese Communist Party, China in general,
+
+6
+00:00:20,640 --> 00:00:25,430
+pose a national security risk to our nation and its citizens?
+
+7
+00:00:25,560 --> 00:00:27,230
+Yes, I do.
+
+8
+00:00:27,230 --> 00:00:33,600
+Okay. Do you believe that your company produces
+
+9
+00:00:33,600 --> 00:00:42,840
+one of the most powerful and transformational products that there is?
+
+10
+00:00:43,880 --> 00:00:46,020
+I appreciate you characterizing it that way.
+
+11
+00:00:46,020 --> 00:00:50,630
+And I believe NVIDIA builds the world's most advanced computing technologies.
+
+12
+00:00:50,630 --> 00:00:56,130
+And with those technologies, you could strengthen your military.
+
+13
+00:00:56,190 --> 00:01:01,530
+You could use it for intelligence gathering, for surveillance,
+
+14
+00:01:01,590 --> 00:01:05,210
+and also opportunity for prosperity.
+
+15
+00:01:05,250 --> 00:01:09,470
+So both prosperity for a nation and national security,
+
+16
+00:01:09,470 --> 00:01:14,780
+the product that you make is instrumental in that. Is that correct?
+
+17
+00:01:14,780 --> 00:01:18,160
+Yes, Senator, because computing technology is general purpose.
+
+18
+00:01:18,520 --> 00:01:23,780
+So do you believe that your company should be permitted
+
+19
+00:01:23,780 --> 00:01:27,130
+to sell your product to China?
+
+20
+00:01:28,740 --> 00:01:33,220
+Only if the U.S. government determines that it is policy to do so.
+
+21
+00:01:33,360 --> 00:01:35,120
+My question is, what do you believe, though?
+
+22
+00:01:35,120 --> 00:01:39,280
+Have you been advocating that you be able to sell your product to China?
+
+23
+00:01:39,400 --> 00:01:41,860
+I've been very clear about what I've been advocating,
+
+24
+00:01:41,860 --> 00:01:46,900
+and I advocated it again today, that America should have the most advanced first.
+
+25
+00:01:46,900 --> 00:01:49,520
+Yeah, but just real quick, I only have a few minutes.
+
+26
+00:01:49,520 --> 00:01:56,760
+But do you believe your product should be sold to China or those affiliated with China?
+
+27
+00:01:56,860 --> 00:02:02,530
+I believe that previous-generation technologies should be able to compete
+
+28
+00:02:02,530 --> 00:02:06,060
+around the world so that American technology—
+
+29
+00:02:06,060 --> 00:02:07,680
+So that's a yes?
+
+30
+00:02:09,860 --> 00:02:14,120
+Only if the United States government determines it to be policy.
+
+31
+00:02:14,120 --> 00:02:19,160
+Yeah, but when you speak with the leaders of this nation and in the administration,
+
+32
+00:02:19,160 --> 00:02:23,920
+do you advocate for us being able to sell it
+
+33
+00:02:23,920 --> 00:02:26,090
+to China or a Chinese-affiliated company?
+
+34
+00:02:26,320 --> 00:02:27,020
+I advocate—
+
+35
+00:02:27,020 --> 00:02:27,560
+Yes or no?
+
+36
+00:02:27,560 --> 00:02:32,060
+I advocate that previous-generation technologies should be able to compete globally.
+
+37
+00:02:32,860 --> 00:02:34,920
+And that's very important to differentiate.
+
+38
+00:02:35,020 --> 00:02:36,960
+So that's a yes. So that's a yes.
+
+39
+00:02:36,980 --> 00:02:38,020
+So I am really struggling—
+
+40
+00:02:38,020 --> 00:02:39,600
+It is more nuanced than that, ma'am.
+
+41
+00:02:39,650 --> 00:02:43,310
+I'm struggling, though, if you believe that China and the CCP
+
+42
+00:02:43,310 --> 00:02:47,980
+pose a national security risk for America and for American citizens,
+
+43
+00:02:47,980 --> 00:02:53,130
+and if you believe that you produce the most powerful and transformational product,
+
+44
+00:02:53,130 --> 00:02:55,000
+or one of them, to qualify that,
+
+45
+00:02:55,640 --> 00:02:59,630
+If you believe your product can determine prosperity or national security
+
+46
+00:02:59,630 --> 00:03:01,240
+for a nation and its citizens,
+
+47
+00:03:01,480 --> 00:03:06,140
+and you still believe it should find a way into our adversary's hands,
+
+48
+00:03:06,140 --> 00:03:08,960
+qualified or not, it's totally unacceptable.
+
+49
+00:03:09,340 --> 00:03:12,200
+And let's talk about them getting into our adversary's hands.
+
+50
+00:03:12,280 --> 00:03:15,360
+What we've seen under your leadership is completely and totally unacceptable.
+
+51
+00:03:16,100 --> 00:03:21,220
+I want to know when you found out. Let's take Megaspeed for example.
+
+52
+00:03:21,500 --> 00:03:22,700
+I'd like to ask when you found out. Let's take Megaspeed, for example.
+
+53
+00:03:22,760 --> 00:03:25,540
+We know there are intermediaries, and there is remote access.
+
+54
+00:03:25,640 --> 00:03:27,980
+Let's quickly go down one path.
+
+55
+00:03:27,980 --> 00:03:30,700
+So you stopped selling to Megaspeed.
+
+56
+00:03:30,810 --> 00:03:36,750
+Tell me, what steps did NVIDIA take to ensure that no company
+
+57
+00:03:36,750 --> 00:03:39,740
+affiliated with Megaspeed would get those either?
+
+58
+00:03:40,620 --> 00:03:45,060
+At the time that we learned of Megaspeed, we didn't believe there were affiliates.
+
+59
+00:03:46,200 --> 00:03:47,520
+In the last several weeks—
+
+60
+00:03:47,520 --> 00:03:48,360
+What would you do then?
+
+61
+00:03:48,360 --> 00:03:52,930
+In the last several weeks, just as you're learning, we're learning about
+
+62
+00:03:52,930 --> 00:03:55,680
+these affiliates, and we are chasing it to the ground.
+
+63
+00:03:56,060 --> 00:03:59,910
+Okay, let's just say there's a company that's on
+
+64
+00:03:59,910 --> 00:04:02,080
+the no-sale list. Let's just do that.
+
+65
+00:04:02,700 --> 00:04:06,860
+What steps do you take to ensure that any company affiliated with it
+
+66
+00:04:06,860 --> 00:04:08,820
+doesn't get these chips?
+
+67
+00:04:09,900 --> 00:04:13,840
+First of all, we have to go study what is happening. I don't know yet.
+
+68
+00:04:13,840 --> 00:04:15,700
+So right now, you don't have a process.
+
+69
+00:04:16,300 --> 00:04:20,000
+No, we do have a process. We have a large team of people chasing this to the ground.
+
+70
+00:04:20,140 --> 00:04:23,400
+As soon as we chase it to the ground, we'll get all the information, we'll bring it back to you.
+
+71
+00:04:23,440 --> 00:04:25,360
+Right, right. But there has to be something right now.
+
+72
+00:04:25,580 --> 00:04:28,940
+I'm so sorry, sir. I have a minute and 30 seconds left.
+
+73
+00:04:29,280 --> 00:04:31,040
+So let's talk about remote access.
+
+74
+00:04:31,740 --> 00:04:37,960
+If a Chinese company can remotely access advanced NVIDIA chips located in Singapore,
+
+75
+00:04:38,320 --> 00:04:43,610
+is there a meaningful difference in AI capabilities that can develop
+
+76
+00:04:43,610 --> 00:04:46,280
+compared to physically possessing those chips?
+
+77
+00:04:46,400 --> 00:04:49,800
+So the remote access versus if they actually get them in their hand,
+
+78
+00:04:49,900 --> 00:04:53,060
+what is the difference that that would mean for an end user?
+
+79
+00:04:54,400 --> 00:04:56,440
+There's largely no difference.
+
+80
+00:04:56,740 --> 00:05:00,020
+Remote access is not a loophole of the last policy.
+
+81
+00:05:00,120 --> 00:05:01,900
+It's a feature of the last policy.
+
+82
+00:05:02,320 --> 00:05:07,440
+The last policy is simply different than the current one, but the last policy had wisdom in it.
+
+83
+00:05:07,960 --> 00:05:11,620
+And so that's simply the last policy, and we complied with it fully.
+
+84
+00:05:12,180 --> 00:05:14,820
+If the policy were to change, if the United States government would…
+
+85
+00:05:14,820 --> 00:05:16,280
+Do you think that it should change?
+
+86
+00:05:16,960 --> 00:05:21,180
+Changing that policy will have some benefits and some disbenefits.
+
+87
+00:05:21,260 --> 00:05:25,240
+Okay. Can you very quickly tell me what the benefit and disbenefit would be
+
+88
+00:05:25,240 --> 00:05:27,700
+in a very tight 20-second timeline?
+
+89
+00:05:28,020 --> 00:05:32,820
+It is beneficial to the United States for the American technology stack to be the foundation
+
+90
+00:05:32,820 --> 00:05:36,640
+by which the world builds its industry upon wherever it is.
+
+91
+00:05:37,740 --> 00:05:40,480
+And then the opposite of that would be?
+
+92
+00:05:40,620 --> 00:05:42,600
+The opposite of that would be decoupling.
+
+93
+00:05:42,980 --> 00:05:46,680
+When you decouple against a country like China,
+
+94
+00:05:46,680 --> 00:05:52,620
+we immediately concede 40, 50, 60 percent of the world to China.
+
+95
+00:05:53,120 --> 00:05:57,460
+Conceding half of the world to China will never allow you to win it back.
+
+96
+00:05:57,720 --> 00:06:00,860
+Well, I appreciate you being here. I am running out of time.
+
+97
+00:06:00,860 --> 00:06:04,920
+I do want to say it's clear you're a brilliant man.
+
+98
+00:06:05,280 --> 00:06:09,360
+You would not have had the success or been able to build what you had without being so.
+
+99
+00:06:09,860 --> 00:06:16,040
+Today, there has been an element of you saying that the mistakes that led you here were that of you being naive.
+
+100
+00:06:16,640 --> 00:06:19,060
+It seems that they were really that of arrogance.
+
+101
+00:06:19,600 --> 00:06:23,640
+And I hope that you or whoever comes after you understands the role that you play.
+
+102
+00:06:24,000 --> 00:06:28,020
+The role you play not only for our national security and our potential for prosperity,
+
+103
+00:06:28,020 --> 00:06:33,820
+but how many Americans who will never have the opportunity to meet or speak to you who are depending on you.
+
+104
+00:06:34,220 --> 00:06:36,660
+Yes, Senator. I deeply internalize that.
+
+105
+00:06:36,800 --> 00:06:38,100
+I'm taking actions to do that.
+
+106
+00:06:38,300 --> 00:06:39,200
+[Overlapping speech]
+
+107
+00:06:39,360 --> 00:06:40,920
+Mr. Huang. [Overlapping speech]
+
+108
+00:06:41,300 --> 00:06:41,710
+Yes, sir.
+
+109
+00:06:41,760 --> 00:06:44,700
+Let her finish. Senator Britt, are you finished?
+
+110
+00:06:45,040 --> 00:06:45,610
+Yes, sir.
+
+111
+00:06:45,820 --> 00:06:46,360
+Thank you.
+
+112
+00:06:46,360 --> 00:06:46,870
+Yes, sir.
+
+113
+00:06:47,200 --> 00:06:47,740
+Thank you.

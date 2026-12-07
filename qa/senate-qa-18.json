@@ -1,0 +1,678 @@
+{
+  "status": "PASS",
+  "scope": "One continuous Jack Reed exchange on the effect of export controls on NVIDIA. It begins with the May 2025 earnings-call question, includes the request to repeat, and ends on Huang's explanation that most current chips can serve different customers.",
+  "source": {
+    "event": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+    "date": "2026-12-03",
+    "hearing": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+    "feed": "C-SPAN",
+    "feed_url": "https://www.youtube.com/watch?v=KHXsEA4Pg18",
+    "source_sha256": "1f7c192b104cb7f7c3345102478ad28399a2d8be89ee59c1fbaed14852d2abb3"
+  },
+  "source_range_seconds": [
+    2792.54,
+    2896.18
+  ],
+  "transcription": {
+    "status": "PASS",
+    "source": {
+      "title": "Nvidia CEO Jensen Huang Testifies before U.S. Senate",
+      "feed": "C-SPAN",
+      "source_start_s": 2792.54,
+      "source_end_s": 2896.18,
+      "duration_s": 103.64
+    },
+    "recognition": {
+      "model": "OpenAI Whisper large-v3-turbo q5_0",
+      "runtime": "local whisper.cpp x64 BLAS CPU",
+      "threads": 8,
+      "elapsed_inference_s": 40.631,
+      "external_speech_calls": 0,
+      "raw": {
+        "wav": "reed-2792.54-2896.18.wav",
+        "json": "reed-2792.54-2896.18.json",
+        "srt": "reed-2792.54-2896.18.srt",
+        "log": "reed-2792.54-2896.18.log"
+      },
+      "search_window_offsets_s": [
+        2780,
+        2834,
+        2884
+      ],
+      "accepted_audio_samples": 1658240,
+      "audio_sample_rate_hz": 16000,
+      "segments": 27,
+      "checkpoint_sha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+      "precise_clip_srt_sha256": "0d5e8bd921614ea6e9b473e445a6102cb99386c8bfd952700749d4b3f832046e"
+    },
+    "boundaries": {
+      "first_cue_s": 0.22,
+      "lead_in_low_signal_source_s": [
+        2792.196,
+        2792.861
+      ],
+      "tail_low_signal_source_s": [
+        2896.14,
+        2896.28
+      ],
+      "next_question_signal_onset_source_s": 2896.32,
+      "evidence": [
+        "reed-leadin-silence-relative-2788.log",
+        "reed-end-energy.tsv",
+        "reed-final-ending.srt"
+      ],
+      "method": "Compare the exact-cut Whisper decode against overlapping source windows and the original waveform. Exact-cut decode retains the topic onset, the full answer and no next question."
+    },
+    "cues": {
+      "path": "cues.json",
+      "sha256": "0fe88934dd15f73c94c4dc76ec669bc92c786d868dc02223029cd4d96d87b828",
+      "speaker_counts": {
+        "reed": 16,
+        "huang": 15
+      },
+      "count": 31,
+      "time_switches_adjusted_after_full_decode_s": [
+        11.5,
+        56.58,
+        58.55
+      ],
+      "fit_font_size_min": {
+        "zh": 61,
+        "en": 38
+      },
+      "fit_font_size_max": {
+        "zh": 65,
+        "en": 40
+      },
+      "proof_ass": "cues-layout-check.ass"
+    },
+    "editorial": {
+      "zh_inventory_term": "存貨減記",
+      "zh_WIP": "在製品",
+      "nine_months": "保留原音 old 自我更正為 long，中文同一 cue 明示九個月指供應鏈週期。",
+      "repeat_request": "英文保留實際未說完的 May I ask you to，繁中依緊接的重問補足意思。",
+      "speaker_claims": "把新規影響、H20 禁運原因、現有晶片可跨客戶調配持續標為對應講者的提問或陳述。",
+      "timing_evidence": "以模型詞級時間、重疊片窗及原音波形交叉核對。"
+    },
+    "transcript_references": [
+      "https://longscribe.com/transcripts/jensen-huang-senate-banking-hearing-export-controls-december-3-2026",
+      "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/"
+    ],
+    "manual_listening": "NOT_RUN",
+    "raw_work_directory": ".work/senate-18/audio"
+  },
+  "speaker_color_rgb": {
+    "reed": "#FFE08A",
+    "huang": "#89F1DC"
+  },
+  "source_framing": {
+    "vertical_style": "bold-news",
+    "base": {
+      "zoom": 1.22,
+      "center_x": 0.52,
+      "center_y": 0.0
+    },
+    "punch_ins": [
+      {
+        "start": 49.16,
+        "end": 61.76,
+        "zoom": 2.04,
+        "center_x": 0.752,
+        "center_y": 0.286,
+        "push_in_seconds": 0.55
+      },
+      {
+        "start": 71.46,
+        "end": 91.39,
+        "zoom": 2.04,
+        "center_x": 0.752,
+        "center_y": 0.286,
+        "push_in_seconds": 0.55
+      },
+      {
+        "start": 93.38,
+        "end": 103.64,
+        "zoom": 2.04,
+        "center_x": 0.752,
+        "center_y": 0.286,
+        "push_in_seconds": 0.55
+      }
+    ],
+    "reason": "Top-aligned crop excludes the broadcast lower-third. A small crop adjustment removes the original split-screen divider from all settled close-ups."
+  },
+  "focus_cards": [
+    {
+      "start": 21.0,
+      "end": 25.14,
+      "text": "新出口管制\n會影響輝達獲利嗎？",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 50.16,
+      "end": 56.96,
+      "text": "黃仁勳說明\nH20 管制來得突然",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    },
+    {
+      "start": 83.78,
+      "end": 91.36,
+      "text": "管制突變\n在製品得報廢"
+    },
+    {
+      "start": 99.68,
+      "end": 103.64,
+      "text": "多數晶片\n能供應不同客戶"
+    }
+  ],
+  "mobile_review": {
+    "status": "PASS",
+    "checked_mp4_sha256": "842a183d2482e741d89a9b0e6241a055277890312e98140b1f38baf4d045afa8",
+    "method": "獨立視覺複核。以 FFmpeg 從定稿解碼 40 張 360 × 640 畫格，實看 8 組圖。",
+    "source_range_seconds": [
+      2792.54,
+      2896.18
+    ],
+    "duration_seconds": 103.64,
+    "frames_per_second": 30,
+    "video_frame_count": 3109,
+    "sample_frame_count": 40,
+    "sample_groups": {
+      "opening-long": {
+        "evidence": ".work/senate-18/review/final-842a183d/opening-long.jpg",
+        "frame_indices": [
+          0,
+          45,
+          495,
+          1373,
+          2042,
+          3070
+        ],
+        "times_seconds": [
+          0.0,
+          1.5,
+          16.5,
+          45.767,
+          68.067,
+          102.333
+        ]
+      },
+      "card-1": {
+        "evidence": ".work/senate-18/review/final-842a183d/card-1.jpg",
+        "frame_indices": [
+          628,
+          632,
+          688,
+          752,
+          755
+        ],
+        "times_seconds": [
+          20.933,
+          21.067,
+          22.933,
+          25.067,
+          25.167
+        ]
+      },
+      "card-2": {
+        "evidence": ".work/senate-18/review/final-842a183d/card-2.jpg",
+        "frame_indices": [
+          1503,
+          1510,
+          1575,
+          1707,
+          1710
+        ],
+        "times_seconds": [
+          50.1,
+          50.333,
+          52.5,
+          56.9,
+          57.0
+        ]
+      },
+      "card-3": {
+        "evidence": ".work/senate-18/review/final-842a183d/card-3.jpg",
+        "frame_indices": [
+          2512,
+          2517,
+          2622,
+          2740,
+          2741
+        ],
+        "times_seconds": [
+          83.733,
+          83.9,
+          87.4,
+          91.333,
+          91.367
+        ]
+      },
+      "card-4": {
+        "evidence": ".work/senate-18/review/final-842a183d/card-4.jpg",
+        "frame_indices": [
+          2988,
+          2997,
+          3043,
+          3108
+        ],
+        "times_seconds": [
+          99.6,
+          99.9,
+          101.433,
+          103.6
+        ]
+      },
+      "push-1": {
+        "evidence": ".work/senate-18/review/final-842a183d/push-1.jpg",
+        "frame_indices": [
+          1474,
+          1479,
+          1484,
+          1493,
+          1852,
+          1853
+        ],
+        "times_seconds": [
+          49.133,
+          49.3,
+          49.467,
+          49.767,
+          61.733,
+          61.767
+        ]
+      },
+      "push-2": {
+        "evidence": ".work/senate-18/review/final-842a183d/push-2.jpg",
+        "frame_indices": [
+          2143,
+          2148,
+          2152,
+          2161,
+          2741,
+          2742
+        ],
+        "times_seconds": [
+          71.433,
+          71.6,
+          71.733,
+          72.033,
+          91.367,
+          91.4
+        ]
+      },
+      "push-3": {
+        "evidence": ".work/senate-18/review/final-842a183d/push-3.jpg",
+        "frame_indices": [
+          2801,
+          2806,
+          2811,
+          2821,
+          3043,
+          3108
+        ],
+        "times_seconds": [
+          93.367,
+          93.533,
+          93.7,
+          94.033,
+          101.433,
+          103.6
+        ]
+      }
+    },
+    "source_punch_in_windows_seconds": [
+      [
+        49.16,
+        61.76
+      ],
+      [
+        71.46,
+        91.39
+      ],
+      [
+        93.38,
+        103.64
+      ]
+    ],
+    "card_windows_seconds": [
+      [
+        21.0,
+        25.14
+      ],
+      [
+        50.16,
+        56.96
+      ],
+      [
+        83.78,
+        91.36
+      ],
+      [
+        99.68,
+        103.64
+      ]
+    ],
+    "criteria": [
+      {
+        "dimension": "構圖、視覺層級與取景",
+        "weight": 20,
+        "rating": 5,
+        "observation": "雙人畫面交代問答，再聚焦黃仁勳。三段近景保留髮頂和下巴，主講者表情清楚。",
+        "evidence": [
+          ".work/senate-18/review/final-842a183d/push-1.jpg",
+          ".work/senate-18/review/final-842a183d/push-2.jpg",
+          ".work/senate-18/review/final-842a183d/push-3.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "字體、可讀性與資訊清楚度",
+        "weight": 15,
+        "rating": 4,
+        "observation": "片頭、財政部段、減記追問及末句的較長中英文仍在各自字幕區內。來源文字在手機尺寸偏小但可辨。",
+        "evidence": [
+          ".work/senate-18/review/final-842a183d/opening-long.jpg",
+          ".work/senate-18/review/final-842a183d/card-1.jpg",
+          ".work/senate-18/review/final-842a183d/card-4.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "配色、對比與影像",
+        "weight": 20,
+        "rating": 4,
+        "observation": "深色底上的白黃標題，里德淡金及黃仁勳薄荷的雙語對比清楚。原始畫面約兩倍放大後細節略柔，表情仍清楚。",
+        "evidence": [
+          ".work/senate-18/review/final-842a183d/opening-long.jpg",
+          ".work/senate-18/review/final-842a183d/card-2.jpg",
+          ".work/senate-18/review/final-842a183d/card-3.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "間距、一致性與細節",
+        "weight": 15,
+        "rating": 5,
+        "observation": "標題、影像、字卡、雙語與純文字來源各居固定區域。卡片圖示、最長字幕與來源互不遮擋。",
+        "evidence": [
+          ".work/senate-18/review/final-842a183d/opening-long.jpg",
+          ".work/senate-18/review/final-842a183d/card-1.jpg",
+          ".work/senate-18/review/final-842a183d/card-2.jpg",
+          ".work/senate-18/review/final-842a183d/card-4.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "運鏡與畫面連續性",
+        "weight": 15,
+        "rating": 5,
+        "observation": "三段推鏡各可辨識前、中、後。61.733 到 61.767 秒及 91.367 到 91.400 秒相鄰幀切回雙人。第三段維持到最後影格，第四張卡開始淡出時末句雙語仍完整。",
+        "evidence": [
+          ".work/senate-18/review/final-842a183d/push-1.jpg",
+          ".work/senate-18/review/final-842a183d/push-2.jpg",
+          ".work/senate-18/review/final-842a183d/push-3.jpg",
+          ".work/senate-18/review/final-842a183d/card-4.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "版型參考、風格與用途",
+        "weight": 15,
+        "rating": 5,
+        "observation": "人物是直式主體，深色標題及四張有描邊的重點字卡清楚帶出提問、H20、在製品和可供不同客戶的答覆。C-SPAN 來源持續可辨。",
+        "evidence": [
+          ".work/senate-18/review/final-842a183d/opening-long.jpg",
+          ".work/senate-18/review/final-842a183d/card-1.jpg",
+          ".work/senate-18/review/final-842a183d/card-2.jpg",
+          ".work/senate-18/review/final-842a183d/card-3.jpg",
+          ".work/senate-18/review/final-842a183d/card-4.jpg"
+        ],
+        "status": "PASS"
+      }
+    ],
+    "weighted_score": 93.0,
+    "critical_defects": 0,
+    "minor_findings": [
+      "約兩倍近景在個別畫格的下巴留白較小，受驗畫格皆保留髮頂和下巴。",
+      "影像放大後細節略柔，手機畫面的來源文字較小，仍可讀。"
+    ],
+    "facebook_app_playback": "NOT_RUN",
+    "scope": "畫面與動態抽查。聲音及時間軸另有技術驗收。"
+  },
+  "technical_checks": {
+    "status": "PASS",
+    "source_file_sha256_matches_metadata": "PASS",
+    "source_pcm_zero_shift_correlation": 0.9999552,
+    "pcm_samples_compared_16khz_mono": 1658240,
+    "audio_is_original_continuous_source": "PASS",
+    "full_decode": "PASS",
+    "faststart": "PASS",
+    "picture": "1080×1920 H.264 yuv420p 30fps",
+    "audio": "48 kHz stereo AAC",
+    "output_frames": 3109,
+    "source_duration_seconds": 103.64,
+    "video_duration_seconds": 103.633333,
+    "audio_duration_seconds": 103.64,
+    "audio_video_length_difference_seconds": -0.006667,
+    "bilingual_cues": 31,
+    "srt_matches_ass_text_grid_and_speaker_style": "PASS",
+    "speaker_color_pixel_evidence": {
+      "Reed asks about profitability": {
+        "seconds": 22.96,
+        "speaker": "reed",
+        "zh": {
+          "reed": 2267,
+          "huang": 0
+        },
+        "en": {
+          "reed": 1075,
+          "huang": 0
+        }
+      },
+      "Huang on the H20 restriction": {
+        "seconds": 54.46,
+        "speaker": "huang",
+        "zh": {
+          "reed": 0,
+          "huang": 1692
+        },
+        "en": {
+          "reed": 0,
+          "huang": 955
+        }
+      },
+      "Reed follows up": {
+        "seconds": 65.46,
+        "speaker": "reed",
+        "zh": {
+          "reed": 1425,
+          "huang": 0
+        },
+        "en": {
+          "reed": 624,
+          "huang": 0
+        }
+      },
+      "Huang on work in process": {
+        "seconds": 87.96,
+        "speaker": "huang",
+        "zh": {
+          "reed": 0,
+          "huang": 1532
+        },
+        "en": {
+          "reed": 0,
+          "huang": 724
+        }
+      },
+      "Huang closes in close-up": {
+        "seconds": 101.66,
+        "speaker": "huang",
+        "zh": {
+          "reed": 0,
+          "huang": 2052
+        },
+        "en": {
+          "reed": 0,
+          "huang": 1173
+        }
+      }
+    },
+    "animated_focus_cards": 4,
+    "all_cards_have_ass_animation": "PASS",
+    "pure_text_credit": "PASS",
+    "no_orange_header_panel": "PASS",
+    "strong_orange_fraction_maximum_in_header": 9.8e-05,
+    "preview_frame_times_seconds": [
+      22.96,
+      49.44,
+      54.46,
+      65.46,
+      87.96,
+      101.66
+    ],
+    "mp4_sha256": "842a183d2482e741d89a9b0e6241a055277890312e98140b1f38baf4d045afa8",
+    "mp4_bytes": 18444617,
+    "initial_and_final_aac_payload_identical": "PASS",
+    "aac_payload_sha256": "f736a015e2cc89bf6685a9398251524867714f2761aa141a876d153f86a3359c"
+  },
+  "motion": {
+    "status": "PASS",
+    "checked_mp4_sha256": "842a183d2482e741d89a9b0e6241a055277890312e98140b1f38baf4d045afa8",
+    "samples": [
+      {
+        "push": 1,
+        "stage": "before",
+        "at_seconds": 49.067,
+        "correlation": {
+          "expected": 0.9922,
+          "base": 0.9922,
+          "close": 0.0347
+        }
+      },
+      {
+        "push": 1,
+        "stage": "during",
+        "at_seconds": 49.433,
+        "correlation": {
+          "expected": 0.9806,
+          "base": -0.0703,
+          "close": -0.0945
+        }
+      },
+      {
+        "push": 1,
+        "stage": "settled",
+        "at_seconds": 50.067,
+        "correlation": {
+          "expected": 0.9935,
+          "base": 0.0179,
+          "close": 0.9935
+        }
+      },
+      {
+        "push": 1,
+        "stage": "returned",
+        "at_seconds": 61.8,
+        "correlation": {
+          "expected": 0.9867,
+          "base": 0.9867,
+          "close": 0.0094
+        }
+      },
+      {
+        "push": 2,
+        "stage": "before",
+        "at_seconds": 71.367,
+        "correlation": {
+          "expected": 0.9903,
+          "base": 0.9903,
+          "close": -0.0281
+        }
+      },
+      {
+        "push": 2,
+        "stage": "during",
+        "at_seconds": 71.733,
+        "correlation": {
+          "expected": 0.9823,
+          "base": 0.0553,
+          "close": 0.059
+        }
+      },
+      {
+        "push": 2,
+        "stage": "settled",
+        "at_seconds": 72.367,
+        "correlation": {
+          "expected": 0.9947,
+          "base": -0.0399,
+          "close": 0.9947
+        }
+      },
+      {
+        "push": 2,
+        "stage": "returned",
+        "at_seconds": 91.433,
+        "correlation": {
+          "expected": 0.9917,
+          "base": 0.9917,
+          "close": -0.0009
+        }
+      },
+      {
+        "push": 3,
+        "stage": "before",
+        "at_seconds": 93.3,
+        "correlation": {
+          "expected": 0.9921,
+          "base": 0.9921,
+          "close": -0.0043
+        }
+      },
+      {
+        "push": 3,
+        "stage": "during",
+        "at_seconds": 93.633,
+        "correlation": {
+          "expected": 0.9707,
+          "base": 0.0545,
+          "close": -0.0356
+        }
+      },
+      {
+        "push": 3,
+        "stage": "settled",
+        "at_seconds": 94.267,
+        "correlation": {
+          "expected": 0.9912,
+          "base": -0.0134,
+          "close": 0.9912
+        }
+      },
+      {
+        "push": 3,
+        "stage": "final_frame",
+        "at_seconds": 103.6,
+        "correlation": {
+          "expected": 0.9932,
+          "base": -0.0386,
+          "close": 0.9932
+        }
+      }
+    ]
+  },
+  "render_wall_seconds": {
+    "initial": 49.31,
+    "final": 49.27,
+    "environment": "Windows, Ryzen 9 3900X, FFmpeg 9.1, libx264 veryfast CRF 19"
+  },
+  "output": {
+    "file": "delivery/18-reed-huang-original.mp4",
+    "sha256": "842a183d2482e741d89a9b0e6241a055277890312e98140b1f38baf4d045afa8",
+    "srt": "subtitles/18-reed-huang-bilingual.srt",
+    "edit": "edit/18-reed-huang.json",
+    "preview": "qa/18-reed-huang-preview.jpg"
+  },
+  "facebook_app_playback": "NOT_RUN"
+}

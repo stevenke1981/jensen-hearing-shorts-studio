@@ -1,0 +1,215 @@
+{
+  "source_start": 5861.61,
+  "source_end": 5899.87,
+  "vertical_style": "fullscreen-news",
+  "caption_style": "sliding",
+  "fullscreen_split": {
+    "mode": "single-camera",
+    "single_center_x": 0.55
+  },
+  "title_lines": [
+    "「安全團隊查過她背景嗎？」",
+    "甘迺迪辛辣拷問中國間諜論"
+  ],
+  "english_title": "Sen. John Kennedy Asks Jensen Huang If NVIDIA Security Ever Vetted Alice Huang Over Espionage Risks",
+  "highlights": {},
+  "credit": "來源 美國參議院銀行委員會   |   當地時間 2026/12/03",
+  "progress_bar": true,
+  "audio_normalize": true,
+  "speaker_labels": {
+    "kennedy": "甘迺迪｜參議員 · Kennedy",
+    "huang": "黃仁勳｜輝達執行長 · Jensen Huang"
+  },
+  "speaker_colors": {
+    "kennedy": "#FFFFFF",
+    "huang": "#FFFFFF"
+  },
+  "caption_outline": "#666E7A",
+  "speaker_nameplates": {
+    "kennedy": {
+      "role": "美國參議員",
+      "name": "甘迺迪",
+      "side": "left",
+      "accent": "#FFE08A"
+    },
+    "huang": {
+      "role": "輝達執行長",
+      "name": "黃仁勳",
+      "side": "right",
+      "accent": "#76E5C5"
+    }
+  },
+  "nameplate_spans": [
+    {
+      "speaker": "kennedy",
+      "start": 0.15,
+      "end": 16.84
+    },
+    {
+      "speaker": "huang",
+      "start": 17.14,
+      "end": 20.17
+    },
+    {
+      "speaker": "kennedy",
+      "start": 20.47,
+      "end": 22.81
+    },
+    {
+      "speaker": "huang",
+      "start": 23.11,
+      "end": 26.51
+    },
+    {
+      "speaker": "kennedy",
+      "start": 26.81,
+      "end": 34.74
+    },
+    {
+      "speaker": "huang",
+      "start": 35.04,
+      "end": 38.11
+    }
+  ],
+  "focus_cards": [
+    {
+      "start": 5.0,
+      "end": 16.5,
+      "text": "情報機構用中間人\n難道沒起疑？",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 30.0,
+      "end": 38.0,
+      "text": "有沒有查背景？\n黃：我不知道",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.15,
+      "end": 5.15,
+      "speaker": "kennedy",
+      "en": "Were you aware that the Chinese intelligence services",
+      "zh": "你知道\n中國情報機構"
+    },
+    {
+      "start": 5.51,
+      "end": 8.15,
+      "speaker": "kennedy",
+      "en": "sometimes use intermediaries?",
+      "zh": "有時會透過中間人嗎？"
+    },
+    {
+      "start": 8.5,
+      "end": 10.85,
+      "speaker": "kennedy",
+      "en": "They don't just send somebody to talk to you",
+      "zh": "他們不會直接派人來找你，"
+    },
+    {
+      "start": 11.18,
+      "end": 14.04,
+      "speaker": "kennedy",
+      "en": "and say, “I want to be your best friend.\nI'm a Chinese spy.”",
+      "zh": "「我想當你最好的朋友。\n我是中國間諜。」"
+    },
+    {
+      "start": 14.04,
+      "end": 16.04,
+      "speaker": "kennedy",
+      "en": "It doesn't work that way, does it?",
+      "zh": "他們不會這樣做，對吧？"
+    },
+    {
+      "start": 18.96,
+      "end": 21.58,
+      "speaker": "kennedy",
+      "en": "And none of this raised a red flag?",
+      "zh": "這些事都沒讓你起疑嗎？"
+    },
+    {
+      "start": 22.28,
+      "end": 24.39,
+      "speaker": "huang",
+      "en": "I did not believe she was a spy.",
+      "zh": "我當時不認為她是間諜。"
+    },
+    {
+      "start": 24.74,
+      "end": 26.45,
+      "speaker": "huang",
+      "en": "It did not raise a red flag.",
+      "zh": "這沒有讓我起疑。"
+    },
+    {
+      "start": 26.45,
+      "end": 28.87,
+      "speaker": "kennedy",
+      "en": "Did you have your security services—",
+      "zh": "你有讓安全團隊……"
+    },
+    {
+      "start": 29.01,
+      "end": 30.45,
+      "speaker": "huang",
+      "en": "Clearly, I should have been more careful.",
+      "zh": "顯然我本該更謹慎。"
+    },
+    {
+      "start": 30.45,
+      "end": 33.2,
+      "speaker": "kennedy",
+      "en": "Did you have your security services vet her?",
+      "zh": "你有請安全團隊查核她的背景嗎？"
+    },
+    {
+      "start": 36.12,
+      "end": 38.24,
+      "speaker": "huang",
+      "en": "I don't know if anybody\nvetted her, sir.",
+      "zh": "我不知道有沒有人查核過她。"
+    }
+  ],
+  "source_punch_ins": [],
+  "layout": {
+    "ticker_y_offset": 80,
+    "ticker_fs": 36,
+    "title_positions": [
+      {
+        "x": 540,
+        "y": 204
+      },
+      {
+        "x": 540,
+        "y": 86
+      }
+    ],
+    "title_sizes": [
+      74,
+      81
+    ],
+    "nameplate_y": 1178,
+    "nameplate_left_y": 1178,
+    "nameplate_left_x": 700,
+    "nameplate_h": 96,
+    "nameplate_role_fs": 30,
+    "nameplate_name_fs": 48,
+    "card_y": 1095,
+    "card_x": 340,
+    "card_fs": 60,
+    "credit_y": 1832,
+    "credit_x": 43,
+    "credit_fs": 34,
+    "caption_x": 46,
+    "caption_y": 1296,
+    "caption_w": 988,
+    "caption_h": 340,
+    "zh_top_offset": 46,
+    "en_top_offset": 214,
+    "zh_fs": 70,
+    "en_fs": 44,
+    "bar_y": 1650
+  },
+  "output_format": "youtube-vertical"
+}

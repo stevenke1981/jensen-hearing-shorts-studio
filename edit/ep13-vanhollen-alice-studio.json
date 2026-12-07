@@ -1,0 +1,257 @@
+{
+  "source_start": 5228.38,
+  "source_end": 5290.8,
+  "vertical_style": "fullscreen-news",
+  "caption_style": "sliding",
+  "fullscreen_split": {
+    "mode": "single-camera",
+    "single_center_x": 0.55
+  },
+  "title_lines": [
+    "「性關係何時開始與結束？」",
+    "范霍倫直球逼問黃仁勳緋聞"
+  ],
+  "english_title": "Sen. Chris Van Hollen Confronts Jensen Huang Over Timeline of Relationship with Alice Huang & Chip Access",
+  "highlights": {},
+  "credit": "來源 美國參議院銀行委員會   |   當地時間 2026/12/03",
+  "progress_bar": true,
+  "audio_normalize": true,
+  "speaker_labels": {
+    "van-hollen": "范霍倫｜參議員 · Van Hollen",
+    "huang": "黃仁勳｜輝達執行長 · Jensen Huang"
+  },
+  "speaker_colors": {
+    "van-hollen": "#FFFFFF",
+    "huang": "#FFFFFF"
+  },
+  "caption_outline": "#666E7A",
+  "speaker_nameplates": {
+    "van-hollen": {
+      "role": "美國參議員",
+      "name": "范霍倫",
+      "side": "left",
+      "accent": "#FFE08A"
+    },
+    "huang": {
+      "role": "輝達執行長",
+      "name": "黃仁勳",
+      "side": "right",
+      "accent": "#76E5C5"
+    }
+  },
+  "nameplate_spans": [
+    {
+      "speaker": "van-hollen",
+      "start": 0.15,
+      "end": 8.44
+    },
+    {
+      "speaker": "huang",
+      "start": 8.74,
+      "end": 22.8
+    },
+    {
+      "speaker": "van-hollen",
+      "start": 23.1,
+      "end": 46.64
+    },
+    {
+      "speaker": "huang",
+      "start": 46.94,
+      "end": 53.97
+    },
+    {
+      "speaker": "van-hollen",
+      "start": 54.27,
+      "end": 55.27
+    },
+    {
+      "speaker": "huang",
+      "start": 55.57,
+      "end": 62.27
+    }
+  ],
+  "focus_cards": [
+    {
+      "start": 0.5,
+      "end": 8.2,
+      "text": "直球追問\n關係起訖時間",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 46.8,
+      "end": 53.8,
+      "text": "拿晶片靠關係？\n黃：她在吹噓",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 4.88,
+      "speaker": "van-hollen",
+      "en": "Mr. Huang, when did your\nsexual relationship with Alice Huang begin,",
+      "zh": "黃先生，您與黃樂的\n性關係何時開始，"
+    },
+    {
+      "start": 4.88,
+      "end": 6.27,
+      "speaker": "van-hollen",
+      "en": "and when did it end?",
+      "zh": "又是在何時結束？"
+    },
+    {
+      "start": 9.88,
+      "end": 16.21,
+      "speaker": "huang",
+      "en": "In late… second half of ’24,\nlate ’24.",
+      "zh": "在 2024 年後期……\n下半年，2024 年底。"
+    },
+    {
+      "start": 16.52,
+      "end": 18.85,
+      "speaker": "huang",
+      "en": "And I believe late ’25\nor early ’25—",
+      "zh": "我想是 2025 年底，\n或 2025 年初——"
+    },
+    {
+      "start": 18.85,
+      "end": 22.29,
+      "speaker": "huang",
+      "en": "excuse me, early ’26,\nsomething like that.",
+      "zh": "抱歉，應是 2026 年初。\n大概是這樣。"
+    },
+    {
+      "start": 22.51,
+      "end": 26.48,
+      "speaker": "van-hollen",
+      "en": "Are you aware of the fact\nthat Alice Huang has attributed",
+      "zh": "您是否知道，\n黃樂表示她"
+    },
+    {
+      "start": 26.48,
+      "end": 30.73,
+      "speaker": "van-hollen",
+      "en": "her access to NVIDIA chips\nto her relationships at the company?",
+      "zh": "能拿到輝達晶片，\n是靠她在公司內的關係？"
+    },
+    {
+      "start": 30.91,
+      "end": 35.12,
+      "speaker": "van-hollen",
+      "en": "According to a tech publication,\nThe Information,",
+      "zh": "據科技媒體\n《The Information》報導，"
+    },
+    {
+      "start": 35.12,
+      "end": 37.86,
+      "speaker": "van-hollen",
+      "en": "she told colleagues\nand customers",
+      "zh": "她告訴同事\n和客戶，"
+    },
+    {
+      "start": 37.86,
+      "end": 40.74,
+      "speaker": "van-hollen",
+      "en": "that she could always get\nsupplies of your chips,",
+      "zh": "她一直都能拿到\n你們的晶片，"
+    },
+    {
+      "start": 40.83,
+      "end": 43.93,
+      "speaker": "van-hollen",
+      "en": "citing her close relationship\nwith folks at NVIDIA.",
+      "zh": "因為她與輝達內部\n人員關係密切。"
+    },
+    {
+      "start": 43.93,
+      "end": 45.48,
+      "speaker": "van-hollen",
+      "en": "Are you aware of that?",
+      "zh": "您知道這件事嗎？"
+    },
+    {
+      "start": 45.68,
+      "end": 47.05,
+      "speaker": "huang",
+      "en": "I’ve heard of it,",
+      "zh": "我聽說過，"
+    },
+    {
+      "start": 47.2,
+      "end": 50.02,
+      "speaker": "huang",
+      "en": "but obviously it’s her boasting,\nand it’s just not true.",
+      "zh": "但那顯然是她在吹噓，\n根本不是事實。"
+    },
+    {
+      "start": 50.88,
+      "end": 54.36,
+      "speaker": "van-hollen",
+      "en": "Well, she did clearly have a close\nrelationship with you, did she not?",
+      "zh": "可是，她顯然跟您\n關係密切，不是嗎？"
+    },
+    {
+      "start": 54.36,
+      "end": 56.32,
+      "speaker": "van-hollen",
+      "en": "I mean, that’s true, is it not?",
+      "zh": "我的意思是，這是真的，對嗎？"
+    },
+    {
+      "start": 56.61,
+      "end": 59.88,
+      "speaker": "huang",
+      "en": "At the time… at the time\nshe made those comments,",
+      "zh": "當時……\n她說這些話時，"
+    },
+    {
+      "start": 60.58,
+      "end": 62.42,
+      "speaker": "huang",
+      "en": "I believe we were not.",
+      "zh": "我想當時\n我們並不親近。"
+    }
+  ],
+  "source_punch_ins": [],
+  "layout": {
+    "ticker_y_offset": 80,
+    "ticker_fs": 36,
+    "title_positions": [
+      {
+        "x": 540,
+        "y": 204
+      },
+      {
+        "x": 540,
+        "y": 86
+      }
+    ],
+    "title_sizes": [
+      74,
+      81
+    ],
+    "nameplate_y": 1178,
+    "nameplate_left_y": 1178,
+    "nameplate_left_x": 700,
+    "nameplate_h": 96,
+    "nameplate_role_fs": 30,
+    "nameplate_name_fs": 48,
+    "card_y": 1095,
+    "card_x": 340,
+    "card_fs": 60,
+    "credit_y": 1832,
+    "credit_x": 43,
+    "credit_fs": 34,
+    "caption_x": 46,
+    "caption_y": 1296,
+    "caption_w": 988,
+    "caption_h": 340,
+    "zh_top_offset": 46,
+    "en_top_offset": 214,
+    "zh_fs": 70,
+    "en_fs": 44,
+    "bar_y": 1650
+  },
+  "output_format": "youtube-vertical"
+}

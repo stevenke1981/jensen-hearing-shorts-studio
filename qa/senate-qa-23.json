@@ -1,0 +1,320 @@
+{
+  "status": "PASS",
+  "picture": "1080×1920 H.264 yuv420p 30fps",
+  "audio": "48 kHz stereo AAC",
+  "audio_normalized_lufs": -16.5,
+  "source_audio_correlation": 0.998027,
+  "pcm_samples_compared_16khz_mono": 480000,
+  "output_frames": 11077,
+  "source_duration_seconds": 369.23,
+  "video_duration_seconds": 369.233333,
+  "audio_duration_seconds": 369.23,
+  "bilingual_cues": 88,
+  "speaker_badges": true,
+  "scrolling_english_title": true,
+  "progress_bar": true,
+  "animated_focus_cards": 11,
+  "strong_orange_fraction_maximum_in_header": 0.031944,
+  "speaker_color_pixel_evidence": {
+    "Opening hook card": {
+      "seconds": 2.4,
+      "speaker": "alsobrooks",
+      "zh": {
+        "alsobrooks": 825,
+        "huang": 825
+      },
+      "en": {
+        "alsobrooks": 621,
+        "huang": 621
+      }
+    },
+    "Push-in 1 SEC recall": {
+      "seconds": 79.1,
+      "speaker": "huang",
+      "zh": {
+        "alsobrooks": 876,
+        "huang": 876
+      },
+      "en": {
+        "alsobrooks": 447,
+        "huang": 447
+      }
+    },
+    "July 22pct vs Oct removal": {
+      "seconds": 136.0,
+      "speaker": "alsobrooks",
+      "zh": {
+        "alsobrooks": 765,
+        "huang": 765
+      },
+      "en": {
+        "alsobrooks": 565,
+        "huang": 565
+      }
+    },
+    "Push-in 2 Singapore 20pct": {
+      "seconds": 168.0,
+      "speaker": "huang",
+      "zh": {
+        "alsobrooks": 829,
+        "huang": 829
+      },
+      "en": {
+        "alsobrooks": 553,
+        "huang": 553
+      }
+    },
+    "Push-in 3 Billing hub": {
+      "seconds": 206.0,
+      "speaker": "huang",
+      "zh": {
+        "alsobrooks": 1023,
+        "huang": 1023
+      },
+      "en": {
+        "alsobrooks": 609,
+        "huang": 609
+      }
+    },
+    "Lie or coincidence": {
+      "seconds": 282.0,
+      "speaker": "alsobrooks",
+      "zh": {
+        "alsobrooks": 674,
+        "huang": 674
+      },
+      "en": {
+        "alsobrooks": 431,
+        "huang": 431
+      }
+    },
+    "Push-in 4 Asia vs America": {
+      "seconds": 330.0,
+      "speaker": "huang",
+      "zh": {
+        "alsobrooks": 848,
+        "huang": 848
+      },
+      "en": {
+        "alsobrooks": 523,
+        "huang": 523
+      }
+    },
+    "Closing shareholders rebuttal": {
+      "seconds": 367.8,
+      "speaker": "huang",
+      "zh": {
+        "alsobrooks": 499,
+        "huang": 499
+      },
+      "en": {
+        "alsobrooks": 354,
+        "huang": 354
+      }
+    }
+  },
+  "motion_samples": [
+    {
+      "push": 1,
+      "stage": "before",
+      "at_seconds": 77.733,
+      "correlation": {
+        "expected": 0.9964,
+        "base": 0.9964,
+        "close": 0.5555
+      }
+    },
+    {
+      "push": 1,
+      "stage": "push_mid",
+      "at_seconds": 78.067,
+      "correlation": {
+        "expected": 0.9756,
+        "base": 0.7613,
+        "close": 0.7667
+      }
+    },
+    {
+      "push": 1,
+      "stage": "settled",
+      "at_seconds": 78.7,
+      "correlation": {
+        "expected": 0.9861,
+        "base": 0.4072,
+        "close": 0.9861
+      }
+    },
+    {
+      "push": 1,
+      "stage": "pull_mid",
+      "at_seconds": 85.0,
+      "correlation": {
+        "expected": 0.9872,
+        "base": 0.608,
+        "close": 0.6872
+      }
+    },
+    {
+      "push": 1,
+      "stage": "returned",
+      "at_seconds": 85.233,
+      "correlation": {
+        "expected": 0.996,
+        "base": 0.996,
+        "close": 0.4281
+      }
+    },
+    {
+      "push": 2,
+      "stage": "before",
+      "at_seconds": 152.767,
+      "correlation": {
+        "expected": 0.9964,
+        "base": 0.9964,
+        "close": 0.5051
+      }
+    },
+    {
+      "push": 2,
+      "stage": "push_mid",
+      "at_seconds": 153.1,
+      "correlation": {
+        "expected": 0.98,
+        "base": 0.7392,
+        "close": 0.7394
+      }
+    },
+    {
+      "push": 2,
+      "stage": "settled",
+      "at_seconds": 153.733,
+      "correlation": {
+        "expected": 0.9825,
+        "base": 0.5134,
+        "close": 0.9825
+      }
+    },
+    {
+      "push": 2,
+      "stage": "pull_mid",
+      "at_seconds": 181.7,
+      "correlation": {
+        "expected": 0.9592,
+        "base": 0.4526,
+        "close": 0.6633
+      }
+    },
+    {
+      "push": 2,
+      "stage": "returned",
+      "at_seconds": 181.933,
+      "correlation": {
+        "expected": 0.9953,
+        "base": 0.9953,
+        "close": 0.3176
+      }
+    },
+    {
+      "push": 3,
+      "stage": "before",
+      "at_seconds": 198.4,
+      "correlation": {
+        "expected": 0.9965,
+        "base": 0.9965,
+        "close": 0.5365
+      }
+    },
+    {
+      "push": 3,
+      "stage": "push_mid",
+      "at_seconds": 198.767,
+      "correlation": {
+        "expected": 0.9941,
+        "base": 0.706,
+        "close": 0.8048
+      }
+    },
+    {
+      "push": 3,
+      "stage": "settled",
+      "at_seconds": 199.367,
+      "correlation": {
+        "expected": 0.9899,
+        "base": 0.5461,
+        "close": 0.9899
+      }
+    },
+    {
+      "push": 3,
+      "stage": "pull_mid",
+      "at_seconds": 215.767,
+      "correlation": {
+        "expected": 0.9605,
+        "base": 0.5325,
+        "close": 0.5432
+      }
+    },
+    {
+      "push": 3,
+      "stage": "returned",
+      "at_seconds": 216.0,
+      "correlation": {
+        "expected": 0.9957,
+        "base": 0.9957,
+        "close": 0.3438
+      }
+    },
+    {
+      "push": 4,
+      "stage": "before",
+      "at_seconds": 290.033,
+      "correlation": {
+        "expected": 0.9967,
+        "base": 0.9967,
+        "close": 0.5338
+      }
+    },
+    {
+      "push": 4,
+      "stage": "push_mid",
+      "at_seconds": 290.367,
+      "correlation": {
+        "expected": 0.9932,
+        "base": 0.7342,
+        "close": 0.7681
+      }
+    },
+    {
+      "push": 4,
+      "stage": "settled",
+      "at_seconds": 291.0,
+      "correlation": {
+        "expected": 0.972,
+        "base": 0.3073,
+        "close": 0.972
+      }
+    },
+    {
+      "push": 4,
+      "stage": "pull_mid",
+      "at_seconds": 345.267,
+      "correlation": {
+        "expected": 0.9735,
+        "base": 0.4197,
+        "close": 0.6342
+      }
+    },
+    {
+      "push": 4,
+      "stage": "returned",
+      "at_seconds": 345.5,
+      "correlation": {
+        "expected": 0.9959,
+        "base": 0.9959,
+        "close": 0.3043
+      }
+    }
+  ],
+  "mp4_sha256": "2eed6700c52311379f48bed5fc3f178cff448deb26e17e4b9710cbb851da594c",
+  "mp4_bytes": 149529505
+}

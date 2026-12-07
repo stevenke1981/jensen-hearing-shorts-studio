@@ -1,0 +1,93 @@
+{
+  "source_start": 7429.24,
+  "source_end": 7465.6,
+  "title_lines": [
+    "黃仁勳談美中脫鉤",
+    "恐把半個世界讓給中國"
+  ],
+  "highlights": {
+    "脫鉤": "yellow",
+    "半個世界": "red"
+  },
+  "eyebrow": "美國參議院聽證｜2026.12.03",
+  "credit": "影片來源　C-SPAN",
+  "voices": {
+    "britt": "Microsoft Yating",
+    "huang": "Microsoft Zhiwei",
+    "chair": "Microsoft Zhiwei"
+  },
+  "cues": [
+    {
+      "start": 0.02,
+      "end": 4.0,
+      "speaker": "britt",
+      "en": "Okay. Can you very quickly tell me what the benefit and disbenefit would be",
+      "zh": "能不能簡單\n說明有哪些利弊？",
+      "dub": "好，能說明有哪些利弊嗎？"
+    },
+    {
+      "start": 4.0,
+      "end": 6.46,
+      "speaker": "britt",
+      "en": "in a very tight 20-second timeline?",
+      "zh": "請在短短二十秒內回答。"
+    },
+    {
+      "start": 6.78,
+      "end": 11.58,
+      "speaker": "huang",
+      "en": "It is beneficial to the United States for the American technology stack to be the foundation",
+      "zh": "讓美國的技術體系\n成為基礎，這對美國有利。",
+      "dub": "讓美國技術成為基礎，這對美國有利。"
+    },
+    {
+      "start": 11.58,
+      "end": 15.4,
+      "speaker": "huang",
+      "en": "by which the world builds its industry upon wherever it is.",
+      "zh": "世界各地可以以此發展自己的產業。"
+    },
+    {
+      "start": 16.5,
+      "end": 19.24,
+      "speaker": "britt",
+      "en": "And then the opposite of that would be?",
+      "zh": "那反過來會怎樣？"
+    },
+    {
+      "start": 19.38,
+      "end": 21.36,
+      "speaker": "huang",
+      "en": "The opposite of that would be decoupling.",
+      "zh": "反過來就是脫鉤。"
+    },
+    {
+      "start": 21.74,
+      "end": 25.44,
+      "speaker": "huang",
+      "en": "When you decouple against a country like China,",
+      "zh": "如果跟中國\n這樣的國家脫鉤，",
+      "dub": "如果跟中國這樣的國家脫鉤，"
+    },
+    {
+      "start": 25.44,
+      "end": 31.38,
+      "speaker": "huang",
+      "en": "we immediately concede 40, 50, 60 percent of the world to China.",
+      "zh": "我們會立刻把全球\n40%、50%、60% 讓給中國。",
+      "dub": "我們會立刻把全球四成、五成、六成讓給中國。"
+    },
+    {
+      "start": 31.88,
+      "end": 36.22,
+      "speaker": "huang",
+      "en": "Conceding half of the world to China will never allow you to win it back.",
+      "zh": "一旦把半個世界讓給中國，就再也贏不回來。"
+    }
+  ],
+  "openai_voices": {
+    "britt": "marin",
+    "huang": "cedar",
+    "chair": "ash"
+  }
+}

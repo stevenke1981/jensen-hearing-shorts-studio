@@ -1,0 +1,875 @@
+{
+  "source_start": 7108.0,
+  "source_end": 7515.84,
+  "title_lines": [
+    "布里特與黃仁勳的完整問答"
+  ],
+  "highlights": {},
+  "eyebrow": "美國參議院聽證｜2026.12.03",
+  "credit": "影片來源　C-SPAN",
+  "voices": {
+    "britt": "Microsoft Yating",
+    "huang": "Microsoft Zhiwei",
+    "chair": "Microsoft Zhiwei"
+  },
+  "cues": [
+    {
+      "start": 1.08,
+      "end": 2.08,
+      "speaker": "chair",
+      "en": "Senator Britt.",
+      "zh": "布里特參議員。",
+      "dub": "布里特。"
+    },
+    {
+      "start": 2.13,
+      "end": 7.81,
+      "speaker": "britt",
+      "en": "Thank you, Mr. Chairman. I appreciate the opportunity to be here.",
+      "zh": "謝謝主席，感謝有機會參與今天的聽證。"
+    },
+    {
+      "start": 7.89,
+      "end": 12.44,
+      "speaker": "britt",
+      "en": "I've listened to you over the last hour or so.",
+      "zh": "過去一個多小時，我一直在聽你的答覆。"
+    },
+    {
+      "start": 12.81,
+      "end": 15.34,
+      "speaker": "britt",
+      "en": "I want to clarify something.",
+      "zh": "我想先釐清一件事。"
+    },
+    {
+      "start": 15.38,
+      "end": 20.64,
+      "speaker": "britt",
+      "en": "Do you believe that the Chinese Communist Party, China in general,",
+      "zh": "你是否認為，中國共產黨，或者整個中國，"
+    },
+    {
+      "start": 20.64,
+      "end": 25.43,
+      "speaker": "britt",
+      "en": "pose a national security risk to our nation and its citizens?",
+      "zh": "對美國及其國民構成國安風險？",
+      "dub": "對美國和人民構成國安風險？"
+    },
+    {
+      "start": 25.56,
+      "end": 27.23,
+      "speaker": "huang",
+      "en": "Yes, I do.",
+      "zh": "是的。",
+      "dub": "是的。"
+    },
+    {
+      "start": 27.23,
+      "end": 33.6,
+      "speaker": "britt",
+      "en": "Okay. Do you believe that your company produces",
+      "zh": "好。你是否認為，你的公司生產了"
+    },
+    {
+      "start": 33.6,
+      "end": 42.84,
+      "speaker": "britt",
+      "en": "one of the most powerful and transformational products that there is?",
+      "zh": "世上最強大、也最能帶來變革的產品之一？"
+    },
+    {
+      "start": 43.88,
+      "end": 46.02,
+      "speaker": "huang",
+      "en": "I appreciate you characterizing it that way.",
+      "zh": "謝謝你這麼形容。"
+    },
+    {
+      "start": 46.02,
+      "end": 50.63,
+      "speaker": "huang",
+      "en": "And I believe NVIDIA builds the world's most advanced computing technologies.",
+      "zh": "我相信，輝達打造全球最先進的運算技術。"
+    },
+    {
+      "start": 50.63,
+      "end": 56.13,
+      "speaker": "britt",
+      "en": "And with those technologies, you could strengthen your military.",
+      "zh": "這些技術可以強化軍事力量，"
+    },
+    {
+      "start": 56.19,
+      "end": 61.53,
+      "speaker": "britt",
+      "en": "You could use it for intelligence gathering, for surveillance,",
+      "zh": "也能用來蒐集情報、執行監控，"
+    },
+    {
+      "start": 61.59,
+      "end": 65.21,
+      "speaker": "britt",
+      "en": "and also opportunity for prosperity.",
+      "zh": "並帶動經濟繁榮。"
+    },
+    {
+      "start": 65.25,
+      "end": 69.47,
+      "speaker": "britt",
+      "en": "So both prosperity for a nation and national security,",
+      "zh": "所以，無論是國家繁榮還是國家安全，"
+    },
+    {
+      "start": 69.47,
+      "end": 74.78,
+      "speaker": "britt",
+      "en": "the product that you make is instrumental in that. Is that correct?",
+      "zh": "你們的產品都很關鍵，對嗎？"
+    },
+    {
+      "start": 74.78,
+      "end": 78.16,
+      "speaker": "huang",
+      "en": "Yes, Senator, because computing technology is general purpose.",
+      "zh": "是的，參議員。因為運算技術有多種用途。",
+      "dub": "是的，運算技術有多種用途。"
+    },
+    {
+      "start": 78.52,
+      "end": 83.78,
+      "speaker": "britt",
+      "en": "So do you believe that your company should be permitted",
+      "zh": "所以，你認為應該允許你們公司"
+    },
+    {
+      "start": 83.78,
+      "end": 87.13,
+      "speaker": "britt",
+      "en": "to sell your product to China?",
+      "zh": "向中國販售產品嗎？"
+    },
+    {
+      "start": 88.74,
+      "end": 93.22,
+      "speaker": "huang",
+      "en": "Only if the U.S. government determines that it is policy to do so.",
+      "zh": "只有在美國政府制定政策允許的情況下。"
+    },
+    {
+      "start": 93.36,
+      "end": 95.12,
+      "speaker": "britt",
+      "en": "My question is, what do you believe, though?",
+      "zh": "但你個人怎麼看？",
+      "dub": "你個人怎麼看？"
+    },
+    {
+      "start": 95.12,
+      "end": 99.28,
+      "speaker": "britt",
+      "en": "Have you been advocating that you be able to sell your product to China?",
+      "zh": "你有沒有主張應該能把產品賣到中國？"
+    },
+    {
+      "start": 99.4,
+      "end": 101.86,
+      "speaker": "huang",
+      "en": "I've been very clear about what I've been advocating,",
+      "zh": "我一直很清楚地表達我的主張，",
+      "dub": "我的主張一直很清楚，"
+    },
+    {
+      "start": 101.86,
+      "end": 106.9,
+      "speaker": "huang",
+      "en": "and I advocated it again today, that America should have the most advanced first.",
+      "zh": "今天也重申，美國應率先取得最先進的技術。",
+      "dub": "今天也重申，美國要率先取得最先進技術。"
+    },
+    {
+      "start": 106.9,
+      "end": 109.52,
+      "speaker": "britt",
+      "en": "Yeah, but just real quick, I only have a few minutes.",
+      "zh": "請簡短回答，我只剩幾分鐘。",
+      "dub": "請簡短回答，我時間不多。"
+    },
+    {
+      "start": 109.52,
+      "end": 116.76,
+      "speaker": "britt",
+      "en": "But do you believe your product should be sold to China or those affiliated with China?",
+      "zh": "但你認為產品可以賣給中國或與中國有關聯的一方嗎？",
+      "dub": "能把你們的產品賣給中國或與中國有關聯的一方嗎？"
+    },
+    {
+      "start": 116.86,
+      "end": 122.53,
+      "speaker": "huang",
+      "en": "I believe that previous-generation technologies should be able to compete",
+      "zh": "我認為，前幾代技術應該能夠"
+    },
+    {
+      "start": 122.53,
+      "end": 126.06,
+      "speaker": "huang",
+      "en": "around the world so that American technology—",
+      "zh": "在全球競爭，讓美國技術……",
+      "dub": "在全球競爭，讓美國技術……"
+    },
+    {
+      "start": 126.06,
+      "end": 127.68,
+      "speaker": "britt",
+      "en": "So that's a yes?",
+      "zh": "所以你的答案是「可以」？",
+      "dub": "就是可以？"
+    },
+    {
+      "start": 129.86,
+      "end": 134.12,
+      "speaker": "huang",
+      "en": "Only if the United States government determines it to be policy.",
+      "zh": "只有在美國政府制定政策允許的情況下。"
+    },
+    {
+      "start": 134.12,
+      "end": 139.16,
+      "speaker": "britt",
+      "en": "Yeah, but when you speak with the leaders of this nation and in the administration,",
+      "zh": "但當你和美國領導人及行政部門官員談話時，"
+    },
+    {
+      "start": 139.16,
+      "end": 143.92,
+      "speaker": "britt",
+      "en": "do you advocate for us being able to sell it",
+      "zh": "你有沒有主張應該允許你們"
+    },
+    {
+      "start": 143.92,
+      "end": 146.09,
+      "speaker": "britt",
+      "en": "to China or a Chinese-affiliated company?",
+      "zh": "賣給中國或與中國有關聯的公司？",
+      "dub": "賣給中國或相關公司？"
+    },
+    {
+      "start": 146.32,
+      "end": 147.02,
+      "speaker": "huang",
+      "en": "I advocate—",
+      "zh": "我主張……",
+      "dub": ""
+    },
+    {
+      "start": 147.02,
+      "end": 147.56,
+      "speaker": "britt",
+      "en": "Yes or no?",
+      "zh": "是或不是？",
+      "dub": "是嗎？",
+      "openai_speed": 1.28
+    },
+    {
+      "start": 147.56,
+      "end": 152.06,
+      "speaker": "huang",
+      "en": "I advocate that previous-generation technologies should be able to compete globally.",
+      "zh": "我主張讓前幾代技術能在全球競爭。"
+    },
+    {
+      "start": 152.86,
+      "end": 154.92,
+      "speaker": "huang",
+      "en": "And that's very important to differentiate.",
+      "zh": "這個區別非常重要。"
+    },
+    {
+      "start": 155.02,
+      "end": 156.96,
+      "speaker": "britt",
+      "en": "So that's a yes. So that's a yes.",
+      "zh": "所以是可以？你的意思是可以？",
+      "dub": "所以是可以？"
+    },
+    {
+      "start": 156.98,
+      "end": 158.02,
+      "speaker": "britt",
+      "en": "So I am really struggling—",
+      "zh": "我真的不懂……",
+      "dub": "我不懂。"
+    },
+    {
+      "start": 158.02,
+      "end": 159.6,
+      "speaker": "huang",
+      "en": "It is more nuanced than that, ma'am.",
+      "zh": "情況更複雜，參議員。",
+      "dub": "情況更複雜。"
+    },
+    {
+      "start": 159.65,
+      "end": 163.31,
+      "speaker": "britt",
+      "en": "I'm struggling, though, if you believe that China and the CCP",
+      "zh": "我不明白。如果你認為中國及中國共產黨"
+    },
+    {
+      "start": 163.31,
+      "end": 167.98,
+      "speaker": "britt",
+      "en": "pose a national security risk for America and for American citizens,",
+      "zh": "對美國及其國民構成國安風險，",
+      "dub": "對美國和人民構成國安風險，"
+    },
+    {
+      "start": 167.98,
+      "end": 173.13,
+      "speaker": "britt",
+      "en": "and if you believe that you produce the most powerful and transformational product,",
+      "zh": "同時也認為自己生產最強大、最能帶來變革的產品，"
+    },
+    {
+      "start": 173.13,
+      "end": 175.0,
+      "speaker": "britt",
+      "en": "or one of them, to qualify that,",
+      "zh": "或者說，是其中之一。",
+      "dub": "或者其中之一。"
+    },
+    {
+      "start": 175.64,
+      "end": 179.63,
+      "speaker": "britt",
+      "en": "If you believe your product can determine prosperity or national security",
+      "zh": "如果你認為產品能左右一個國家的繁榮或國安，",
+      "dub": "如果你的產品能左右國家繁榮或國安，"
+    },
+    {
+      "start": 179.63,
+      "end": 181.24,
+      "speaker": "britt",
+      "en": "for a nation and its citizens,",
+      "zh": "牽動民眾的處境，",
+      "dub": "也牽動人民，"
+    },
+    {
+      "start": 181.48,
+      "end": 186.14,
+      "speaker": "britt",
+      "en": "and you still believe it should find a way into our adversary's hands,",
+      "zh": "卻仍認為產品可以流入對手手中，"
+    },
+    {
+      "start": 186.14,
+      "end": 188.96,
+      "speaker": "britt",
+      "en": "qualified or not, it's totally unacceptable.",
+      "zh": "無論加上什麼條件，這都無法接受。",
+      "dub": "無論有無條件，都無法接受。"
+    },
+    {
+      "start": 189.34,
+      "end": 192.2,
+      "speaker": "britt",
+      "en": "And let's talk about them getting into our adversary's hands.",
+      "zh": "我們來談產品流入對手手中的問題。",
+      "dub": "來談產品流入對手手中。"
+    },
+    {
+      "start": 192.28,
+      "end": 195.36,
+      "speaker": "britt",
+      "en": "What we've seen under your leadership is completely and totally unacceptable.",
+      "zh": "在你領導下發生的事，完全無法接受。",
+      "dub": "你任內的情況完全無法接受。"
+    },
+    {
+      "start": 196.1,
+      "end": 201.22,
+      "speaker": "britt",
+      "en": "I want to know when you found out. Let's take Megaspeed for example.",
+      "zh": "我想知道你是何時得知的。以 Megaspeed 為例。"
+    },
+    {
+      "start": 201.5,
+      "end": 202.7,
+      "speaker": "britt",
+      "en": "I'd like to ask when you found out. Let's take Megaspeed, for example.",
+      "zh": "我想知道你何時得知。我們以 Megaspeed 為例。",
+      "dub": "談關聯企業。",
+      "openai_speed": 1.36
+    },
+    {
+      "start": 202.76,
+      "end": 205.54,
+      "speaker": "britt",
+      "en": "We know there are intermediaries, and there is remote access.",
+      "zh": "我們知道有中間商，也有遠端存取。",
+      "dub": "談關聯企業。"
+    },
+    {
+      "start": 205.64,
+      "end": 207.98,
+      "speaker": "britt",
+      "en": "Let's quickly go down one path.",
+      "zh": "我們先快速談其中一種。",
+      "dub": "先談其中一種。"
+    },
+    {
+      "start": 207.98,
+      "end": 210.7,
+      "speaker": "britt",
+      "en": "So you stopped selling to Megaspeed.",
+      "zh": "你們停止向 Megaspeed 供貨。",
+      "dub": "你們停止對 Megaspeed 供貨。"
+    },
+    {
+      "start": 210.81,
+      "end": 216.75,
+      "speaker": "britt",
+      "en": "Tell me, what steps did NVIDIA take to ensure that no company",
+      "zh": "輝達採取了什麼措施，確保其他"
+    },
+    {
+      "start": 216.75,
+      "end": 219.74,
+      "speaker": "britt",
+      "en": "affiliated with Megaspeed would get those either?",
+      "zh": "與 Megaspeed 有關聯的公司也拿不到晶片？",
+      "dub": "關聯公司也拿不到晶片？"
+    },
+    {
+      "start": 220.62,
+      "end": 225.06,
+      "speaker": "huang",
+      "en": "At the time that we learned of Megaspeed, we didn't believe there were affiliates.",
+      "zh": "得知 Megaspeed 的問題時，我們並不認為有關聯企業。",
+      "dub": "得知問題時，我們並不認為有關聯企業。"
+    },
+    {
+      "start": 226.2,
+      "end": 227.52,
+      "speaker": "huang",
+      "en": "In the last several weeks—",
+      "zh": "最近幾週……",
+      "dub": "最近幾週。"
+    },
+    {
+      "start": 227.52,
+      "end": 228.36,
+      "speaker": "britt",
+      "en": "What would you do then?",
+      "zh": "那你會怎麼做？",
+      "dub": "那怎麼辦？"
+    },
+    {
+      "start": 228.36,
+      "end": 232.93,
+      "speaker": "huang",
+      "en": "In the last several weeks, just as you're learning, we're learning about",
+      "zh": "最近幾週，你們在掌握情況，我們也在了解"
+    },
+    {
+      "start": 232.93,
+      "end": 235.68,
+      "speaker": "huang",
+      "en": "these affiliates, and we are chasing it to the ground.",
+      "zh": "這些關聯企業，而且正在徹查。",
+      "dub": "這些關聯企業，並追查到底。"
+    },
+    {
+      "start": 236.06,
+      "end": 239.91,
+      "speaker": "britt",
+      "en": "Okay, let's just say there's a company that's on",
+      "zh": "好，假設有一家公司被列入"
+    },
+    {
+      "start": 239.91,
+      "end": 242.08,
+      "speaker": "britt",
+      "en": "the no-sale list. Let's just do that.",
+      "zh": "禁止供貨名單。",
+      "dub": "禁售名單。"
+    },
+    {
+      "start": 242.7,
+      "end": 246.86,
+      "speaker": "britt",
+      "en": "What steps do you take to ensure that any company affiliated with it",
+      "zh": "你採取什麼措施，確保它的關聯企業"
+    },
+    {
+      "start": 246.86,
+      "end": 248.82,
+      "speaker": "britt",
+      "en": "doesn't get these chips?",
+      "zh": "也拿不到這些晶片？"
+    },
+    {
+      "start": 249.9,
+      "end": 253.84,
+      "speaker": "huang",
+      "en": "First of all, we have to go study what is happening. I don't know yet.",
+      "zh": "首先，我們得查明發生了什麼。我目前還不清楚。",
+      "dub": "我們要先查明狀況。我目前還不清楚。"
+    },
+    {
+      "start": 253.84,
+      "end": 255.7,
+      "speaker": "britt",
+      "en": "So right now, you don't have a process.",
+      "zh": "所以你們現在沒有處理流程。",
+      "dub": "所以現在沒有流程。"
+    },
+    {
+      "start": 256.3,
+      "end": 260.0,
+      "speaker": "huang",
+      "en": "No, we do have a process. We have a large team of people chasing this to the ground.",
+      "zh": "不，我們有流程，也有一大組人深入追查。"
+    },
+    {
+      "start": 260.14,
+      "end": 263.4,
+      "speaker": "huang",
+      "en": "As soon as we chase it to the ground, we'll get all the information, we'll bring it back to you.",
+      "zh": "等查清楚，我們會蒐集完整資料並交給你。",
+      "dub": "查清楚後，我們會把完整資料交給你。"
+    },
+    {
+      "start": 263.44,
+      "end": 265.36,
+      "speaker": "britt",
+      "en": "Right, right. But there has to be something right now.",
+      "zh": "對，但現在總得有個措施。",
+      "dub": "眼下總得有措施。"
+    },
+    {
+      "start": 265.58,
+      "end": 268.94,
+      "speaker": "britt",
+      "en": "I'm so sorry, sir. I have a minute and 30 seconds left.",
+      "zh": "抱歉，先生，我只剩一分半鐘。"
+    },
+    {
+      "start": 269.28,
+      "end": 271.04,
+      "speaker": "britt",
+      "en": "So let's talk about remote access.",
+      "zh": "那就談談遠端存取。"
+    },
+    {
+      "start": 271.74,
+      "end": 277.96,
+      "speaker": "britt",
+      "en": "If a Chinese company can remotely access advanced NVIDIA chips located in Singapore,",
+      "zh": "如果中國企業能遠端使用位於新加坡的輝達先進晶片，"
+    },
+    {
+      "start": 278.32,
+      "end": 283.61,
+      "speaker": "britt",
+      "en": "is there a meaningful difference in AI capabilities that can develop",
+      "zh": "所能開發出的 AI 能力，",
+      "dub": "能發展出來的人工智慧能力，"
+    },
+    {
+      "start": 283.61,
+      "end": 286.28,
+      "speaker": "britt",
+      "en": "compared to physically possessing those chips?",
+      "zh": "與實際持有晶片會有明顯差異嗎？",
+      "dub": "跟實際持有有明顯差別嗎？"
+    },
+    {
+      "start": 286.4,
+      "end": 289.8,
+      "speaker": "britt",
+      "en": "So the remote access versus if they actually get them in their hand,",
+      "zh": "也就是說，遠端使用和實際拿到晶片，"
+    },
+    {
+      "start": 289.9,
+      "end": 293.06,
+      "speaker": "britt",
+      "en": "what is the difference that that would mean for an end user?",
+      "zh": "對終端使用者有什麼差別？"
+    },
+    {
+      "start": 294.4,
+      "end": 296.44,
+      "speaker": "huang",
+      "en": "There's largely no difference.",
+      "zh": "基本上沒有差別。"
+    },
+    {
+      "start": 296.74,
+      "end": 300.02,
+      "speaker": "huang",
+      "en": "Remote access is not a loophole of the last policy.",
+      "zh": "遠端存取在上一套政策裡並非漏洞。",
+      "dub": "遠端存取並非舊政策的漏洞。"
+    },
+    {
+      "start": 300.12,
+      "end": 301.9,
+      "speaker": "huang",
+      "en": "It's a feature of the last policy.",
+      "zh": "那是先前政策原有的設計。",
+      "dub": "是原本的設計。"
+    },
+    {
+      "start": 302.32,
+      "end": 307.44,
+      "speaker": "huang",
+      "en": "The last policy is simply different than the current one, but the last policy had wisdom in it.",
+      "zh": "先前的政策只是和現行政策不同，也有它的道理。"
+    },
+    {
+      "start": 307.96,
+      "end": 311.62,
+      "speaker": "huang",
+      "en": "And so that's simply the last policy, and we complied with it fully.",
+      "zh": "先前政策就是這樣，我們完全遵守。"
+    },
+    {
+      "start": 312.18,
+      "end": 314.82,
+      "speaker": "huang",
+      "en": "If the policy were to change, if the United States government would…",
+      "zh": "如果政策要改，如果美國政府要……",
+      "dub": "如果美國政府要改政策……"
+    },
+    {
+      "start": 314.82,
+      "end": 316.28,
+      "speaker": "britt",
+      "en": "Do you think that it should change?",
+      "zh": "你覺得應該改嗎？",
+      "dub": "你覺得該改嗎？"
+    },
+    {
+      "start": 316.96,
+      "end": 321.18,
+      "speaker": "huang",
+      "en": "Changing that policy will have some benefits and some disbenefits.",
+      "zh": "修改這項政策會有一些好處，也會有一些壞處。",
+      "dub": "修改這項政策有利也有弊。"
+    },
+    {
+      "start": 321.26,
+      "end": 325.24,
+      "speaker": "britt",
+      "en": "Okay. Can you very quickly tell me what the benefit and disbenefit would be",
+      "zh": "能不能簡單說明有哪些利弊？",
+      "dub": "好，能說明有哪些利弊嗎？"
+    },
+    {
+      "start": 325.24,
+      "end": 327.7,
+      "speaker": "britt",
+      "en": "in a very tight 20-second timeline?",
+      "zh": "請在短短二十秒內回答。"
+    },
+    {
+      "start": 328.02,
+      "end": 332.82,
+      "speaker": "huang",
+      "en": "It is beneficial to the United States for the American technology stack to be the foundation",
+      "zh": "讓美國的技術體系成為基礎，這對美國有利。",
+      "dub": "讓美國技術成為基礎，這對美國有利。"
+    },
+    {
+      "start": 332.82,
+      "end": 336.64,
+      "speaker": "huang",
+      "en": "by which the world builds its industry upon wherever it is.",
+      "zh": "世界各地可以以此發展自己的產業。"
+    },
+    {
+      "start": 337.74,
+      "end": 340.48,
+      "speaker": "britt",
+      "en": "And then the opposite of that would be?",
+      "zh": "那反過來會怎樣？"
+    },
+    {
+      "start": 340.62,
+      "end": 342.6,
+      "speaker": "huang",
+      "en": "The opposite of that would be decoupling.",
+      "zh": "反過來就是脫鉤。"
+    },
+    {
+      "start": 342.98,
+      "end": 346.68,
+      "speaker": "huang",
+      "en": "When you decouple against a country like China,",
+      "zh": "如果跟中國這樣的國家脫鉤，"
+    },
+    {
+      "start": 346.68,
+      "end": 352.62,
+      "speaker": "huang",
+      "en": "we immediately concede 40, 50, 60 percent of the world to China.",
+      "zh": "我們會立刻把全球 40%、50%、60% 讓給中國。",
+      "dub": "我們會立刻把全球四成、五成、六成讓給中國。"
+    },
+    {
+      "start": 353.12,
+      "end": 357.46,
+      "speaker": "huang",
+      "en": "Conceding half of the world to China will never allow you to win it back.",
+      "zh": "一旦把半個世界讓給中國，就再也贏不回來。"
+    },
+    {
+      "start": 357.72,
+      "end": 360.86,
+      "speaker": "britt",
+      "en": "Well, I appreciate you being here. I am running out of time.",
+      "zh": "謝謝你到場。我的時間快用完了。"
+    },
+    {
+      "start": 360.86,
+      "end": 364.92,
+      "speaker": "britt",
+      "en": "I do want to say it's clear you're a brilliant man.",
+      "zh": "但我想說，你顯然非常有才智。"
+    },
+    {
+      "start": 365.28,
+      "end": 369.36,
+      "speaker": "britt",
+      "en": "You would not have had the success or been able to build what you had without being so.",
+      "zh": "若沒有這份才智，就不會有這樣的成就和事業。",
+      "dub": "沒有這份才智，就沒有這樣的事業與成就。"
+    },
+    {
+      "start": 369.86,
+      "end": 376.04,
+      "speaker": "britt",
+      "en": "Today, there has been an element of you saying that the mistakes that led you here were that of you being naive.",
+      "zh": "你今天提到，導致你坐在這裡的錯誤，源於你太天真。"
+    },
+    {
+      "start": 376.64,
+      "end": 379.06,
+      "speaker": "britt",
+      "en": "It seems that they were really that of arrogance.",
+      "zh": "但在我看來，那其實是傲慢。",
+      "dub": "但我認為那是傲慢。"
+    },
+    {
+      "start": 379.6,
+      "end": 383.64,
+      "speaker": "britt",
+      "en": "And I hope that you or whoever comes after you understands the role that you play.",
+      "zh": "我希望你或你的接班人明白，這個位置肩負什麼責任。",
+      "dub": "希望你和接班人明白這份責任。"
+    },
+    {
+      "start": 384.0,
+      "end": 388.02,
+      "speaker": "britt",
+      "en": "The role you play not only for our national security and our potential for prosperity,",
+      "zh": "這攸關美國的國家安全和繁榮前景，"
+    },
+    {
+      "start": 388.02,
+      "end": 393.82,
+      "speaker": "britt",
+      "en": "but how many Americans who will never have the opportunity to meet or speak to you who are depending on you.",
+      "zh": "也有許多美國人，也許永遠沒機會與你見面或交談，卻仰賴著你。",
+      "dub": "許多美國人或許永遠見不到你，卻仰賴你。"
+    },
+    {
+      "start": 394.22,
+      "end": 396.66,
+      "speaker": "huang",
+      "en": "Yes, Senator. I deeply internalize that.",
+      "zh": "是，參議員，我深知這份責任。",
+      "dub": "是，我深知這份責任。"
+    },
+    {
+      "start": 396.8,
+      "end": 398.1,
+      "speaker": "huang",
+      "en": "I'm taking actions to do that.",
+      "zh": "我正採取行動。",
+      "dub": "我在行動。"
+    },
+    {
+      "start": 398.3,
+      "end": 399.2,
+      "speaker": "britt",
+      "en": "[Overlapping speech]",
+      "zh": "［發言重疊］",
+      "dub": ""
+    },
+    {
+      "start": 399.36,
+      "end": 400.92,
+      "speaker": "chair",
+      "en": "Mr. Huang. [Overlapping speech]",
+      "zh": "黃先生。［發言重疊］",
+      "dub": "黃先生。"
+    },
+    {
+      "start": 401.3,
+      "end": 401.71,
+      "speaker": "huang",
+      "en": "Yes, sir.",
+      "zh": "是。",
+      "dub": "是。"
+    },
+    {
+      "start": 401.76,
+      "end": 404.7,
+      "speaker": "chair",
+      "en": "Let her finish. Senator Britt, are you finished?",
+      "zh": "讓她說完。布里特參議員，你說完了嗎？",
+      "dub": "讓她講完。你說完了嗎？"
+    },
+    {
+      "start": 405.04,
+      "end": 405.61,
+      "speaker": "britt",
+      "en": "Yes, sir.",
+      "zh": "是。"
+    },
+    {
+      "start": 405.82,
+      "end": 406.36,
+      "speaker": "chair",
+      "en": "Thank you.",
+      "zh": "謝謝。",
+      "openai_speed": 1.18
+    },
+    {
+      "start": 406.36,
+      "end": 406.87,
+      "speaker": "huang",
+      "en": "Yes, sir.",
+      "zh": "是。"
+    },
+    {
+      "start": 407.2,
+      "end": 407.74,
+      "speaker": "chair",
+      "en": "Thank you.",
+      "zh": "謝謝。",
+      "openai_speed": 1.18
+    }
+  ],
+  "openai_voices": {
+    "britt": "marin",
+    "huang": "cedar",
+    "chair": "ash"
+  }
+}

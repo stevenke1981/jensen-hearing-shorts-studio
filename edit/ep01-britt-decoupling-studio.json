@@ -1,0 +1,190 @@
+{
+  "source_start": 8370.98,
+  "source_end": 8428.68,
+  "vertical_style": "fullscreen-news",
+  "caption_style": "sliding",
+  "fullscreen_split": {
+    "mode": "single-camera",
+    "single_center_x": 0.55
+  },
+  "title_lines": [
+    "「美中 AI 脫鉤？恐再也贏不回來」",
+    "黃仁勳警告：別讓出半個世界"
+  ],
+  "english_title": "Sen. Britt Asks Jensen Huang About AI Policy Trade-Offs: 'If You Decouple, You Give Half the World to China'",
+  "highlights": {},
+  "credit": "來源 美國參議院銀行委員會   |   當地時間 2026/12/03",
+  "progress_bar": true,
+  "audio_normalize": true,
+  "speaker_labels": {
+    "britt": "布里特｜參議員 · Britt",
+    "huang": "黃仁勳｜輝達執行長 · Jensen Huang"
+  },
+  "speaker_colors": {
+    "britt": "#FFFFFF",
+    "huang": "#FFFFFF"
+  },
+  "caption_outline": "#666E7A",
+  "speaker_nameplates": {
+    "britt": {
+      "role": "美國參議員",
+      "name": "布里特",
+      "side": "left",
+      "accent": "#FFE08A"
+    },
+    "huang": {
+      "role": "輝達執行長",
+      "name": "黃仁勳",
+      "side": "right",
+      "accent": "#76E5C5"
+    }
+  },
+  "focus_cards": [
+    {
+      "start": 0.4,
+      "end": 4.5,
+      "text": "20 秒快問快答\nAI 出口政策利弊",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 40.5,
+      "end": 57.0,
+      "text": "黃仁勳警告脫鉤\n「讓出半個世界贏不回來」",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 1.78,
+      "speaker": "huang",
+      "en": "It's a feature of the last policy.",
+      "zh": "那是先前政策原有的設計。"
+    },
+    {
+      "start": 2.2,
+      "end": 7.32,
+      "speaker": "huang",
+      "en": "The last policy is simply different than the current one, but the last policy had wisdom in it.",
+      "zh": "先前的政策只是和現行政策不同，也有它的道理。"
+    },
+    {
+      "start": 7.84,
+      "end": 11.5,
+      "speaker": "huang",
+      "en": "And so that's simply the last policy, and we complied with it fully.",
+      "zh": "先前政策就是這樣，我們完全遵守。"
+    },
+    {
+      "start": 12.06,
+      "end": 14.7,
+      "speaker": "huang",
+      "en": "If the policy were to change, if the United States government would…",
+      "zh": "如果政策要改，如果美國政府要……"
+    },
+    {
+      "start": 14.7,
+      "end": 16.16,
+      "speaker": "britt",
+      "en": "Do you think that it should change?",
+      "zh": "你覺得應該改嗎？"
+    },
+    {
+      "start": 16.84,
+      "end": 21.06,
+      "speaker": "huang",
+      "en": "Changing that policy will have some benefits and some disbenefits.",
+      "zh": "修改這項政策會有一些好處，也會有一些壞處。"
+    },
+    {
+      "start": 21.14,
+      "end": 25.12,
+      "speaker": "britt",
+      "en": "Okay. Can you very quickly tell me what the benefit and disbenefit would be",
+      "zh": "能不能簡單說明有哪些利弊？"
+    },
+    {
+      "start": 25.12,
+      "end": 27.58,
+      "speaker": "britt",
+      "en": "in a very tight 20-second timeline?",
+      "zh": "請在短短二十秒內回答。"
+    },
+    {
+      "start": 27.9,
+      "end": 32.7,
+      "speaker": "huang",
+      "en": "It is beneficial to the United States for the American technology stack to be the foundation",
+      "zh": "讓美國的技術體系成為基礎，這對美國有利。"
+    },
+    {
+      "start": 32.7,
+      "end": 36.52,
+      "speaker": "huang",
+      "en": "by which the world builds its industry upon wherever it is.",
+      "zh": "世界各地可以以此發展自己的產業。"
+    },
+    {
+      "start": 37.62,
+      "end": 40.36,
+      "speaker": "britt",
+      "en": "And then the opposite of that would be?",
+      "zh": "那反過來會怎樣？"
+    },
+    {
+      "start": 40.5,
+      "end": 42.48,
+      "speaker": "huang",
+      "en": "The opposite of that would be decoupling.",
+      "zh": "反過來就是脫鉤。"
+    },
+    {
+      "start": 42.86,
+      "end": 46.56,
+      "speaker": "huang",
+      "en": "When you decouple against a country like China,",
+      "zh": "如果跟中國這樣的國家脫鉤，"
+    },
+    {
+      "start": 46.56,
+      "end": 52.5,
+      "speaker": "huang",
+      "en": "we immediately concede 40, 50, 60 percent of the world to China.",
+      "zh": "我們會立刻把全球 40%、50%、60% 讓給中國。"
+    },
+    {
+      "start": 53.0,
+      "end": 57.34,
+      "speaker": "huang",
+      "en": "Conceding half of the world to China will never allow you to win it back.",
+      "zh": "一旦把半個世界讓給中國，就再也贏不回來。"
+    }
+  ],
+  "source_punch_ins": [],
+  "layout": {
+    "ticker_y_offset": 80,
+    "title_positions": [
+      {
+        "x": 523,
+        "y": 215
+      },
+      {
+        "x": 529,
+        "y": 96
+      }
+    ],
+    "nameplate_left_y": 1195,
+    "nameplate_left_x": 754,
+    "card_y": 1113,
+    "card_x": 291,
+    "credit_y": 1837,
+    "credit_x": 43,
+    "caption_y": 1316,
+    "caption_x": 79,
+    "title_sizes": [
+      null,
+      74
+    ]
+  },
+  "output_format": "youtube-vertical"
+}

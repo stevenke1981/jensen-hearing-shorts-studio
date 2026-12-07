@@ -1,0 +1,183 @@
+{
+  "source_start": 2675.91,
+  "source_end": 2732.88,
+  "vertical_style": "fullscreen-news",
+  "caption_style": "sliding",
+  "fullscreen_split": {
+    "mode": "single-camera",
+    "single_center_x": 0.55
+  },
+  "title_lines": [
+    "「輝達晶片遭走私轉運中國？」",
+    "黃仁勳宣誓作證回應調查"
+  ],
+  "english_title": "Sen. Elizabeth Warren Questions Jensen Huang Under Oath on Chip Smuggling and Megaspeed Probe",
+  "highlights": {},
+  "credit": "來源 美國參議院銀行委員會   |   當地時間 2026/12/03",
+  "progress_bar": true,
+  "audio_normalize": true,
+  "speaker_labels": {
+    "warren": "華倫｜參議員 · Warren",
+    "huang": "黃仁勳｜輝達執行長 · Jensen Huang"
+  },
+  "speaker_colors": {
+    "warren": "#FFFFFF",
+    "huang": "#FFFFFF"
+  },
+  "caption_outline": "#666E7A",
+  "speaker_nameplates": {
+    "warren": {
+      "role": "美國參議員",
+      "name": "華倫",
+      "side": "left",
+      "accent": "#FFE08A"
+    },
+    "huang": {
+      "role": "輝達執行長",
+      "name": "黃仁勳",
+      "side": "right",
+      "accent": "#76E5C5"
+    }
+  },
+  "focus_cards": [
+    {
+      "start": 0.4,
+      "end": 7.5,
+      "text": "宣誓作證追問\n晶片是否遭走私中國？",
+      "icon": "../assets/cspan-focus-icons/question.png"
+    },
+    {
+      "start": 38.8,
+      "end": 56.5,
+      "text": "黃仁勳正面回應\n不認為 Megaspeed 轉運",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.1,
+      "end": 1.12,
+      "speaker": "warren",
+      "en": "Thank you, Mr. Chairman.",
+      "zh": "謝謝主席。"
+    },
+    {
+      "start": 1.54,
+      "end": 3.76,
+      "speaker": "warren",
+      "en": "Mr. Huang, last year you told the public",
+      "zh": "黃先生，去年您對大眾表示，"
+    },
+    {
+      "start": 3.76,
+      "end": 7.6,
+      "speaker": "warren",
+      "en": "that NVIDIA chips are not being smuggled to China.",
+      "zh": "輝達晶片沒有被走私到中國。"
+    },
+    {
+      "start": 7.6,
+      "end": 13.02,
+      "speaker": "warren",
+      "en": "In a Bloomberg interview in November 2025, you said that you, quote,",
+      "zh": "您在 2025 年 11 月接受彭博訪問，\n當時您說，"
+    },
+    {
+      "start": 13.44,
+      "end": 17.09,
+      "speaker": "warren",
+      "en": "“chased down every single concern,” close quote,",
+      "zh": "「逐一追查了每一項疑慮」。"
+    },
+    {
+      "start": 17.09,
+      "end": 21.24,
+      "speaker": "warren",
+      "en": "and you told reporters in May 2025 that, quote,",
+      "zh": "您也在 2025 年 5 月對記者說，"
+    },
+    {
+      "start": 21.66,
+      "end": 25.82,
+      "speaker": "warren",
+      "en": "“there’s no evidence of any chip diversion.”",
+      "zh": "「沒有任何晶片遭轉運的證據。」"
+    },
+    {
+      "start": 26.36,
+      "end": 29.47,
+      "speaker": "warren",
+      "en": "You’re under oath now, so tell me,",
+      "zh": "您已宣誓作證，請您告訴我，"
+    },
+    {
+      "start": 29.47,
+      "end": 34.88,
+      "speaker": "warren",
+      "en": "were NVIDIA’s chips in fact being diverted to China when you made those statements?",
+      "zh": "您發表這些說法時，\n輝達晶片是否確實被轉運到中國？"
+    },
+    {
+      "start": 38.78,
+      "end": 44.46,
+      "speaker": "huang",
+      "en": "At the time, the reports, the investigations that I knew of,",
+      "zh": "當時我所知道的報告與調查，"
+    },
+    {
+      "start": 44.46,
+      "end": 46.9,
+      "speaker": "huang",
+      "en": "largely were related to Megaspeed.",
+      "zh": "大多與 Megaspeed 有關。"
+    },
+    {
+      "start": 47.52,
+      "end": 50.18,
+      "speaker": "huang",
+      "en": "And as I’ve said before, and I still believe now,",
+      "zh": "如我先前所言，我現在仍這麼認為。"
+    },
+    {
+      "start": 50.18,
+      "end": 52.5,
+      "speaker": "huang",
+      "en": "the investigations we did at the time,",
+      "zh": "根據我們當時做的調查，"
+    },
+    {
+      "start": 52.9,
+      "end": 56.62,
+      "speaker": "huang",
+      "en": "we did not believe Megaspeed diverted chips to China.",
+      "zh": "我們不認為 Megaspeed\n曾把晶片轉運到中國。"
+    }
+  ],
+  "source_punch_ins": [],
+  "layout": {
+    "ticker_y_offset": 80,
+    "title_positions": [
+      {
+        "x": 523,
+        "y": 215
+      },
+      {
+        "x": 529,
+        "y": 96
+      }
+    ],
+    "nameplate_left_y": 1195,
+    "nameplate_left_x": 754,
+    "card_y": 1113,
+    "card_x": 291,
+    "credit_y": 1837,
+    "credit_x": 43,
+    "caption_y": 1316,
+    "caption_x": 79,
+    "title_sizes": [
+      null,
+      80
+    ]
+  },
+  "output_format": "youtube-vertical"
+}

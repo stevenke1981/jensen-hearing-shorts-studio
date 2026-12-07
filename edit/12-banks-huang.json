@@ -1,0 +1,162 @@
+{
+  "source_start": 8906.9,
+  "source_end": 8978.48,
+  "eyebrow": "美國參議院聽證｜2026.12.03",
+  "title_lines": [
+    "班克斯質詢輝達",
+    "追問晶片法案遊說",
+    "黃仁勳重申美國優先"
+  ],
+  "highlights": {
+    "遊說": "red",
+    "美國優先": "yellow"
+  },
+  "credit": "影片來源　C-SPAN",
+  "cues": [
+    {
+      "start": 0.04,
+      "end": 4.19,
+      "speaker": "banks",
+      "en": "Banks: Mr. Huang, why did you spend $5 million, reportedly,",
+      "zh": "班克斯｜黃先生，據報你們\n花了五百萬美元，"
+    },
+    {
+      "start": 4.19,
+      "end": 8.94,
+      "speaker": "banks",
+      "en": "to lobby against my bill to do exactly what you’re saying right now?",
+      "zh": "遊說反對我的法案？法案要做的\n正是你現在說的這件事。"
+    },
+    {
+      "start": 9.02,
+      "end": 12.08,
+      "speaker": "banks",
+      "en": "The GAIN AI bill last year that I introduced",
+      "zh": "我去年提出的 GAIN AI 法案，"
+    },
+    {
+      "start": 12.08,
+      "end": 16.93,
+      "speaker": "banks",
+      "en": "that said that NVIDIA cannot sell your high-end chips to China",
+      "zh": "規定輝達不能把高階晶片\n賣給中國，"
+    },
+    {
+      "start": 16.93,
+      "end": 18.56,
+      "speaker": "banks",
+      "en": "when there are American customers first.",
+      "zh": "如果還有美國客戶等著買。"
+    },
+    {
+      "start": 19.06,
+      "end": 23.83,
+      "speaker": "banks",
+      "en": "NVIDIA spent $5 million, hired dozens of lobbyists in this town",
+      "zh": "班克斯｜輝達花了五百萬美元，\n在華府聘了數十名說客，"
+    },
+    {
+      "start": 23.83,
+      "end": 28,
+      "speaker": "banks",
+      "en": "to lobby against my bill and pressure me to abandon it.",
+      "zh": "遊說反對我的法案，\n施壓要我放棄。"
+    },
+    {
+      "start": 28.74,
+      "end": 30.25,
+      "speaker": "banks",
+      "en": "And now you’re saying you’re for it?",
+      "zh": "現在你卻說你支持？"
+    },
+    {
+      "start": 32.04,
+      "end": 35.33,
+      "speaker": "huang",
+      "en": "Huang: Sir, I don’t know the details of your bill.",
+      "zh": "黃仁勳｜我不清楚\n您法案的細節。"
+    },
+    {
+      "start": 35.33,
+      "end": 38.88,
+      "speaker": "huang",
+      "en": "What I just explained about my perspective.",
+      "zh": "我剛才是在說明自己的立場。"
+    },
+    {
+      "start": 39.22,
+      "end": 41.33,
+      "speaker": "banks",
+      "en": "Banks: You don’t know the details of my bill,",
+      "zh": "班克斯｜你說你不清楚法案細節，"
+    },
+    {
+      "start": 41.33,
+      "end": 44.46,
+      "speaker": "banks",
+      "en": "but you said that my bill was, quote—you said this.",
+      "zh": "但你曾這麼形容我的法案。\n這是你親口說的。"
+    },
+    {
+      "start": 44.6,
+      "end": 48.27,
+      "speaker": "banks",
+      "en": "These were your words, not from your staff or your army of lobbyists,",
+      "zh": "這是你的原話，\n不是幕僚或遊說團隊說的。"
+    },
+    {
+      "start": 48.27,
+      "end": 51.44,
+      "speaker": "banks",
+      "en": "that you spent $5 million to lobby against the bill.",
+      "zh": "你為反對法案花了\n五百萬美元遊說。"
+    },
+    {
+      "start": 51.72,
+      "end": 56.48,
+      "speaker": "banks",
+      "en": "You said my bill was, quote, detrimental to the United States.",
+      "zh": "你說我的法案「對美國有害」。"
+    },
+    {
+      "start": 57.3,
+      "end": 58.95,
+      "speaker": "banks",
+      "en": "Now you’re saying you support it?",
+      "zh": "現在你說你支持？"
+    },
+    {
+      "start": 59.72,
+      "end": 63.54,
+      "speaker": "huang",
+      "en": "Huang: I don’t recall making that comment, sir, and I don’t recall the context.",
+      "zh": "黃仁勳｜我不記得說過這句話，\n也不記得當時的情況。"
+    },
+    {
+      "start": 64.3,
+      "end": 67.78,
+      "speaker": "huang",
+      "en": "However, I’ve been very clear, and I always have been,",
+      "zh": "但我一向都把立場說得很清楚，"
+    },
+    {
+      "start": 67.78,
+      "end": 71.34,
+      "speaker": "huang",
+      "en": "that the United States should have the most advanced, first, and most.",
+      "zh": "最先進的技術應由美國優先取得，\n美國也應擁有最多。"
+    }
+  ],
+  "focus_cards": [
+    {
+      "start": 12.4,
+      "end": 17.95,
+      "text": "提案：美國客戶優先"
+    },
+    {
+      "start": 67.78,
+      "end": 71.36,
+      "text": "黃仁勳：最先進技術美國優先"
+    }
+  ]
+}

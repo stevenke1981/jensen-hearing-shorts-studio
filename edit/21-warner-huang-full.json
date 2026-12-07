@@ -1,0 +1,957 @@
+{
+  "vertical_style": "bold-news",
+  "eyebrow": "美國參議院聽證　2026.12.03",
+  "title_lines": [
+    "華納質詢黃仁勳",
+    "復任與利益衝突疑慮"
+  ],
+  "highlights": {},
+  "credit": "影片來源　華納參議員辦公室",
+  "speaker_colors": {
+    "warner": "#FFE08A",
+    "huang": "#89F1DC",
+    "chair": "#A9D8FF",
+    "tillis": "#DFC6FF"
+  },
+  "focus_cards": [
+    {
+      "start": 73.24,
+      "end": 80.16,
+      "text": "華納問輝達\n是否違反出口管制？",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    },
+    {
+      "start": 107.89,
+      "end": 116.25,
+      "text": "華納追問復任\n何時得知川普支持？"
+    },
+    {
+      "start": 194.1,
+      "end": 202.35,
+      "text": "華納問\n是否知悉司法部調查？"
+    },
+    {
+      "start": 248.36,
+      "end": 257.34,
+      "text": "黃轉述范斯提議\n讓董事會接洽政府",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    },
+    {
+      "start": 284.05,
+      "end": 293.91,
+      "text": "華納問是否知悉\n川普家族投資"
+    },
+    {
+      "start": 366.51,
+      "end": 375.95,
+      "text": "華納追問\n川普是否期待回報？"
+    }
+  ],
+  "source_start": 0.0,
+  "source_end": 404.304367,
+  "cues": [
+    {
+      "start": 0,
+      "end": 1.45,
+      "speaker": "warner",
+      "en": "Warner: Chairman. Mr. Huang,\nit’s good to see you.",
+      "zh": "華納: 主席。黃先生，幸會。"
+    },
+    {
+      "start": 1.45,
+      "end": 4.44,
+      "speaker": "warner",
+      "en": "Warner: One of the things I would say is,\nin your opening statement,",
+      "zh": "華納: 關於您的開場陳述，\n我想先說一點，"
+    },
+    {
+      "start": 4.44,
+      "end": 8.94,
+      "speaker": "warner",
+      "en": "Warner: I will acknowledge you built\na remarkably successful American company.",
+      "zh": "華納: 您創立了一家非常成功的\n美國公司，這點我承認。"
+    },
+    {
+      "start": 8.98,
+      "end": 10.6,
+      "speaker": "warner",
+      "en": "Warner: Would you agree—",
+      "zh": "華納: 您同意……"
+    },
+    {
+      "start": 10.6,
+      "end": 13.51,
+      "speaker": "warner",
+      "en": "Warner: And I’m going to cut you off\nfairly regularly.",
+      "zh": "華納: 接下來我會常打斷您。"
+    },
+    {
+      "start": 13.51,
+      "end": 15.61,
+      "speaker": "warner",
+      "en": "Warner: I don’t need—having been\nin the business for 20 years,",
+      "zh": "華納: 我在這行做了 20 年，"
+    },
+    {
+      "start": 15.61,
+      "end": 18.76,
+      "speaker": "warner",
+      "en": "Warner: I don’t need a primer\non how AI works or chips work.",
+      "zh": "華納: 不用從頭向我介紹\nAI 或晶片怎麼運作。"
+    },
+    {
+      "start": 18.76,
+      "end": 22.2,
+      "speaker": "warner",
+      "en": "Warner: So if you’ll go along with me on that\nand answer my questions quickly, I’d appreciate it.",
+      "zh": "華納: 請您配合，簡短回答我的問題，\n我會很感謝。"
+    },
+    {
+      "start": 22.3,
+      "end": 25.13,
+      "speaker": "warner",
+      "en": "Warner: You would agree that, as CEO,\nthe buck stops with you?",
+      "zh": "華納: 您是執行長，\n最終責任在您，對吧？"
+    },
+    {
+      "start": 27.13,
+      "end": 30.29,
+      "speaker": "huang",
+      "en": "Huang: I have the guidance, and I rely\non many people, but ultimately—",
+      "zh": "黃仁勳: 我會聽取建議，\n也仰賴很多人，但最終還是……"
+    },
+    {
+      "start": 30.56,
+      "end": 34.4,
+      "speaker": "warner",
+      "en": "Warner: Yes. And again, I've seen\nyour presentations many times.",
+      "zh": "華納: 是，我看過很多次\n您的簡報。"
+    },
+    {
+      "start": 34.55,
+      "end": 36.42,
+      "speaker": "warner",
+      "en": "Warner: You are the king of AI.",
+      "zh": "華納: 您是 AI 之王。"
+    },
+    {
+      "start": 36.57,
+      "end": 41.43,
+      "speaker": "warner",
+      "en": "Warner: You made very clear you had\nan unusual 60 direct reports,",
+      "zh": "華納: 您曾說，有多達 60 人\n直接向您報告，這很不尋常。"
+    },
+    {
+      "start": 41.58,
+      "end": 47.55,
+      "speaker": "warner",
+      "en": "Warner: because you wanted to know\neverything going on at NVIDIA at all times.",
+      "zh": "華納: 因為您希望隨時掌握\n輝達的所有情況。"
+    },
+    {
+      "start": 47.6,
+      "end": 49.91,
+      "speaker": "warner",
+      "en": "Warner: There's a remarkable record,",
+      "zh": "華納: 這項紀錄\n相當了不起。"
+    },
+    {
+      "start": 49.91,
+      "end": 53.75,
+      "speaker": "warner",
+      "en": "Warner: but that all indicated\nthat everything ends with you.",
+      "zh": "華納: 但這也顯示，\n凡事最終都由您負責。"
+    },
+    {
+      "start": 53.77,
+      "end": 58.81,
+      "speaker": "warner",
+      "en": "Warner: In fact, the market clearly\nreflected that when you were removed.",
+      "zh": "華納: 事實上，您被撤換時，\n市場反應也清楚反映了這一點。"
+    },
+    {
+      "start": 59.01,
+      "end": 62.56,
+      "speaker": "warner",
+      "en": "Warner: One thing struck me\nin your statement this morning.",
+      "zh": "華納: 今早的陳述裡，\n有一點讓我注意到。"
+    },
+    {
+      "start": 62.58,
+      "end": 68.02,
+      "speaker": "warner",
+      "en": "Warner: You removed a line from your House\ntestimony a couple of days earlier:",
+      "zh": "華納: 您今天的證詞省去了\n幾天前在眾議院說的一句話："
+    },
+    {
+      "start": 68.02,
+      "end": 71.11,
+      "speaker": "warner",
+      "en": "Warner: that NVIDIA complied with\nall U.S. export controls.",
+      "zh": "華納: 輝達遵守所有\n美國出口管制規定。"
+    },
+    {
+      "start": 71.13,
+      "end": 72.73,
+      "speaker": "warner",
+      "en": "Warner: You left that out today.",
+      "zh": "華納: 您今天沒提到這句。"
+    },
+    {
+      "start": 73.24,
+      "end": 77.62,
+      "speaker": "warner",
+      "en": "Warner: Are you now willing to acknowledge\nthat NVIDIA had violated those laws?",
+      "zh": "華納: 您現在願意承認，\n輝達曾違反這些規定嗎？"
+    },
+    {
+      "start": 79.17,
+      "end": 79.94,
+      "speaker": "huang",
+      "en": "Huang: No, sir.",
+      "zh": "黃仁勳: 不，參議員。"
+    },
+    {
+      "start": 80.47,
+      "end": 82.24,
+      "speaker": "warner",
+      "en": "Warner: Why did you take\nthe sentence out then?",
+      "zh": "華納: 那您為什麼\n刪掉這句？"
+    },
+    {
+      "start": 82.34,
+      "end": 86.55,
+      "speaker": "huang",
+      "en": "Huang: Because I had two opportunities\nto give opening statements,",
+      "zh": "黃仁勳: 因為我有兩次機會\n發表開場陳述，"
+    },
+    {
+      "start": 86.57,
+      "end": 90.65,
+      "speaker": "huang",
+      "en": "Huang: I thought it was a good opportunity\nto add more content. And so—",
+      "zh": "黃仁勳: 我想正好可以\n補充更多內容，所以……"
+    },
+    {
+      "start": 90.66,
+      "end": 94.68,
+      "speaker": "warner",
+      "en": "Warner: Excuse me. I'm not going to let you\nfilibuster your opening statement.",
+      "zh": "華納: 抱歉，我不會讓您用\n開場陳述來拖時間。"
+    },
+    {
+      "start": 95.0,
+      "end": 100.49,
+      "speaker": "warner",
+      "en": "Warner: In the House, you specifically said NVIDIA\ncomplied with all U.S. export control laws.",
+      "zh": "華納: 在眾議院，您明確說過，\n輝達遵守美國所有出口管制法規。"
+    },
+    {
+      "start": 100.58,
+      "end": 105.36,
+      "speaker": "warner",
+      "en": "Warner: It is more than a passing fancy\nthat you omitted that today.",
+      "zh": "華納: 您今天省略這句話，\n這不是一件小事。"
+    },
+    {
+      "start": 105.38,
+      "end": 106.95,
+      "speaker": "warner",
+      "en": "Warner: Let's move on.",
+      "zh": "華納: 我們談下一題。"
+    },
+    {
+      "start": 107.89,
+      "end": 109.79,
+      "speaker": "warner",
+      "en": "Warner: When did you first learn\nthat the President was",
+      "zh": "華納: 您最早是何時知道，"
+    },
+    {
+      "start": 109.79,
+      "end": 111.72,
+      "speaker": "warner",
+      "en": "Warner: advocating for your reinstatement\nas CEO?",
+      "zh": "華納: 總統主張\n讓您復任執行長？"
+    },
+    {
+      "start": 111.95,
+      "end": 116.08,
+      "speaker": "warner",
+      "en": "Warner: It wasn’t that long ago.\nSo how long?",
+      "zh": "華納: 應該沒過多久。\n那是什麼時候？"
+    },
+    {
+      "start": 116.27,
+      "end": 120.14,
+      "speaker": "huang",
+      "en": "Huang: On TV, he said that he would be\nsupportive of me coming back.",
+      "zh": "黃仁勳: 他在電視上說，\n會支持我回任。"
+    },
+    {
+      "start": 120.14,
+      "end": 123.96,
+      "speaker": "warner",
+      "en": "Warner: Did you speak directly with anyone in\nthe administration, including the President,",
+      "zh": "華納: 您有直接跟政府官員談過嗎？\n包括總統在內。"
+    },
+    {
+      "start": 123.96,
+      "end": 127.22,
+      "speaker": "warner",
+      "en": "Warner: during those, I believe, 11 days\nthat you were not CEO?",
+      "zh": "華納: 就是您卸下執行長職務那段，\n我記得是 11 天。"
+    },
+    {
+      "start": 128.06,
+      "end": 128.71,
+      "speaker": "huang",
+      "en": "Huang: Yes, sir.",
+      "zh": "黃仁勳: 有，參議員。"
+    },
+    {
+      "start": 128.76,
+      "end": 129.79,
+      "speaker": "warner",
+      "en": "Warner: Who did you speak with?",
+      "zh": "華納: 您和誰談過？"
+    },
+    {
+      "start": 129.83,
+      "end": 134.58,
+      "speaker": "huang",
+      "en": "Huang: I spoke to Vice President Vance,\nand I spoke to the President.",
+      "zh": "黃仁勳: 我和范斯副總統談過，\n也和總統談過。"
+    },
+    {
+      "start": 134.68,
+      "end": 137.65,
+      "speaker": "huang",
+      "en": "Huang: The President called me\nto ask me about my family",
+      "zh": "黃仁勳: 總統打給我，\n問我家人的情況，"
+    },
+    {
+      "start": 137.65,
+      "end": 138.93,
+      "speaker": "huang",
+      "en": "Huang: and also to tell me…",
+      "zh": "黃仁勳: 還要告訴我……"
+    },
+    {
+      "start": 138.93,
+      "end": 142.5,
+      "speaker": "warner",
+      "en": "Warner: How many times did the President\ntalk to you about reinstatement?",
+      "zh": "華納: 總統和您談過幾次\n復職的事？"
+    },
+    {
+      "start": 142.89,
+      "end": 147.24,
+      "speaker": "huang",
+      "en": "Huang: During that time, during that\ncouple of weeks, he called me twice.",
+      "zh": "黃仁勳: 那段時間，大約兩個星期，\n他打了兩通電話給我。"
+    },
+    {
+      "start": 147.24,
+      "end": 150.8,
+      "speaker": "huang",
+      "en": "Huang: The first time he asked about my family,\nmade sure that I was okay,",
+      "zh": "黃仁勳: 第一次他問我家人的情況，\n也確認我一切都好。"
+    },
+    {
+      "start": 150.99,
+      "end": 154.26,
+      "speaker": "huang",
+      "en": "Huang: and he said that he would be\ndelighted if I would come back.",
+      "zh": "黃仁勳: 他也說，如果我回任，\n他會很高興。"
+    },
+    {
+      "start": 154.43,
+      "end": 156.63,
+      "speaker": "warner",
+      "en": "Warner: And the Vice President\nhad one call, all right?",
+      "zh": "華納: 副總統和您通了一次電話，\n對嗎？"
+    },
+    {
+      "start": 156.73,
+      "end": 158.3,
+      "speaker": "huang",
+      "en": "Huang: I had one call\nwith the Vice President, sir.",
+      "zh": "黃仁勳: 參議員，我和副總統\n通過一次電話。"
+    },
+    {
+      "start": 158.3,
+      "end": 159.62,
+      "speaker": "warner",
+      "en": "Warner: Nobody else in the administration?",
+      "zh": "華納: 沒有政府裡的其他人？"
+    },
+    {
+      "start": 160.43,
+      "end": 161.22,
+      "speaker": "huang",
+      "en": "Huang: Not that I recall, sir.",
+      "zh": "黃仁勳: 我記得沒有，參議員。"
+    },
+    {
+      "start": 161.22,
+      "end": 163.72,
+      "speaker": "warner",
+      "en": "Warner: Did any of your 60 direct reports,",
+      "zh": "華納: 您那 60 名直屬部屬中，"
+    },
+    {
+      "start": 163.72,
+      "end": 166.67,
+      "speaker": "warner",
+      "en": "Warner: including your counsel, Mr. Teter,",
+      "zh": "華納: 包括貴公司法律顧問\nTeter 先生，"
+    },
+    {
+      "start": 166.93,
+      "end": 169.27,
+      "speaker": "warner",
+      "en": "Warner: have conversations with folks\ninside the administration?",
+      "zh": "華納: 有沒有人跟\n政府官員談過？"
+    },
+    {
+      "start": 169.43,
+      "end": 171.29,
+      "speaker": "huang",
+      "en": "Huang: I don’t believe so, sir.",
+      "zh": "黃仁勳: 我想沒有，參議員。"
+    },
+    {
+      "start": 172.35,
+      "end": 173.23,
+      "speaker": "warner",
+      "en": "Warner: You don’t believe so?",
+      "zh": "華納: 您想沒有？"
+    },
+    {
+      "start": 173.4,
+      "end": 175.38,
+      "speaker": "huang",
+      "en": "Huang: I don’t believe so, sir.",
+      "zh": "黃仁勳: 我想沒有，參議員。"
+    },
+    {
+      "start": 176.36,
+      "end": 182.57,
+      "speaker": "warner",
+      "en": "Warner: One of the things that the President,\nI think, remarkably said…",
+      "zh": "華納: 我認為總統有一番話\n說得令人意外……"
+    },
+    {
+      "start": 182.57,
+      "end": 183.55,
+      "speaker": "huang",
+      "en": "Huang: Or at least not to my knowledge.",
+      "zh": "黃仁勳: 至少我並不知情。"
+    },
+    {
+      "start": 183.8,
+      "end": 187.73,
+      "speaker": "warner",
+      "en": "Warner: One of the things the President\nremarkably said and seemed to give",
+      "zh": "華納: 總統有番話\n讓我覺得相當意外，"
+    },
+    {
+      "start": 187.73,
+      "end": 190.96,
+      "speaker": "warner",
+      "en": "Warner: comments to the board:",
+      "zh": "華納: 他似乎向董事會表示，"
+    },
+    {
+      "start": 190.96,
+      "end": 194.04,
+      "speaker": "warner",
+      "en": "Warner: “Well, don’t worry.\nEverything’s in the clear.”",
+      "zh": "華納: 「不用擔心，\n一切都沒有問題。」"
+    },
+    {
+      "start": 194.1,
+      "end": 195.89,
+      "speaker": "warner",
+      "en": "Warner: Are you or your team aware",
+      "zh": "華納: 您或您的團隊知不知道，"
+    },
+    {
+      "start": 195.89,
+      "end": 199.25,
+      "speaker": "warner",
+      "en": "Warner: that there are still ongoing\nJustice Department investigations",
+      "zh": "華納: 美國司法部目前\n仍在調查"
+    },
+    {
+      "start": 199.25,
+      "end": 201.15,
+      "speaker": "warner",
+      "en": "Warner: into Ms. Huang and Megaspeed?",
+      "zh": "華納: 黃女士與 Megaspeed？"
+    },
+    {
+      "start": 201.16,
+      "end": 203.34,
+      "speaker": "huang",
+      "en": "Huang: Not to my knowledge, sir.",
+      "zh": "黃仁勳: 參議員，我並不知情。"
+    },
+    {
+      "start": 204.03,
+      "end": 210.73,
+      "speaker": "huang",
+      "en": "Huang: I understand that there are overall\ninvestigations into Megaspeed.",
+      "zh": "黃仁勳: 據我了解，有針對\nMegaspeed 的整體調查。"
+    },
+    {
+      "start": 210.77,
+      "end": 214.54,
+      "speaker": "huang",
+      "en": "Huang: I am not privy to the details\nof the investigations.",
+      "zh": "黃仁勳: 但我不了解調查細節。"
+    },
+    {
+      "start": 214.69,
+      "end": 217.11,
+      "speaker": "warner",
+      "en": "Warner: Usually in our system,\nan investigation is completed",
+      "zh": "華納: 依我們的制度，\n通常要先完成調查，"
+    },
+    {
+      "start": 217.11,
+      "end": 219.98,
+      "speaker": "warner",
+      "en": "Warner: before somebody can give you\na clean bill of health.",
+      "zh": "華納: 才能說一切沒有問題。"
+    },
+    {
+      "start": 219.98,
+      "end": 221.39,
+      "speaker": "warner",
+      "en": "Warner: And I do hope, Mr. President,",
+      "zh": "華納: 總統先生，我也希望"
+    },
+    {
+      "start": 221.39,
+      "end": 224.57,
+      "speaker": "warner",
+      "en": "Warner: we can get some clarification from\nthe President or folks in his administration.",
+      "zh": "華納: 總統或政府官員\n能就此作些澄清。"
+    },
+    {
+      "start": 225.08,
+      "end": 228.66,
+      "speaker": "warner",
+      "en": "Warner: In any of the conversations you had\nwith the President or the Vice President,",
+      "zh": "華納: 您跟總統或副總統\n談話時，"
+    },
+    {
+      "start": 229.04,
+      "end": 235.74,
+      "speaker": "warner",
+      "en": "Warner: did they give you\nany offers of assistance during",
+      "zh": "華納: 他們有沒有表示願意\n為您提供協助，"
+    },
+    {
+      "start": 235.74,
+      "end": 238.22,
+      "speaker": "warner",
+      "en": "Warner: these hearings or investigations\ngoing forward?",
+      "zh": "華納: 在接下來的\n聽證或調查中？"
+    },
+    {
+      "start": 239.72,
+      "end": 241.67,
+      "speaker": "huang",
+      "en": "Huang: Not related to hearing, sir.",
+      "zh": "黃仁勳: 跟聽證無關，參議員。"
+    },
+    {
+      "start": 241.96,
+      "end": 243.45,
+      "speaker": "warner",
+      "en": "Warner: But in terms of the investigations?",
+      "zh": "華納: 那調查方面呢？"
+    },
+    {
+      "start": 245.29,
+      "end": 248.36,
+      "speaker": "huang",
+      "en": "Huang: Vice President Vance called me,",
+      "zh": "黃仁勳: 范斯副總統打給我，"
+    },
+    {
+      "start": 248.36,
+      "end": 253.48,
+      "speaker": "huang",
+      "en": "Huang: and he offered, if it was helpful\nto our board of directors,",
+      "zh": "黃仁勳: 他說，如果這對我們的\n董事會有幫助，"
+    },
+    {
+      "start": 253.62,
+      "end": 256.99,
+      "speaker": "huang",
+      "en": "Huang: that they could have access\nto the administration",
+      "zh": "黃仁勳: 董事會可以\n和政府接觸，"
+    },
+    {
+      "start": 256.99,
+      "end": 260.7,
+      "speaker": "huang",
+      "en": "Huang: and the administration would be\nwilling to provide assurances",
+      "zh": "黃仁勳: 政府願意向他們保證，"
+    },
+    {
+      "start": 260.7,
+      "end": 262.87,
+      "speaker": "huang",
+      "en": "Huang: that my return as the CEO of NVIDIA",
+      "zh": "黃仁勳: 我復任輝達執行長"
+    },
+    {
+      "start": 262.87,
+      "end": 265.54,
+      "speaker": "huang",
+      "en": "Huang: would not pose\na national security risk",
+      "zh": "黃仁勳: 不會構成國安風險，"
+    },
+    {
+      "start": 265.54,
+      "end": 269.37,
+      "speaker": "huang",
+      "en": "Huang: and that the Justice Department felt",
+      "zh": "黃仁勳: 而且司法部認為，"
+    },
+    {
+      "start": 269.37,
+      "end": 272.64,
+      "speaker": "huang",
+      "en": "Huang: that there’s no evidence of me\ndoing unlawful—",
+      "zh": "黃仁勳: 沒有證據顯示我做了\n違法的事……"
+    },
+    {
+      "start": 272.64,
+      "end": 274.25,
+      "speaker": "warner",
+      "en": "Warner: Even though there were\nongoing investigations.",
+      "zh": "華納: 儘管調查還在進行。"
+    },
+    {
+      "start": 274.25,
+      "end": 278.05,
+      "speaker": "warner",
+      "en": "Warner: I think you’re probably aware of this\nin your many conversations with the President.",
+      "zh": "華納: 我想您多次跟總統談過，\n應該也知道這件事。"
+    },
+    {
+      "start": 278.05,
+      "end": 280.24,
+      "speaker": "warner",
+      "en": "Warner: I still remember one of the times\nyou were on TV,",
+      "zh": "華納: 我還記得，有一次\n您上電視時，"
+    },
+    {
+      "start": 280.24,
+      "end": 282.36,
+      "speaker": "warner",
+      "en": "Warner: and he called you directly\non TV live.",
+      "zh": "華納: 他在直播中直接打給您。"
+    },
+    {
+      "start": 282.36,
+      "end": 286.36,
+      "speaker": "warner",
+      "en": "Warner: You must have been aware that\nthe President and his family, his son,",
+      "zh": "華納: 您想必知道，總統和他的家人、\n他的兒子，"
+    },
+    {
+      "start": 286.36,
+      "end": 288.65,
+      "speaker": "warner",
+      "en": "Warner: Secretary Lutnick, and I believe\nparts of his family,",
+      "zh": "華納: 盧特尼克部長，以及我想\n還有他的部分家人，"
+    },
+    {
+      "start": 288.65,
+      "end": 292.66,
+      "speaker": "warner",
+      "en": "Warner: were all major believers in your company\nand investors in your company?",
+      "zh": "華納: 都很看好貴公司，\n而且投資了貴公司？"
+    },
+    {
+      "start": 292.69,
+      "end": 293.97,
+      "speaker": "huang",
+      "en": "Huang: I did not, sir.",
+      "zh": "黃仁勳: 我並不知道，參議員。"
+    },
+    {
+      "start": 294.11,
+      "end": 298.94,
+      "speaker": "warner",
+      "en": "Warner: Through all of these conversations\nwith the President,",
+      "zh": "華納: 在您多次與總統\n談話的過程中，"
+    },
+    {
+      "start": 298.94,
+      "end": 302.67,
+      "speaker": "warner",
+      "en": "Warner: the President never acknowledged that…",
+      "zh": "華納: 總統從來沒有跟您說過，"
+    },
+    {
+      "start": 302.67,
+      "end": 305.39,
+      "speaker": "warner",
+      "en": "Warner: “Gosh, Jensen, I believe so much in you.",
+      "zh": "華納: 「仁勳，我非常相信你。"
+    },
+    {
+      "start": 305.39,
+      "end": 306.63,
+      "speaker": "warner",
+      "en": "Warner: I’m investing with you.",
+      "zh": "華納: 我跟你一起投資。"
+    },
+    {
+      "start": 307.62,
+      "end": 309.38,
+      "speaker": "warner",
+      "en": "Warner: I believe in your company.",
+      "zh": "華納: 我相信你的公司。"
+    },
+    {
+      "start": 309.38,
+      "end": 311.54,
+      "speaker": "warner",
+      "en": "Warner: I put my own capital behind you.”",
+      "zh": "華納: 我用自己的資金\n支持你。」"
+    },
+    {
+      "start": 311.59,
+      "end": 312.67,
+      "speaker": "warner",
+      "en": "Warner: He never mentioned that?",
+      "zh": "華納: 他從沒提過嗎？"
+    },
+    {
+      "start": 312.95,
+      "end": 314.21,
+      "speaker": "huang",
+      "en": "Huang: Not one time, sir.",
+      "zh": "黃仁勳: 一次都沒有，參議員。"
+    },
+    {
+      "start": 315.72,
+      "end": 318,
+      "speaker": "warner",
+      "en": "Warner: Did Secretary Lutnick\nor any of his family",
+      "zh": "華納: 盧特尼克部長\n或他的任何家人，"
+    },
+    {
+      "start": 318,
+      "end": 320.65,
+      "speaker": "warner",
+      "en": "Warner: ever mention that\nthey were invested with you?",
+      "zh": "華納: 有提過投資您的公司嗎？"
+    },
+    {
+      "start": 320.65,
+      "end": 321.33,
+      "speaker": "huang",
+      "en": "Huang: Never, sir.",
+      "zh": "黃仁勳: 從來沒有，參議員。"
+    },
+    {
+      "start": 321.41,
+      "end": 326.12,
+      "speaker": "warner",
+      "en": "Warner: So when we saw a remarkable recovery\nin the stock market",
+      "zh": "華納: 所以當我們看到股市\n出現顯著回升，"
+    },
+    {
+      "start": 326.12,
+      "end": 329.14,
+      "speaker": "warner",
+      "en": "Warner: when you were reinstated,",
+      "zh": "華納: 也就是您復職時，"
+    },
+    {
+      "start": 329.14,
+      "end": 335.44,
+      "speaker": "warner",
+      "en": "Warner: you had no idea there could be personal\ngain for senior administration officials?",
+      "zh": "華納: 您完全沒想到，這可能讓\n政府高階官員個人得利嗎？"
+    },
+    {
+      "start": 336.16,
+      "end": 336.76,
+      "speaker": "huang",
+      "en": "Huang: No, sir.",
+      "zh": "黃仁勳: 沒有，參議員。"
+    },
+    {
+      "start": 336.76,
+      "end": 337.15,
+      "speaker": "warner",
+      "en": "Warner: Thank you.",
+      "zh": "華納: 謝謝。"
+    },
+    {
+      "start": 337.64,
+      "end": 342.32,
+      "speaker": "warner",
+      "en": "Warner: Now, you’ve got to understand",
+      "zh": "華納: 但您也得理解，"
+    },
+    {
+      "start": 342.32,
+      "end": 346.49,
+      "speaker": "warner",
+      "en": "Warner: how this at least has an appearance\nof conflicts of interest.",
+      "zh": "華納: 這件事至少看起來\n可能有利益衝突。"
+    },
+    {
+      "start": 347.33,
+      "end": 351.98,
+      "speaker": "warner",
+      "en": "Warner: Now, do you believe,\nin light of the President’s unprecedented",
+      "zh": "華納: 我想請問，總統以\n前所未見的方式"
+    },
+    {
+      "start": 351.98,
+      "end": 355.83,
+      "speaker": "warner",
+      "en": "Warner: intervention in a corporate decision-making,",
+      "zh": "華納: 介入企業決策。"
+    },
+    {
+      "start": 355.83,
+      "end": 358.48,
+      "speaker": "warner",
+      "en": "Warner: something that,\nas a former CEO myself,",
+      "zh": "華納: 我自己當過執行長。"
+    },
+    {
+      "start": 358.48,
+      "end": 362,
+      "speaker": "warner",
+      "en": "Warner: I find outstandingly outrageous, frankly,",
+      "zh": "華納: 坦白說，我覺得\n這非常離譜。"
+    },
+    {
+      "start": 362.09,
+      "end": 365.67,
+      "speaker": "warner",
+      "en": "Warner: all against basic rule of law\nand American free markets.",
+      "zh": "華納: 這違背基本法治，\n也違背美國的自由市場原則。"
+    },
+    {
+      "start": 366.51,
+      "end": 371.18,
+      "speaker": "warner",
+      "en": "Warner: Do you believe the President expects\nanything from you in return,",
+      "zh": "華納: 您認為總統希望\n您有所回報嗎？"
+    },
+    {
+      "start": 371.18,
+      "end": 375.12,
+      "speaker": "warner",
+      "en": "Warner: in light of his unprecedented\ninterference in getting you reinstated?",
+      "zh": "華納: 他以前所未見的方式\n介入並促成您的復任。"
+    },
+    {
+      "start": 375.14,
+      "end": 375.85,
+      "speaker": "huang",
+      "en": "Huang: No, sir.",
+      "zh": "黃仁勳: 不，參議員。"
+    },
+    {
+      "start": 375.85,
+      "end": 379.98,
+      "speaker": "huang",
+      "en": "Huang: I believe the President believes\nthat I am good for NVIDIA",
+      "zh": "黃仁勳: 我相信總統認為，\n我對輝達有幫助，"
+    },
+    {
+      "start": 379.98,
+      "end": 382.73,
+      "speaker": "huang",
+      "en": "Huang: and NVIDIA is good for the industry.",
+      "zh": "黃仁勳: 而輝達也有助於\n整個產業。"
+    },
+    {
+      "start": 382.77,
+      "end": 386.18,
+      "speaker": "huang",
+      "en": "Huang: And I believe he’s proud of our company.",
+      "zh": "黃仁勳: 我相信他為\n我們公司感到驕傲。"
+    },
+    {
+      "start": 386.18,
+      "end": 388.27,
+      "speaker": "huang",
+      "en": "Huang: He’s proud that NVIDIA\nis an American company,",
+      "zh": "黃仁勳: 他為輝達是美國企業\n感到驕傲，"
+    },
+    {
+      "start": 388.27,
+      "end": 389.79,
+      "speaker": "huang",
+      "en": "Huang: that we’re a successful company.",
+      "zh": "黃仁勳: 也為我們的成功\n感到驕傲。"
+    },
+    {
+      "start": 389.79,
+      "end": 394.31,
+      "speaker": "huang",
+      "en": "Huang: I believe he’s proud that NVIDIA\nis leading the world in computing technology.",
+      "zh": "黃仁勳: 我相信，他為輝達的運算技術\n領先全球而感到驕傲。"
+    },
+    {
+      "start": 394.31,
+      "end": 396.51,
+      "speaker": "warner",
+      "en": "Warner: We’re proud of NVIDIA’s success.",
+      "zh": "華納: 我們也為輝達的成功\n感到驕傲。"
+    },
+    {
+      "start": 396.51,
+      "end": 399.85,
+      "speaker": "warner",
+      "en": "Warner: But there are extraordinary concerns\nI have",
+      "zh": "華納: 但有些事讓我相當擔憂，"
+    },
+    {
+      "start": 399.85,
+      "end": 401.36,
+      "speaker": "warner",
+      "en": "Warner: with some of your recent behavior.",
+      "zh": "華納: 就是您最近的一些做法。"
+    },
+    {
+      "start": 401.36,
+      "end": 402.08,
+      "speaker": "warner",
+      "en": "Warner: Thank you, sir.",
+      "zh": "華納: 謝謝您。"
+    },
+    {
+      "start": 402.08,
+      "end": 403.22,
+      "speaker": "chair",
+      "en": "Chair: Senator Tillis.",
+      "zh": "主席: 提里斯參議員。"
+    },
+    {
+      "start": 403.47,
+      "end": 404.28,
+      "speaker": "tillis",
+      "en": "Tillis: Thank you, Mr. Chair.",
+      "zh": "提里斯: 謝謝主席。"
+    }
+  ]
+}

@@ -1,0 +1,973 @@
+{
+  "status": "PASS",
+  "source": {
+    "requested_url": "https://www.c-span.org/clip/senate-committee/sen-warner-presses-nvidia-ceo-jensen-huang-on-communications-with-trump-and-vance/5211838",
+    "requested_url_http_status": 403,
+    "download_source_page": "https://www.warner.senate.gov/newsroom/press-releases/warner-questions-nvidia-ceo-jensen-huang-at-senate-banking-committee-hearing/",
+    "download_share": "https://ciosenus.box.com/s/0hr5o9u3tm5l3am9bsk43z485xa6btbr",
+    "download_method": "Public Download control on the authorized Warner office Box share",
+    "asset": "Clip 1_Warner questions NVIDIA CEO Jensen Huang .mp4",
+    "full_downloaded_range_seconds": [
+      0,
+      404.304367
+    ],
+    "picture": {
+      "width": 1920,
+      "height": 1080,
+      "frames": 12117,
+      "duration_seconds": 404.304367
+    },
+    "audio": {
+      "codec": "AAC",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_seconds": 404.266042
+    },
+    "size_bytes": 314742843,
+    "sha256": "7a899b4850df4acdefa5066c753c9dc71746113f3ddadf5c16ed92ae0c6ae35d",
+    "original_full_decode": "PASS"
+  },
+  "scope": "The full Warner office broadcast-release file from first frame to final handoff to Senator Tillis.",
+  "transcription": {
+    "status": "PASS",
+    "source": {
+      "path": "../warner-press-source.mp4",
+      "provided_by": "Office of Sen. Mark R. Warner",
+      "source_start_s": 0,
+      "source_end_s": 404.304367,
+      "audio_end_s": 404.266042,
+      "resolution": "1920x1080",
+      "frame_rate": "30000/1001",
+      "whole_source_timeline": true
+    },
+    "speaker_identification": {
+      "warner": "Mark Warner",
+      "huang": "Jensen Huang",
+      "chair": "Tim Scott, off camera in handoff",
+      "tillis": "Thom Tillis, off camera in handoff",
+      "evidence": [
+        "warner-ending-roles.srt",
+        "source-roles.jpg"
+      ]
+    },
+    "recognition": {
+      "model": "OpenAI Whisper large-v3-turbo q5_0, local whisper.cpp BLAS CPU",
+      "external_speech_calls": 0,
+      "windows": [
+        {
+          "start_s": 0,
+          "end_s": 90.000125,
+          "segment_count": 32,
+          "files": {
+            "wav": "warner-000.wav",
+            "json": "warner-000.json",
+            "srt": "warner-000.srt",
+            "log": "warner-000.log"
+          }
+        },
+        {
+          "start_s": 82,
+          "end_s": 172.000125,
+          "segment_count": 45,
+          "files": {
+            "wav": "warner-082.wav",
+            "json": "warner-082.json",
+            "srt": "warner-082.srt",
+            "log": "warner-082.log"
+          }
+        },
+        {
+          "start_s": 164,
+          "end_s": 254.000125,
+          "segment_count": 25,
+          "files": {
+            "wav": "warner-164.wav",
+            "json": "warner-164.json",
+            "srt": "warner-164.srt",
+            "log": "warner-164.log"
+          }
+        },
+        {
+          "start_s": 246,
+          "end_s": 336.000125,
+          "segment_count": 27,
+          "files": {
+            "wav": "warner-246.wav",
+            "json": "warner-246.json",
+            "srt": "warner-246.srt",
+            "log": "warner-246.log"
+          }
+        },
+        {
+          "start_s": 328,
+          "end_s": 404.266125,
+          "segment_count": 23,
+          "files": {
+            "wav": "warner-328.wav",
+            "json": "warner-328.json",
+            "srt": "warner-328.srt",
+            "log": "warner-328.log"
+          }
+        }
+      ],
+      "focused_evidence": [
+        "warner-department-handoff.srt",
+        "warner-investor-questions.srt",
+        "warner-conflict-exchange.srt",
+        "warner-ending-roles.srt",
+        "warner-buck-close.srt",
+        "warner-laws-close.srt",
+        "speech-boundary-energy.tsv"
+      ]
+    },
+    "existing_cue_alignment": {
+      "path": "edit/13-warner-huang.json",
+      "reused_cues": 22,
+      "offset_cspan_minus_office_s": [
+        3324.124,
+        3324.12475
+      ],
+      "waveform_evidence": "master-correlation.json",
+      "method": "Use six cross-correlated 4.3 s waveform samples between the C-SPAN master and the Warner office clip, then refine answer onsets in the latter."
+    },
+    "cues": {
+      "path": "cues.json",
+      "count": 129,
+      "speakers": {
+        "warner": 87,
+        "huang": 40,
+        "chair": 1,
+        "tillis": 1
+      },
+      "sha256": "eab8ce3e44bc510dbf434fc33ae54181211d150697975daa8a2e364467eb7541",
+      "minimum_font_size": {
+        "zh": 53,
+        "en": 34
+      },
+      "maximum_font_size": {
+        "zh": 65,
+        "en": 40
+      },
+      "max_caption_lines_per_language": 2,
+      "overlap_count": 0,
+      "tested_renderers": [
+        "landscape ASS",
+        "vertical bold-news ASS"
+      ],
+      "start_s": 0,
+      "last_end_s": 404.28,
+      "approximate_asr_token_midpoints_covered": 1050,
+      "checked_asr_token_midpoints": 1058,
+      "coverage_tolerance_s": 0.32,
+      "remaining_approximate_midpoints_outside_subtitles": [
+        [
+          25.525,
+          "buck"
+        ],
+        [
+          25.99,
+          "stops"
+        ],
+        [
+          26.41,
+          "with"
+        ],
+        [
+          26.715,
+          "you"
+        ],
+        [
+          78.105,
+          "those"
+        ],
+        [
+          78.59,
+          "laws"
+        ],
+        [
+          307.175,
+          "in"
+        ],
+        [
+          315.17,
+          "Did"
+        ]
+      ]
+    },
+    "anchors_s": {
+      "buck_stops_question": [
+        22.3,
+        25.13
+      ],
+      "compliance_question": [
+        73.24,
+        77.62
+      ],
+      "trump_two_calls": [
+        142.89,
+        147.24
+      ],
+      "vance_one_call": [
+        156.73,
+        158.3
+      ],
+      "warner_doj_question": [
+        194.1,
+        201.15
+      ],
+      "huang_recounts_vance_offer": [
+        245.29,
+        272.64
+      ],
+      "warner_continued_investigations": [
+        272.64,
+        274.25
+      ],
+      "appearance_of_conflict": [
+        342.32,
+        346.49
+      ],
+      "expected_return_question": [
+        366.51,
+        375.12
+      ],
+      "handoff": [
+        402.08,
+        404.28
+      ]
+    },
+    "editorial": {
+      "opening": "The source starts in Warner’s greeting. Caption begins with the first intelligible address.",
+      "vance_and_doj": "The offer and DOJ view are attributed to Huang’s account, including what the administration would be willing to assure us and what he says DOJ felt. Warner’s overlapping remark about continuing investigations is attributed independently.",
+      "interruption_evidence": "A short 267.05 s offset decode contains fragments from the overlapping DOJ remarks. Named public transcripts resolve Warner’s continuation.",
+      "conflict_question": "Warner describes the appearance of a possible conflict and questions possible expectations. Huang’s denial is preserved.",
+      "timing_evidence": "Local word times, targeted source windows and waveform levels. No manual audition claim."
+    },
+    "sources": [
+      "https://www.warner.senate.gov/newsroom/press-releases/warner-questions-nvidia-ceo-jensen-huang-at-senate-banking-committee-hearing/",
+      "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+      "https://longscribe.com/transcripts/jensen-huang-senate-banking-hearing-export-controls-december-3-2026",
+      "https://www.cna.com.tw/news/aopl/202605140008.aspx"
+    ]
+  },
+  "transcription_work_directory": ".work/warner-full/audio",
+  "source_frame_policy": "The 16:9 source fits inside the portrait picture window with all four edges visible.",
+  "speaker_colors": {
+    "warner": "#FFE08A",
+    "huang": "#89F1DC",
+    "chair": "#A9D8FF",
+    "tillis": "#DFC6FF"
+  },
+  "focus_cards": [
+    {
+      "start": 73.24,
+      "end": 80.16,
+      "text": "華納問輝達\n是否違反出口管制？",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    },
+    {
+      "start": 107.89,
+      "end": 116.25,
+      "text": "華納追問復任\n何時得知川普支持？"
+    },
+    {
+      "start": 194.1,
+      "end": 202.35,
+      "text": "華納問\n是否知悉司法部調查？"
+    },
+    {
+      "start": 248.36,
+      "end": 257.34,
+      "text": "黃轉述范斯提議\n讓董事會接洽政府",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    },
+    {
+      "start": 284.05,
+      "end": 293.91,
+      "text": "華納問是否知悉\n川普家族投資"
+    },
+    {
+      "start": 366.51,
+      "end": 375.95,
+      "text": "華納追問\n川普是否期待回報？"
+    }
+  ],
+  "technical_checks": {
+    "source": {
+      "official_page": "https://www.warner.senate.gov/newsroom/press-releases/warner-questions-nvidia-ceo-jensen-huang-at-senate-banking-committee-hearing/",
+      "sha256": "7a899b4850df4acdefa5066c753c9dc71746113f3ddadf5c16ed92ae0c6ae35d",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "sample_aspect_ratio": "1:1",
+          "pix_fmt": "yuv420p",
+          "avg_frame_rate": "1090530000/36387569",
+          "start_time": "0.000000",
+          "duration": "404.304367",
+          "nb_frames": "12117"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "404.266042",
+          "nb_frames": "18950"
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "start_time": "0.000000",
+        "duration": "404.304367",
+        "size": "314742843"
+      }
+    },
+    "output": {
+      "sha256": "424f547b4fd62f5e9b830442571f2bf371aff5013ade6571dd9428bacfdd07c1",
+      "faststart": true,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "sample_aspect_ratio": "1:1",
+          "pix_fmt": "yuv420p",
+          "avg_frame_rate": "121280/4043",
+          "start_time": "0.000000",
+          "duration": "404.300000",
+          "nb_frames": "12128"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "404.266042",
+          "nb_frames": "18950"
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "start_time": "0.000000",
+        "duration": "404.300000",
+        "size": "157766672"
+      }
+    },
+    "subtitles": {
+      "cue_count": 129,
+      "sha256": "f2d5b7e00f365fbd248a48b1cc90bee0666baf0ef3c56a40caae685dcc0d576e"
+    },
+    "manifest_sha256": "afa592f44ecad69382ed5422c74611511ea727fb6fcc7a838e69a0dc1b992727",
+    "source_audio_packet_sha256": "154e5a94506cc78e84179865cc9de0eb38d446eb4ef08f8ec6abf6b1804d90a0",
+    "matching_output_audio_packet_sha256": "154e5a94506cc78e84179865cc9de0eb38d446eb4ef08f8ec6abf6b1804d90a0",
+    "source_decoded_audio_pcm_sha256": "ff2753806fdafdae24ea9b1dad221a69843be83f5c13cc017f3a24a837167a87",
+    "matching_output_decoded_audio_pcm_sha256": "ff2753806fdafdae24ea9b1dad221a69843be83f5c13cc017f3a24a837167a87",
+    "matching_video_before_and_after_original_audio_remux": "2c3e302226bd14d6464ea36568e11025acf840b30aa66ca042d4deac6b52111d",
+    "complete_output_decode": "PASS",
+    "source_window_photometry": {
+      "method": "Decoded 516x290 luma after exact fitted full-frame source mapping versus the 1032x580 content window, best frame within 0.14 sec.",
+      "maximum_mean_absolute_luma_difference": 4.0,
+      "samples": [
+        {
+          "time_seconds": 0.0,
+          "nearby_source_frames_compared": 8,
+          "mean_absolute_luma_difference_0_to_255": 0.823289,
+          "left_12_px_strip_mae": 0.697126,
+          "right_12_px_strip_mae": 0.724713
+        },
+        {
+          "time_seconds": 75.125,
+          "nearby_source_frames_compared": 8,
+          "mean_absolute_luma_difference_0_to_255": 2.557511,
+          "left_12_px_strip_mae": 2.727874,
+          "right_12_px_strip_mae": 2.587069
+        },
+        {
+          "time_seconds": 201.137,
+          "nearby_source_frames_compared": 8,
+          "mean_absolute_luma_difference_0_to_255": 2.691907,
+          "left_12_px_strip_mae": 2.665517,
+          "right_12_px_strip_mae": 2.772126
+        },
+        {
+          "time_seconds": 288.61,
+          "nearby_source_frames_compared": 8,
+          "mean_absolute_luma_difference_0_to_255": 2.518692,
+          "left_12_px_strip_mae": 2.501437,
+          "right_12_px_strip_mae": 2.619828
+        },
+        {
+          "time_seconds": 390.631,
+          "nearby_source_frames_compared": 8,
+          "mean_absolute_luma_difference_0_to_255": 2.635545,
+          "left_12_px_strip_mae": 2.616954,
+          "right_12_px_strip_mae": 2.73592
+        },
+        {
+          "time_seconds": 404.23033333333336,
+          "nearby_source_frames_compared": 6,
+          "mean_absolute_luma_difference_0_to_255": 2.646565,
+          "left_12_px_strip_mae": 2.723851,
+          "right_12_px_strip_mae": 2.649713
+        }
+      ],
+      "status": "PASS"
+    },
+    "phone_review_sample_times": [
+      0.0,
+      76.69999999999999,
+      112.07,
+      198.225,
+      252.85,
+      288.98,
+      371.23,
+      97.745,
+      388.35,
+      402.68,
+      403.68,
+      404.23033333333336
+    ],
+    "verification_elapsed_seconds": 11.33,
+    "artifacts": {
+      "mp4": "21-warner-huang-full-original.mp4",
+      "manifest": "21-warner-huang-full.json",
+      "srt": "21-warner-huang-full-bilingual.srt",
+      "frame_summary": "21-warner-huang-full-preview.jpg"
+    },
+    "original_video_duration_delta_seconds": -0.004367,
+    "source_cues_sha256": "eab8ce3e44bc510dbf434fc33ae54181211d150697975daa8a2e364467eb7541",
+    "self_visual_review": {
+      "status": "PASS",
+      "method": "實看十二張 360×640 正式成片畫格及首張字卡出入的六張連續狀態。",
+      "evidence": [
+        "final-phone-1.jpg",
+        "final-phone-2.jpg",
+        "final-phone-3.jpg",
+        "final-phone-4.jpg",
+        "final-motion-1.jpg",
+        "final-motion-2.jpg",
+        "icon-investigation.png"
+      ],
+      "mandatory_content": "全幅人像與桌面邊角、六張動態文字卡、原音四位講者的兩語字幕、純文字來源均可辨。",
+      "optional_icon_observation": "短版樣片能顯示圖示，正片在指定的兩個長延遲區間沒有可辨圖示，也沒有殘影。保留已驗證的正式 MP4。",
+      "critical_visual_defects": 0,
+      "score_out_of_100": 94,
+      "dimensions": {
+        "composition": [
+          5,
+          "原始單景的四邊和手部動作完整，大標、影像、重點字、字幕同時可掃到。"
+        ],
+        "type": [
+          4,
+          "雙行字幕互不遮擋，來源小字相對內文更細小。"
+        ],
+        "color": [
+          5,
+          "四位講者及黃青字卡在深底上分辨清楚。"
+        ],
+        "spacing": [
+          5,
+          "畫面、重點卡、繁中、英文和來源各有間距。"
+        ],
+        "continuity": [
+          5,
+          "首卡在原生轉鏡前後可讀，進出場及片尾交棒保持連續。"
+        ],
+        "reference_fit": [
+          4,
+          "符合人物焦點版及使用者要求的全畫面，正片僅見文字式重點卡。"
+        ]
+      }
+    }
+  },
+  "independent_full_frame_and_audio_checks": {
+    "status": "PASS",
+    "mp4_sha256": "424f547b4fd62f5e9b830442571f2bf371aff5013ade6571dd9428bacfdd07c1",
+    "exact_source_aac_packet_sha256": "SHA256=154e5a94506cc78e84179865cc9de0eb38d446eb4ef08f8ec6abf6b1804d90a0",
+    "source_duration_seconds": 404.304367,
+    "output_duration_seconds": 404.3,
+    "full_picture_samples": [
+      {
+        "seconds": 0.15,
+        "full": 0.99986,
+        "left_edge": 0.99981,
+        "right_edge": 0.99989
+      },
+      {
+        "seconds": 37.3,
+        "full": 0.99978,
+        "left_edge": 0.99962,
+        "right_edge": 0.99985
+      },
+      {
+        "seconds": 75.0,
+        "full": 0.99973,
+        "left_edge": 0.99957,
+        "right_edge": 0.99976
+      },
+      {
+        "seconds": 147.5,
+        "full": 0.99982,
+        "left_edge": 0.99961,
+        "right_edge": 0.99954
+      },
+      {
+        "seconds": 195.6,
+        "full": 0.99946,
+        "left_edge": 0.99956,
+        "right_edge": 0.99977
+      },
+      {
+        "seconds": 258.1,
+        "full": 0.99926,
+        "left_edge": 0.99864,
+        "right_edge": 0.99957
+      },
+      {
+        "seconds": 315.0,
+        "full": 0.99968,
+        "left_edge": 0.99962,
+        "right_edge": 0.99976
+      },
+      {
+        "seconds": 369.4,
+        "full": 0.99972,
+        "left_edge": 0.99945,
+        "right_edge": 0.99973
+      },
+      {
+        "seconds": 400.23,
+        "full": 0.99975,
+        "left_edge": 0.99954,
+        "right_edge": 0.9998
+      },
+      {
+        "seconds": 404.1,
+        "full": 0.99973,
+        "left_edge": 0.99944,
+        "right_edge": 0.99978
+      }
+    ]
+  },
+  "independent_mobile_review": {
+    "status": "PASS",
+    "checked_mp4_sha256": "424f547b4fd62f5e9b830442571f2bf371aff5013ade6571dd9428bacfdd07c1",
+    "source_duration_seconds": 404.304367,
+    "mp4_duration_seconds": 404.3,
+    "rendered_video_frame_count": 12128,
+    "method": "獨立目視，實看定稿 71 張 360 × 640 手機畫格與五個原片對照點。",
+    "sample_frame_count": 71,
+    "sample_groups": {
+      "opening": {
+        "evidence": ".work/warner-full/review/mobile-21-424f547b/opening.jpg",
+        "frame_indices": [
+          0,
+          21,
+          60,
+          616,
+          829,
+          1025
+        ],
+        "times_seconds": [
+          0.0,
+          0.7,
+          2.0,
+          20.533,
+          27.633,
+          34.167
+        ]
+      },
+      "timeline-1": {
+        "evidence": ".work/warner-full/review/mobile-21-424f547b/timeline-1.jpg",
+        "frame_indices": [
+          1335,
+          2088,
+          2952,
+          4371,
+          5343,
+          6627
+        ],
+        "times_seconds": [
+          44.5,
+          69.6,
+          98.4,
+          145.7,
+          178.1,
+          220.9
+        ]
+      },
+      "timeline-2": {
+        "evidence": ".work/warner-full/review/mobile-21-424f547b/timeline-2.jpg",
+        "frame_indices": [
+          7245,
+          8406,
+          9339,
+          10251,
+          10800,
+          11796
+        ],
+        "times_seconds": [
+          241.5,
+          280.2,
+          311.3,
+          341.7,
+          360.0,
+          393.2
+        ]
+      },
+      "long-captions": {
+        "evidence": ".work/warner-full/review/mobile-21-424f547b/long-captions.jpg",
+        "frame_indices": [
+          2933,
+          1170,
+          6222,
+          615,
+          8285
+        ],
+        "times_seconds": [
+          97.767,
+          39.0,
+          207.4,
+          20.5,
+          276.167
+        ]
+      },
+      "handoff": {
+        "evidence": ".work/warner-full/review/mobile-21-424f547b/handoff.jpg",
+        "frame_indices": [
+          12051,
+          12073,
+          12087,
+          12099,
+          12115,
+          12127
+        ],
+        "times_seconds": [
+          401.7,
+          402.433,
+          402.9,
+          403.3,
+          403.833,
+          404.233
+        ]
+      },
+      "native-cuts-1": {
+        "evidence": ".work/warner-full/review/mobile-21-424f547b/native-cuts-1.jpg",
+        "frame_indices": [
+          55,
+          59,
+          2344,
+          2347,
+          6030,
+          6034
+        ],
+        "times_seconds": [
+          1.833,
+          1.967,
+          78.133,
+          78.233,
+          201.0,
+          201.133
+        ]
+      },
+      "native-cuts-2": {
+        "evidence": ".work/warner-full/review/mobile-21-424f547b/native-cuts-2.jpg",
+        "frame_indices": [
+          7284,
+          7287,
+          11324,
+          11327,
+          11863,
+          11867
+        ],
+        "times_seconds": [
+          242.8,
+          242.9,
+          377.467,
+          377.567,
+          395.433,
+          395.567
+        ]
+      },
+      "card-1": {
+        "evidence": ".work/warner-full/review/mobile-21-424f547b/card-1.jpg",
+        "frame_indices": [
+          2196,
+          2199,
+          2301,
+          2403,
+          2405
+        ],
+        "times_seconds": [
+          73.2,
+          73.3,
+          76.7,
+          80.1,
+          80.167
+        ]
+      },
+      "card-2": {
+        "evidence": ".work/warner-full/review/mobile-21-424f547b/card-2.jpg",
+        "frame_indices": [
+          3235,
+          3239,
+          3363,
+          3486,
+          3488
+        ],
+        "times_seconds": [
+          107.833,
+          107.967,
+          112.1,
+          116.2,
+          116.267
+        ]
+      },
+      "card-3": {
+        "evidence": ".work/warner-full/review/mobile-21-424f547b/card-3.jpg",
+        "frame_indices": [
+          5821,
+          5825,
+          5947,
+          6069,
+          6071
+        ],
+        "times_seconds": [
+          194.033,
+          194.167,
+          198.233,
+          202.3,
+          202.367
+        ]
+      },
+      "card-4": {
+        "evidence": ".work/warner-full/review/mobile-21-424f547b/card-4.jpg",
+        "frame_indices": [
+          7449,
+          7453,
+          7586,
+          7719,
+          7721
+        ],
+        "times_seconds": [
+          248.3,
+          248.433,
+          252.867,
+          257.3,
+          257.367
+        ]
+      },
+      "card-5": {
+        "evidence": ".work/warner-full/review/mobile-21-424f547b/card-5.jpg",
+        "frame_indices": [
+          8520,
+          8523,
+          8670,
+          8816,
+          8818
+        ],
+        "times_seconds": [
+          284.0,
+          284.1,
+          289.0,
+          293.867,
+          293.933
+        ]
+      },
+      "card-6": {
+        "evidence": ".work/warner-full/review/mobile-21-424f547b/card-6.jpg",
+        "frame_indices": [
+          10994,
+          10997,
+          11137,
+          11277,
+          11279
+        ],
+        "times_seconds": [
+          366.467,
+          366.567,
+          371.233,
+          375.9,
+          375.967
+        ]
+      }
+    },
+    "projection_evidence": ".work/warner-full/review/mobile-21-424f547b/full-frame-projection.jpg",
+    "projection_comparison": [
+      {
+        "frame": 21,
+        "seconds": 0.7,
+        "best_source_seek_seconds": 0.732,
+        "mean_absolute_rgb_difference_8bit": 3.017
+      },
+      {
+        "frame": 2952,
+        "seconds": 98.4,
+        "best_source_seek_seconds": 98.4,
+        "mean_absolute_rgb_difference_8bit": 2.989
+      },
+      {
+        "frame": 7245,
+        "seconds": 241.5,
+        "best_source_seek_seconds": 241.532,
+        "mean_absolute_rgb_difference_8bit": 3.078
+      },
+      {
+        "frame": 10800,
+        "seconds": 360.0,
+        "best_source_seek_seconds": 360.0,
+        "mean_absolute_rgb_difference_8bit": 2.827
+      },
+      {
+        "frame": 12115,
+        "seconds": 403.833,
+        "best_source_seek_seconds": 403.865,
+        "mean_absolute_rgb_difference_8bit": 2.865
+      }
+    ],
+    "card_windows_seconds": [
+      [
+        73.24,
+        80.16
+      ],
+      [
+        107.89,
+        116.25
+      ],
+      [
+        194.1,
+        202.35
+      ],
+      [
+        248.36,
+        257.34
+      ],
+      [
+        284.05,
+        293.91
+      ],
+      [
+        366.51,
+        375.95
+      ]
+    ],
+    "speaker_colors_rgb": {
+      "warner": "#FFE08A",
+      "huang": "#89F1DC",
+      "chair": "#A9D8FF",
+      "tillis": "#DFC6FF"
+    },
+    "criteria": [
+      {
+        "dimension": "構圖、視覺層級與取景",
+        "weight": 20,
+        "rating": 5,
+        "observation": "原始 16:9 全幅位於 9:16 主畫窗，保留原始場景四邊。五個不同秒點的來源與成片對照，皆可看到相同的桌牌、手勢、人物和場景邊界。",
+        "evidence": [
+          ".work/warner-full/review/mobile-21-424f547b/full-frame-projection.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/opening.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/timeline-1.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/timeline-2.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "字體、可讀性與資訊清楚度",
+        "weight": 15,
+        "rating": 4,
+        "observation": "較長繁中、英文各自最多兩行，姓名和文字完整。最長英文及來源文字在 360 寬度偏小，實看仍能讀取。",
+        "evidence": [
+          ".work/warner-full/review/mobile-21-424f547b/long-captions.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/handoff.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/card-5.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "配色、對比與影像",
+        "weight": 20,
+        "rating": 5,
+        "observation": "深底的白黃雙行標題與各色字卡對比清楚。華納淡金、黃仁勳薄荷青、主席淺藍、提里斯淺紫的中英文字各自一致，名稱明確。原始全幅畫面清楚。",
+        "evidence": [
+          ".work/warner-full/review/mobile-21-424f547b/opening.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/handoff.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/card-3.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/card-4.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "間距、一致性與細節",
+        "weight": 15,
+        "rating": 5,
+        "observation": "六張字卡、原始畫窗、雙語文字與華納參議員辦公室的純文字來源保持固定分區。字卡及長字幕均在保留的手機閱讀區，沒有遮住畫面或來源。",
+        "evidence": [
+          ".work/warner-full/review/mobile-21-424f547b/long-captions.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/card-1.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/card-2.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/card-3.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/card-4.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/card-5.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/card-6.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "運鏡與畫面連續性",
+        "weight": 15,
+        "rating": 5,
+        "observation": "保留原機位的切換節奏，1.833→1.967、201.000→201.133、395.433→395.567 等動態畫格確認畫窗與字幕位置穩定。六張字卡均查看淡入、停留、退場。末格仍有提里斯的雙語。",
+        "evidence": [
+          ".work/warner-full/review/mobile-21-424f547b/native-cuts-1.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/native-cuts-2.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/handoff.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/card-1.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/card-2.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/card-3.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/card-4.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/card-5.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/card-6.jpg"
+        ],
+        "status": "PASS"
+      },
+      {
+        "dimension": "版型參考、風格與用途",
+        "weight": 15,
+        "rating": 5,
+        "observation": "全幅保留的 6 分 44 秒問答有清楚的直式標題、雙語位置及來源。字卡用華納提問或黃仁勳轉述的表述保留歸屬。",
+        "evidence": [
+          ".work/warner-full/review/mobile-21-424f547b/opening.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/timeline-2.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/card-4.jpg",
+          ".work/warner-full/review/mobile-21-424f547b/card-6.jpg"
+        ],
+        "status": "PASS"
+      }
+    ],
+    "weighted_score": 97.0,
+    "critical_defects": 0,
+    "minor_findings": [
+      "最長英文字幕及華納參議員辦公室來源字在手機尺寸偏小，仍可辨。",
+      "片尾沿用華納的原始鏡位，主席與提里斯從畫外接話，畫面以各自姓名及兩語分色識別。"
+    ],
+    "facebook_app_playback": "NOT_RUN",
+    "scope": "本機手機比例畫格、全幅來源對照、原生機位和字卡動態抽查。全片解碼、原音與字幕時序有另行技術驗收。"
+  },
+  "output": {
+    "file": "delivery/21-warner-huang-full-original.mp4",
+    "raw_download": "delivery/21-warner-huang-full-source.mp4",
+    "subtitles": "subtitles/21-warner-huang-full-bilingual.srt",
+    "preview": "qa/21-warner-huang-full-preview.jpg",
+    "edit": "edit/21-warner-huang-full.json",
+    "sha256": "424f547b4fd62f5e9b830442571f2bf371aff5013ade6571dd9428bacfdd07c1"
+  },
+  "facebook_app_playback": "NOT_RUN"
+}

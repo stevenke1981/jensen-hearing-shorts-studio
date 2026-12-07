@@ -1,0 +1,216 @@
+{
+  "source_start": 4191.8,
+  "source_end": 4248.8,
+  "vertical_style": "fullscreen-news",
+  "caption_style": "sliding",
+  "fullscreen_split": {
+    "mode": "single-camera",
+    "single_center_x": 0.55
+  },
+  "title_lines": [
+    "「為何把 Megaspeed 列入停售名單？」",
+    "黃仁勳揭原因：不讓檢查箱子"
+  ],
+  "english_title": "Sen. Mike Rounds Questions Jensen Huang on BIS Know-Your-Customer Rules & Halting Shipments to Megaspeed",
+  "highlights": {},
+  "credit": "來源 美國參議院銀行委員會   |   當地時間 2026/12/03",
+  "progress_bar": true,
+  "audio_normalize": true,
+  "speaker_labels": {
+    "rounds": "朗茲｜參議員 · Rounds",
+    "huang": "黃仁勳｜輝達執行長 · Jensen Huang"
+  },
+  "speaker_colors": {
+    "rounds": "#FFFFFF",
+    "huang": "#FFFFFF"
+  },
+  "caption_outline": "#666E7A",
+  "speaker_nameplates": {
+    "rounds": {
+      "role": "美國參議員",
+      "name": "朗茲",
+      "side": "left",
+      "accent": "#FFE08A"
+    },
+    "huang": {
+      "role": "輝達執行長",
+      "name": "黃仁勳",
+      "side": "right",
+      "accent": "#76E5C5"
+    }
+  },
+  "nameplate_spans": [
+    {
+      "speaker": "rounds",
+      "start": 0.15,
+      "end": 30.71
+    },
+    {
+      "speaker": "huang",
+      "start": 31.01,
+      "end": 56.85
+    }
+  ],
+  "focus_cards": [
+    {
+      "start": 0.4,
+      "end": 14.0,
+      "text": "BIS 客戶審查指引\n追問停售 Megaspeed",
+      "icon": "../assets/cspan-focus-icons/document-review.png"
+    },
+    {
+      "start": 44.0,
+      "end": 56.5,
+      "text": "黃仁勳揭停售關鍵\n「他們不願讓查箱子」",
+      "icon": "../assets/cspan-focus-icons/chip-check.png"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 2.63,
+      "speaker": "rounds",
+      "en": "It’s a series of things. It’s Know Your Customer.",
+      "zh": "這一系列指引是要\n瞭解你的客戶。"
+    },
+    {
+      "start": 2.63,
+      "end": 5.3,
+      "speaker": "rounds",
+      "en": "It’s a whole series of items, and they update it regularly",
+      "zh": "裡面列出多項注意事項，\n而且定期更新，"
+    },
+    {
+      "start": 5.3,
+      "end": 8.35,
+      "speaker": "rounds",
+      "en": "about what each company has to know or what they should be aware of",
+      "zh": "說明每家公司該掌握什麼、\n又該留意什麼。"
+    },
+    {
+      "start": 8.35,
+      "end": 13.35,
+      "speaker": "rounds",
+      "en": "in terms of how their products are being used and whether they’ve been diverted.",
+      "zh": "例如產品拿去做什麼，\n是否被轉往其他用途或地點。"
+    },
+    {
+      "start": 13.38,
+      "end": 18.99,
+      "speaker": "rounds",
+      "en": "Clearly, Tim, as your counsel, had been working on this.",
+      "zh": "顯然你們的法律顧問提姆\n一直在處理這件事。"
+    },
+    {
+      "start": 18.99,
+      "end": 24.45,
+      "speaker": "rounds",
+      "en": "So I’m presuming that it was perhaps because of an attempt to comply",
+      "zh": "所以我推測，\n你們可能是為了遵循規範，"
+    },
+    {
+      "start": 24.45,
+      "end": 26.28,
+      "speaker": "rounds",
+      "en": "with the Know\nYour Customer portion",
+      "zh": "也就是\n客戶審查這部分，"
+    },
+    {
+      "start": 26.28,
+      "end": 29.38,
+      "speaker": "rounds",
+      "en": "that you would have done this investigation at that time.",
+      "zh": "才會在當時\n展開調查。"
+    },
+    {
+      "start": 29.38,
+      "end": 30.99,
+      "speaker": "rounds",
+      "en": "Is that a fair statement?",
+      "zh": "這樣理解對嗎？"
+    },
+    {
+      "start": 30.99,
+      "end": 32.71,
+      "speaker": "huang",
+      "en": "It may be, sir.",
+      "zh": "有可能。"
+    },
+    {
+      "start": 32.71,
+      "end": 36.25,
+      "speaker": "huang",
+      "en": "First of all, I just want to clarify that",
+      "zh": "首先，我想先澄清一點，"
+    },
+    {
+      "start": 36.25,
+      "end": 40.29,
+      "speaker": "huang",
+      "en": "Tim supervises, along with other leaders in the company,",
+      "zh": "提姆和公司其他主管共同負責，"
+    },
+    {
+      "start": 40.29,
+      "end": 42.66,
+      "speaker": "huang",
+      "en": "a fairly large team in compliance.",
+      "zh": "管理一支規模不小的法遵團隊。"
+    },
+    {
+      "start": 42.66,
+      "end": 45.16,
+      "speaker": "huang",
+      "en": "In the area of export control,",
+      "zh": "在出口管制\n這個領域，"
+    },
+    {
+      "start": 45.16,
+      "end": 46.83,
+      "speaker": "huang",
+      "en": "he is my direct contact.",
+      "zh": "他是我\n直接聯繫的對象。"
+    },
+    {
+      "start": 46.83,
+      "end": 53.49,
+      "speaker": "huang",
+      "en": "In this particular case, my only recollection is that",
+      "zh": "至於這個案子，\n我唯一記得的是，"
+    },
+    {
+      "start": 53.49,
+      "end": 56.84,
+      "speaker": "huang",
+      "en": "Megaspeed was unwilling to let us investigate the boxes.",
+      "zh": "Megaspeed 不願讓我們\n檢查那些箱子。"
+    }
+  ],
+  "source_punch_ins": [],
+  "layout": {
+    "ticker_y_offset": 80,
+    "title_positions": [
+      {
+        "x": 523,
+        "y": 215
+      },
+      {
+        "x": 529,
+        "y": 96
+      }
+    ],
+    "nameplate_left_y": 1195,
+    "nameplate_left_x": 754,
+    "card_y": 1113,
+    "card_x": 291,
+    "credit_y": 1837,
+    "credit_x": 43,
+    "caption_y": 1316,
+    "caption_x": 79,
+    "title_sizes": [
+      null,
+      74
+    ]
+  },
+  "output_format": "youtube-vertical"
+}
